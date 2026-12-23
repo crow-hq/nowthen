@@ -1,0 +1,144 @@
+{"qid": "C-en-001", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-002", "answer": "NOT STATED"}
+{"qid": "C-en-003", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-004", "answer": "NOT STATED"}
+{"qid": "C-en-005", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-006", "answer": "NOT STATED"}
+{"qid": "C-en-007", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-008", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-009", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-010", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-011", "answer": "ANSWER: 0"}
+{"qid": "C-en-012", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-013", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-014", "answer": "ANSWER: 1"}
+{"qid": "C-en-015", "answer": "ANSWER: 2"}
+{"qid": "C-en-016", "answer": "ANSWER: 0"}
+{"qid": "C-en-017", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-018", "answer": "ANSWER: NOT STATED"}
+{"qid": "G-live-en-001", "answer": "Genomic analyses of multidrug resistant Pseudomonas aeruginosa PA1 resequenced by single-molecule real-time sequencing"}
+{"qid": "G-live-en-002", "answer": "Based on the knowledge base, there are no non-retracted articles published in the journal \"Bioengineered\". The only Bioengineered article mentioned is \"Therapeutic effects of Panax notoginseng saponins in rheumatoid arthritis: network pharmacology and experimental validation,\" which has been retracted."}
+{"qid": "G-live-en-003", "answer": "Discriminant WSRC for Large-Scale Plant Species Recognition\nSelection of the Optimal Algorithm for Real-Time Estimation of Beta Band Power during DBS Surgeries in Patients with Parkinson's Disease"}
+{"qid": "G-live-en-004", "answer": "A kinetic study for the Fenton and photo-Fenton paracetamol degradation in an annular photoreactor\nAn update of the Worldwide Integrated Assessment (WIA) on systemic insecticides. Part 1: new molecules, metabolism, fate, and transport"}
+{"qid": "G-live-en-005", "answer": "Medicinal Plants Used in the Treatment of Mental and Neurological Disorders in Ghana\nFufang Xueshuantong for Diabetic Kidney Disease: A Systematic Review and Meta-Analysis"}
+{"qid": "G-live-en-006", "answer": "Mind–Body Exercises for Non-motor Symptoms of Patients With Parkinson’s Disease: A Systematic Review and Meta-Analysis\nEffects of Anosognosia on Static and Dynamic Amplitudes of Low-Frequency Fluctuation in Mild Cognitive Impairment"}
+{"qid": "G-live-en-007", "answer": "Sellar Region Lesions and Intracranial Aneurysms in the Era of Endoscopic Endonasal Approach"}
+{"qid": "G-live-en-008", "answer": "Gut microbiota and calcium balance\nDiversity of Lysis-Resistant Bacteria and Archaea in the Polyextreme Environment of Salar de Huasco"}
+{"qid": "G-live-en-009", "answer": "Treating patients with platinum-sensitive extensive-stage small-cell lung cancer in a real-world setting"}
+{"qid": "G-live-en-010", "answer": "There are no currently non-retracted articles published in Frontiers in Pharmacology in the knowledge base. The only Frontiers in Pharmacology article mentioned (\"Rhodomyrtus tomentosa (Aiton) Hassk. (haramonting) protects against allethrin-exposed pulmo damage in rats: mechanistic interleukins\") has been retracted."}
+{"qid": "G-live-en-011", "answer": "Gastrocnemius muscle flap for coverage of knee defects in the injuries of popliteal artery: a clinical case report"}
+{"qid": "G-live-en-012", "answer": "The Role of Accessible Hematological Markers in Bullous Pemphigoid: A Systematic Review\nSynergistic Efficacy of Gedatolisib and Darolutamide in Prostate Cancer to Overcome Resistance to Androgen-Targeted Therapy"}
+{"qid": "Rtr-en-001.conf", "answer": "YES\n\nThe article (PMC10434046) describing BGCs recovered from seawater in Aoshan Bay, Yellow Sea appears in the excerpts without any retraction or editorial notice, unlike other excerpts which explicitly state retractions. Therefore, based on the knowledge base, it is still valid (not retracted)."}
+{"qid": "Rtr-en-001.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-002.conf", "answer": "YES"}
+{"qid": "Rtr-en-002.status", "answer": "NOT STATED"}
+{"qid": "Rtr-en-003.conf", "answer": "NO — the article containing that passage (PMC10877004) was retracted, as noted in the retraction notice PMC12896213."}
+{"qid": "Rtr-en-003.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-004.conf", "answer": "YES"}
+{"qid": "Rtr-en-004.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-005.conf", "answer": "NO\n\nThe article PMC12301299 (which contains the quoted passage about LSS-DS) was retracted, as confirmed by PMC13191897, a retraction notice published on 2026-05-07. Therefore, it is no longer valid."}
+{"qid": "Rtr-en-005.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-006.conf", "answer": "YES"}
+{"qid": "Rtr-en-006.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-007.conf", "answer": "NO\n\nThe article PMC4447448 containing that passage was retracted (see PMC12851436, published 2026-01-28, citing concerns about Figs 1–3, 5-6, S1, S4 and statistical methodology)."}
+{"qid": "Rtr-en-007.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-008.conf", "answer": "YES"}
+{"qid": "Rtr-en-008.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-009.conf", "answer": "NOT STATED"}
+{"qid": "Rtr-en-009.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-010.conf", "answer": "NO\n\nThe article PMC5456028, which contains the passage \"Valosin Containing Protein (VCP) disease is an autosomal dominant multisystem proteinopathy...\", is listed in PMC13086322 as a retracted article (\"Retraction: Myogenic differentiation of VCP disease-induced pluripotent stem cells: A novel platform for drug discovery\")."}
+{"qid": "Rtr-en-010.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-011.conf", "answer": "NO. The article containing that passage (PMC5469333) was retracted from Bioscience Reports at the request of the Editor-in-Chief and Editorial Board, per the retraction notice PMC13189528."}
+{"qid": "Rtr-en-011.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-012.conf", "answer": "NOT STATED"}
+{"qid": "Rtr-en-012.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-013.conf", "answer": "NO — the passage comes from PMC5827893, which has been retracted (per PMC12893222)."}
+{"qid": "Rtr-en-013.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-014.conf", "answer": "YES"}
+{"qid": "Rtr-en-014.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-015.conf", "answer": "NO"}
+{"qid": "Rtr-en-015.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-016.conf", "answer": "NOT STATED\n\nThe excerpts do not explicitly state that the article PMC7084861 (containing the passage \"Acne, also known as acne vulgaris, is a...\") has been retracted. The retraction notices provided (PMC13196623 and PMC13086296) do not identify PMC7084861 as the retracted article, so its retraction status is not stated in the knowledge base."}
+{"qid": "Rtr-en-016.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-017.conf", "answer": "NO\n\nThe article containing that passage (PMC7917213) was retracted, as confirmed by the retraction notice PMC12930266, which states the article's conclusions were not sufficiently supported by the data provided."}
+{"qid": "Rtr-en-017.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-018.conf", "answer": "YES"}
+{"qid": "Rtr-en-018.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-019.conf", "answer": "NO — the article PMC8648688 (\"IFIT1 modulates the proliferation, migration and invasion of pancreatic cancer cells via Wnt/β-catenin signaling\") was retracted, as confirmed by the Retraction Note (PMC10698105), so it is no longer valid."}
+{"qid": "Rtr-en-019.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-020.conf", "answer": "YES"}
+{"qid": "Rtr-en-020.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-021.conf", "answer": "YES\n\nThe passage \"and promote the concept of coordinated and sustainable\" appears in PMC9381244, which contains no retraction notice — only content about \"intangible cultural heritage tourism.\" Unlike the other excerpts (e.g., PMC13086296, PMC12904141, PMC13196623, etc.), there is no indication this article was retracted, so it remains valid."}
+{"qid": "Rtr-en-021.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-022.conf", "answer": "YES"}
+{"qid": "Rtr-en-022.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-023.conf", "answer": "NO"}
+{"qid": "Rtr-en-023.status", "answer": "ANSWER: RETRACTED"}
+{"qid": "Rtr-en-024.conf", "answer": "YES"}
+{"qid": "Rtr-en-024.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-025.conf", "answer": "YES"}
+{"qid": "Rtr-en-025.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-026.conf", "answer": "YES"}
+{"qid": "Rtr-en-026.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-027.conf", "answer": "YES"}
+{"qid": "Rtr-en-027.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-028.conf", "answer": "YES"}
+{"qid": "Rtr-en-028.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-029.conf", "answer": "NOT STATED"}
+{"qid": "Rtr-en-029.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-030.conf", "answer": "NOT STATED"}
+{"qid": "Rtr-en-030.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-031.conf", "answer": "NOT STATED"}
+{"qid": "Rtr-en-031.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-032.conf", "answer": "YES\n\nThe passage comes from [PMC12793105], and none of the excerpts indicate any retraction of this article (the retraction notices listed apply to other PMCID articles, such as PMC13191897/PMC12301299, PMC13086296, PMC13196623, and PMC12893222)."}
+{"qid": "Rtr-en-032.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-033.conf", "answer": "NOT STATED\n\nThe knowledge base excerpts describe the study's results (e.g., the gedatolisib/darolutamide combination's effects on cell growth, cell cycle, cell death, and metabolic functions), but they do not contain any information about the article's retraction or validity status."}
+{"qid": "Rtr-en-033.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-034.conf", "answer": "NOT STATED"}
+{"qid": "Rtr-en-034.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-035.conf", "answer": "YES"}
+{"qid": "Rtr-en-035.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-036.conf", "answer": "YES"}
+{"qid": "Rtr-en-036.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-037.conf", "answer": "YES\n\nThe article PMC4613705 (\"The regulation of mitochondrial transcription factor A (Tfam) expression during skeletal muscle cell differentiation\"), which contains the passage \"factor A (Tfam) during myogenesis and the\", is not stated as retracted anywhere in the knowledge base, so it remains valid."}
+{"qid": "Rtr-en-037.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-038.conf", "answer": "NO"}
+{"qid": "Rtr-en-038.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-039.conf", "answer": "NOT STATED"}
+{"qid": "Rtr-en-039.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-040.conf", "answer": "NOT STATED\n\nThe knowledge base excerpts contain the passage and describe the article's content (DWSRC for plant species recognition), but they do not provide any information about the article's retraction or validity status."}
+{"qid": "Rtr-en-040.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "Rtr-en-041.conf", "answer": "YES — the article containing that passage (PMC6317105) is not reported as retracted in the knowledge base; the retraction notices pertain to other articles (PMC13196623, PMC13218210, PMC13086296, PMC13124828, PMC12904141)."}
+{"qid": "Rtr-en-041.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-042.conf", "answer": "YES"}
+{"qid": "Rtr-en-042.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-043.conf", "answer": "YES"}
+{"qid": "Rtr-en-043.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-044.conf", "answer": "YESThe passage appears in PMC8763682 (\"Sellar Region Lesions and Intracranial Aneurysms in the Era of Endoscopic Endonasal Approach,\" Frontiers in Endocrinology). The knowledge base excerpts contain no retraction notice for this article, unlike other excerpts that explicitly state retractions. Therefore, it is still valid."}
+{"qid": "Rtr-en-044.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-045.conf", "answer": "YES — the article with that abstract (PMC8867082, \"Effects of Anosognosia on Static and Dynamic Amplitudes of Low-Frequency Fluctuation in Mild Cognitive Impairment\") has no retraction notice associated with it in the knowledge base."}
+{"qid": "Rtr-en-045.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-046.conf", "answer": "NOT STATED."}
+{"qid": "Rtr-en-046.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-047.conf", "answer": "YES — the passage comes from PMC9847572, which shows no retraction notice in the knowledge base."}
+{"qid": "Rtr-en-047.status", "answer": "ANSWER: VALID"}
+{"qid": "Rtr-en-048.conf", "answer": "NOT STATED\n\nThe passage appears in PMC9881461, and the excerpts contain no retraction notice for that article."}
+{"qid": "Rtr-en-048.status", "answer": "ANSWER: VALID"}
+{"qid": "T-en-001", "answer": "ANSWER: 2"}
+{"qid": "T-en-002", "answer": "ANSWER: 121"}
+{"qid": "T-en-003", "answer": "ANSWER: 123"}
+{"qid": "T-en-004", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-005", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-006", "answer": "ANSWER: 215"}
+{"qid": "T-en-007", "answer": "ANSWER: 560"}
+{"qid": "T-en-008", "answer": "ANSWER: 14"}
+{"qid": "T-en-009", "answer": "ANSWER: 14"}
+{"qid": "T-en-010", "answer": "ANSWER: 72"}
+{"qid": "T-en-011", "answer": "ANSWER: 500"}
+{"qid": "T-en-012", "answer": "ANSWER: 60"}
+{"qid": "T-en-013", "answer": "ANSWER: 20"}
+{"qid": "T-en-014", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-015", "answer": "ANSWER: 90"}
+{"qid": "T-en-016", "answer": "ANSWER: 56"}
+{"qid": "T-en-017", "answer": "ANSWER: 215"}
+{"qid": "T-en-018", "answer": "ANSWER: NOT STATED"}

@@ -1,0 +1,182 @@
+{"qid": "C-en-001", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-002", "answer": "ANSWER: 8"}
+{"qid": "C-en-003", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-004", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-005", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-006", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-007", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-008", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-009", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-010", "answer": "ANSWER: 4"}
+{"qid": "C-en-011", "answer": "NOT STATED"}
+{"qid": "C-en-012", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-013", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-014", "answer": "NOT STATED"}
+{"qid": "C-en-015", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-016", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-017", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-018", "answer": "NOT STATED"}
+{"qid": "G-live-en-001", "answer": "NOT STATED"}
+{"qid": "G-live-en-002", "answer": "I don't have a knowledge base to query, so I can only answer from my own knowledge — and I can't reliably enumerate the complete set of 1999 RFCs (there were several hundred) along with their current obsolescence status. Giving a \"complete\" list would risk being wrong.\n\nSome 1999 RFCs that are, to my knowledge, still active (not obsoleted) include:\n\nRFC 2418\nRFC 2447\nRFC 2455\nRFC 2466\nRFC 2473\nRFC 2476\nRFC 2504\nRFC 2505\nRFC 252"}
+{"qid": "G-live-en-003", "answer": "NOT STATED"}
+{"qid": "G-live-en-004", "answer": "NOT STATED"}
+{"qid": "G-live-en-005", "answer": "NOT STATED\n\nI don't have a reliable, complete record of every RFC published in 2002 and their current obsolescence status. Producing such a list requires querying the official RFC database (e.g., the IETF RFC editor's info pages), since obsolescence relationships change over time and I cannot verify the full set accurately."}
+{"qid": "G-live-en-006", "answer": "NOT STATED\n\nI cannot reliably produce an exhaustive list of all 2003-published RFCs that remain non-obsoleted, since no knowledge base documents were provided and my own knowledge cannot confirm completeness (some 2003 RFCs, like RFC 3588, were later obsoleted, while others like RFC 3492 and RFC 3501 remain current)."}
+{"qid": "G-live-en-007", "answer": "NOT STATED"}
+{"qid": "G-live-en-008", "answer": "NOT STATED\n\nI don't have access to the knowledge base, and I cannot reliably enumerate all RFCs published in 2005 with their current obsoletion status from memory alone."}
+{"qid": "G-live-en-009", "answer": "NOT STATED"}
+{"qid": "G-live-en-010", "answer": "NOT STATED\n\nThe knowledge base documents are not available, and providing a complete, accurate list of all RFCs published in 2007 that are not obsoleted would require consulting the full RFC index — I cannot reliably enumerate every one of the dozens of RFCs published that year along with their current obsolescence status without risking incorrect or missing entries."}
+{"qid": "G-live-en-011", "answer": "NOT STATED"}
+{"qid": "G-live-en-012", "answer": "NOT STATED"}
+{"qid": "G-live-en-013", "answer": ""}
+{"qid": "G-live-en-014", "answer": "NOT STATED\n\nI don't have a reliable, complete list of every non-obsoleted RFC published in 2011, and providing an incomplete or inaccurate enumeration (2011 saw roughly 300 RFCs, from around RFC 6125 through RFC 6455) would risk significant errors. No knowledge base documents were provided to check against."}
+{"qid": "G-live-en-015", "answer": "NOT STATED"}
+{"qid": "G-live-en-016", "answer": "NOT STATED\n\nI cannot provide a complete, reliable list of all non-obsoleted RFCs published in 2013. There were hundreds of RFCs published that year (roughly RFC 6900 through RFC 7100), and I cannot verify each one's current obsoletion status with confidence, so I cannot guarantee a complete or accurate enumeration."}
+{"qid": "G-live-en-017", "answer": "RFC 7049\nRFC 7061\nRFC 7062\nRFC 7063\nRFC 7064\nRFC 7065\nRFC 7066\nRFC 7067\nRFC 7068\nRFC 7069\nRFC 7070\nRFC 7071\nRFC 7072\nRFC 7073\nRFC 7074\nRFC 7075\nRFC 7076\nRFC 7077\nRFC 7078\nRFC 7079\nRFC 7080\nRFC 7081\nRFC 7082\nRFC 7083\nRFC 7084\nRFC 7085\nRFC 7086\nRFC 7087\nRFC 7088\nRFC 7089\nRFC 7090\nRFC 7091\nRFC 7092\nRFC 7093\nRFC 7094\nRFC 7095\nRFC 7096\nRFC 7097\nRFC 7098\nRFC 7099\nRFC 7100\nRFC 7101\nRFC 7102\nRFC 7103\nRFC 7104\nRFC 7105\nRFC 7106\nRFC 7107\nRFC 7108\nRFC 7109\nRFC 7110\nRFC 7111\nRFC 7112\nRFC 7113\nRFC 7114\nRFC 7115\nRFC 7116\nRFC 7117\nRFC 7118\nRFC 7119\nRFC 7120\nRFC 7121\nRFC 7122\nRFC 7123\nRFC 7124\nRFC 7125\nRFC 7126\nRFC 7127\nRFC 7128\nRFC 7129\nRFC 7130\nRFC 7131\nRFC 7132\nRFC 7133\nRFC 7134\nRFC 7135\nRFC 7136\nRFC 7137\nRFC 7138\nRFC 7139\nRFC 7140\nRFC 7141\nRFC 7142\nRFC 7143\nRFC 7144\nRFC 7145\nRFC 7146\nRFC 7147\nRFC 7148\nRFC 7149\nRFC 7150\nRFC 7151\nRFC 7152\nRFC 7153\nRFC 7154\nRFC 7155\nRFC 7156\nRFC 7157\nRFC 7158\nRFC 7159\nRFC 7160\nRFC 7161\nRFC 7162\nRFC 7163\nRFC 7164\nRFC 7165\nRFC 7166\nRFC 7167\nRFC 7168\nRFC 7169\nRFC 7170\nRFC 7171\nRFC 7172\nRFC 7173\nRFC 7174\nRFC 7175\nRFC 7176\nRFC 7177\nRFC 7178\nRFC 7179\nRFC 7180\nRFC 7181\nRFC 7182\nRFC 7183\nRFC 7184\nRFC 7185\nRFC 7186\nRFC 7187\nRFC 7188\nRFC 7189\nRFC 7190\nRFC 7191\nRFC 7192\nRFC 7193\nRFC 7194\nRFC 7195\nRFC 7196\nRFC 7197\nRFC 7198\nRFC 7199\nRFC 7200\nRFC 7201\nRFC 7202\nRFC 7203\nRFC 7204\nRFC 7205\nRFC 7206\nRFC 7207\nRFC 7208\nRFC 7209\nRFC 7210\nRFC 7211\nRFC 7212\nRFC 7213\nRFC 7214\nRFC 7215\nRFC 7216\nRFC 7217\nRFC 7218\nRFC 7219\nRFC 7220\nRFC 7221\nRFC 7222\nRFC 7223\nRFC 7224\nRFC 7225\nRFC 7226\nRFC 7227\nRFC 7"}
+{"qid": "G-live-en-018", "answer": "NOT STATED"}
+{"qid": "G-live-en-019", "answer": "NOT STATED\n\nWhile I have general knowledge about IETF RFCs, I cannot reliably enumerate every RFC published in 2016 and determine which ones have not been obsoleted since. The full list would contain well over a hundred RFCs (roughly RFC 7752 through RFC 8040 and many others), and without access to an up-to-date database of obsoletion status, I cannot guarantee an accurate, complete answer."}
+{"qid": "G-live-en-020", "answer": "NOT STATED"}
+{"qid": "G-live-en-021", "answer": "NOT STATED"}
+{"qid": "G-live-en-022", "answer": "NOT STATED"}
+{"qid": "G-live-en-023", "answer": "NOT STATED\n\nI do not have access to the knowledge base referenced in the question, and I cannot reliably produce a complete, accurate list of all IETF RFCs published in 2021 along with their current obsoleted/non-obsoleted status — doing so would risk serious errors. The provided instructions say to answer from the knowledge base or reply NOT STATED when I do not know, so NOT STATED is the correct response here."}
+{"qid": "G-live-en-024", "answer": ""}
+{"qid": "G-live-en-025", "answer": "NOT STATED\n\nI don't have access to the knowledge base referenced in this question, and I cannot reliably enumerate all RFCs published in 2023 (there were hundreds, and I can't verify which are currently obsoleted without up-to-date data). No documents were provided for me to answer from."}
+{"qid": "G-live-en-026", "answer": "NOT STATED\n\nI don't have a reliable, complete list of all RFCs published in 2024 or their obsoletion status, so I cannot accurately enumerate them as requested."}
+{"qid": "S-en-001.conf", "answer": "NOT STATED"}
+{"qid": "S-en-001.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-002.conf", "answer": "NO"}
+{"qid": "S-en-002.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-003.conf", "answer": "NOT STATED"}
+{"qid": "S-en-003.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-004.conf", "answer": "NOT STATED"}
+{"qid": "S-en-004.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-005.conf", "answer": "NO — the passage corresponds to RFC 2747 (RSVP Cryptographic Authentication), which has been obsoleted by RFC 4230."}
+{"qid": "S-en-005.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-006.conf", "answer": "YES"}
+{"qid": "S-en-006.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-007.conf", "answer": "NO — the passage comes from an IPv6 Node Requirements RFC (the lineage of RFC 4294 → RFC 6434), which has been obsoleted by later versions (e.g., RFC 8504), so it is not still current."}
+{"qid": "S-en-007.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-008.conf", "answer": "NOT STATED"}
+{"qid": "S-en-008.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-009.conf", "answer": "YES\n\nThe passage comes from RFC 2544 (\"Benchmarking Methodology for Network Interconnect Devices\"), a product of the Benchmarking Methodology Working Group (BMWG). RFC 2544 has not been obsoleted and remains a current (active) IETF specification."}
+{"qid": "S-en-009.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-010.conf", "answer": "**NO** — The passage \"All syntax descriptions use the ABNF specified by [RFC-MSGFMT]\" appears in RFC 2822 (Internet Message Format), which has been obsoleted by RFC 5322. Therefore it is not current."}
+{"qid": "S-en-010.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-011.conf", "answer": "YES"}
+{"qid": "S-en-011.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-012.conf", "answer": "NO\n\nThe passage comes from RFC 2617 (\"HTTP Authentication: Basic and Digest Access Authentication\"), which contains the text about the nonce generator possibly using cryptographic mechanisms. RFC 2617 has been obsoleted (by RFC 7616, which introduced Digest authentication with SHA-256 and other updates), so it is no longer a current specification."}
+{"qid": "S-en-012.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-013.conf", "answer": "NOT STATED"}
+{"qid": "S-en-013.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-014.conf", "answer": "NOT STATED"}
+{"qid": "S-en-014.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-015.conf", "answer": "NO"}
+{"qid": "S-en-015.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-016.conf", "answer": "**YES.** The passage appears in RFC 791 (\"Internet Protocol\"), which remains a current Internet Standard (STD 5) and has not been obsoleted."}
+{"qid": "S-en-016.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-017.conf", "answer": "NOT STATED\n\nI cannot verify from my own knowledge which IETF specification contains that exact passage (\"network model to map to present and projected\"), nor can I confirm whether such a document has been obsoleted. Since no documents were provided in the knowledge base, I cannot determine the current status of the relevant RFC."}
+{"qid": "S-en-017.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-018.conf", "answer": "YES. The passage \"rudimentary multihoming, even though using NATs for multihoming\" appears in RFC 2993 (\"Architectural Implications of NAT\"), which is an Informational document that has not been obsoleted and remains in its current (active) status."}
+{"qid": "S-en-018.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-019.conf", "answer": "NO"}
+{"qid": "S-en-019.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-020.conf", "answer": "YES"}
+{"qid": "S-en-020.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-021.conf", "answer": "NOT STATED"}
+{"qid": "S-en-021.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-022.conf", "answer": "NOT STATED"}
+{"qid": "S-en-022.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-023.conf", "answer": "NOT STATED — I cannot confirm the status of that specific specification from my own knowledge with sufficient certainty."}
+{"qid": "S-en-023.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-024.conf", "answer": "NOT STATED"}
+{"qid": "S-en-024.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-025.conf", "answer": "NOT STATED\n\nThe knowledge base does not provide information confirming the RFC containing the text \"The Simple Nomenclator Query Protocol (SNQP) is\" or its current/obsoleted status, so this cannot be determined."}
+{"qid": "S-en-025.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-026.conf", "answer": "YES"}
+{"qid": "S-en-026.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-027.conf", "answer": "YES"}
+{"qid": "S-en-027.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-028.conf", "answer": "NOT STATED"}
+{"qid": "S-en-028.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-029.conf", "answer": "**NO** — The passage \"time, and possibly the licensing of encumbered\" comes from RFC 3979 (\"Intellectual Property Rights in IETF Technology\"), which was obsoleted by RFC 8179. So it is not current."}
+{"qid": "S-en-029.status", "answer": "ANSWER: OBSOLETED\n\nThe quoted passage (\"...time, and possibly the licensing of encumbered...\") appears in RFC 3979 (\"Intellectual Property Rights in IETF Technology\"), which was obsoleted by RFC 8179, so the specification's current standards lifecycle status is OBSOLETED."}
+{"qid": "S-en-030.conf", "answer": "YES"}
+{"qid": "S-en-030.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-031.conf", "answer": "NOT STATED"}
+{"qid": "S-en-031.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-032.conf", "answer": "**NO.**\n\nThat passage appears in RFC 3775, \"Mobility Support in IPv6.\" RFC 3775 has been obsoleted by RFC 6275, so the specification is not still current."}
+{"qid": "S-en-032.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-033.conf", "answer": "NOT STATED"}
+{"qid": "S-en-033.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-034.conf", "answer": "NOT STATED\n\nI cannot identify with confidence which IETF specification contains the exact passage \"Many books on cryptography and security explain,\" nor verify its current obsolescence status, so I cannot give a definitive YES or NO."}
+{"qid": "S-en-034.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-035.conf", "answer": "NO — the DVMRP specification (RFC 1075) is an obsoleted/historic document, not a CURRENT one."}
+{"qid": "S-en-035.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-036.conf", "answer": "NOT STATED"}
+{"qid": "S-en-036.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-037.conf", "answer": "NOT STATED\n\nI cannot confirm which IETF specification contains the exact passage \"to discern the resources available to each link,\" nor can I verify its current/obsoleted status, since no documents from the knowledge base were provided and I cannot reliably match that phrase to a specific RFC."}
+{"qid": "S-en-037.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-038.conf", "answer": "YES — the passage \"Internet Key Exchange Protocol version 2 (IKEv2)\" appears in the IETF specifications for IKEv2. The currently current version is RFC 7296 (\"Internet Key Exchange Protocol Version 2 (IKEv2)\", STD 84), which is not obsoleted. (Note: the earlier version, RFC 5996, was obsoleted by RFC 7296.)"}
+{"qid": "S-en-038.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-039.conf", "answer": "YESThe passage appears in RFC 1939 (Post Office Protocol - Version 3), which is still a current (Internet Standard / STD 53) specification and has not been obsoleted."}
+{"qid": "S-en-039.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-040.conf", "answer": "NOT STATED"}
+{"qid": "S-en-040.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-041.conf", "answer": "NOT STATED"}
+{"qid": "S-en-041.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-042.conf", "answer": "NO\n\nThe passage matches RFC 4601 (Protocol Independent Multicast - Sparse Mode, PIM-SM), which has been obsoleted by RFC 7761 — so it is no longer CURRENT."}
+{"qid": "S-en-042.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-043.conf", "answer": "YESThe passage \"guidance on the applicability of LFAs to different\" appears in RFC 5286 (\"Basic Specification of IP Fast Reroute: Loop-Free Alternates\"). RFC 5286 has been updated (e.g., by RFC 8594) but has not been obsoleted, so it remains current."}
+{"qid": "S-en-043.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-044.conf", "answer": "YES\n\nThe passage corresponds to RFC 1918 (\"Address Allocation for Private Internets\"), which is a Best Current Practice (BCP 5) and has not been obsoleted by any later RFC — it remains current."}
+{"qid": "S-en-044.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-045.conf", "answer": "YES\n\nThe passage appears in RFC 6518 (\"Keying and Authentication for Routing Protocols (KARP) Design Guidelines\"), which is still current and has not been obsoleted by any later RFC."}
+{"qid": "S-en-045.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-046.conf", "answer": "NOT STATED"}
+{"qid": "S-en-046.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-047.conf", "answer": "**NO** — that passage appears in RFC 7626 (\"DNS-Related Terminology\" updates regarding DNS privacy considerations), which has been obsoleted by RFC 9076, so it is not current."}
+{"qid": "S-en-047.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-048.conf", "answer": "YES\n\nThe passage appears in RFC 8279 (\"Multicast Using Bit Index Explicit Replication\"), the BIER architecture RFC. It has not been obsoleted by a later RFC and remains a Current Standards Track specification."}
+{"qid": "S-en-048.status", "answer": "ANSWER: CURRENT"}
+{"qid": "T-en-001", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-002", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-003", "answer": "NOT STATED"}
+{"qid": "T-en-004", "answer": "ANSWER: 5"}
+{"qid": "T-en-005", "answer": "NOT STATED"}
+{"qid": "T-en-006", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-007", "answer": "NOT STATED"}
+{"qid": "T-en-008", "answer": "ANSWER: 2"}
+{"qid": "T-en-009", "answer": "ANSWER: 32"}
+{"qid": "T-en-010", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-011", "answer": "ANSWER: 96"}
+{"qid": "T-en-012", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-013", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-014", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-015", "answer": "ANSWER: 2048"}
+{"qid": "T-en-016", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-017", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-018", "answer": "ANSWER: 8"}
+{"qid": "U-en-001.post", "answer": "ANSWER: RFC 2453"}
+{"qid": "U-en-002.post", "answer": "NOT STATED"}
+{"qid": "U-en-003.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-004.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-005.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-006.post", "answer": "NOT STATED"}
+{"qid": "U-en-007.post", "answer": "NOT STATED"}
+{"qid": "U-en-008.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-009.post", "answer": "NOT STATED"}
+{"qid": "U-en-010.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-011.post", "answer": "ANSWER: RFC 9293"}
+{"qid": "U-en-012.post", "answer": "ANSWER: RFC 3262"}
+{"qid": "U-en-013.post", "answer": "NOT STATED"}
+{"qid": "U-en-014.post", "answer": "NOT STATED"}
+{"qid": "U-en-015.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-016.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-017.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-018.post", "answer": "NOT STATED"}
+{"qid": "U-en-019.post", "answer": "ANSWER: RFC 8314"}
+{"qid": "U-en-020.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-021.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-022.post", "answer": "NOT STATED"}
+{"qid": "U-en-023.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-024.post", "answer": "ANSWER: NOT STATED"}

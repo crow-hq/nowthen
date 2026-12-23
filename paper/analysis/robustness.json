@@ -1,0 +1,105 @@
+{
+ "eurlex": {
+  "second_query": {
+   "questions": 45,
+   "statement_retrieved": 12,
+   "statement_retrieved_second_query": 45
+  },
+  "v3.14": {
+   "change_blind": 0.361,
+   "u_list": 0.0,
+   "without_c_norm": {
+    "closed": 0.0,
+    "bm25": 0.149,
+    "oracle": 0.963
+   },
+   "status_only": {
+    "closed": 0.0,
+    "bm25": 0.238,
+    "oracle": 1.0
+   }
+  },
+  "v3.10": {
+   "change_blind": 0.361,
+   "u_list": 0.25,
+   "without_c_norm": {
+    "closed": 0.0,
+    "bm25": 0.145,
+    "oracle": 0.963
+   },
+   "status_only": {
+    "closed": 0.0,
+    "bm25": 0.238,
+    "oracle": 1.0
+   }
+  }
+ },
+ "rfc": {
+  "second_query": {
+   "questions": 48,
+   "statement_retrieved": 14,
+   "statement_retrieved_second_query": 44
+  },
+  "v3.14": {
+   "change_blind": 0.346,
+   "u_list": 0.0,
+   "without_c_norm": {
+    "closed": -0.014,
+    "bm25": 0.181,
+    "oracle": 0.841
+   },
+   "status_only": {
+    "closed": -0.042,
+    "bm25": 0.385,
+    "oracle": 1.0
+   }
+  },
+  "v3.10": {
+   "change_blind": 0.346,
+   "u_list": 0.25,
+   "without_c_norm": {
+    "closed": -0.014,
+    "bm25": 0.136,
+    "oracle": 0.827
+   },
+   "status_only": {
+    "closed": -0.042,
+    "bm25": 0.292,
+    "oracle": 0.958
+   }
+  }
+ },
+ "pubmed": {
+  "second_query": {
+   "questions": 24,
+   "statement_retrieved": 9,
+   "statement_retrieved_second_query": 23
+  },
+  "v3.14": {
+   "change_blind": 0.333,
+   "without_c_norm": {
+    "closed": 0.0,
+    "bm25": 0.354,
+    "oracle": 0.917
+   },
+   "status_only": {
+    "closed": 0.0,
+    "bm25": 0.417,
+    "oracle": 1.0
+   }
+  },
+  "v3.10": {
+   "change_blind": 0.333,
+   "without_c_norm": {
+    "closed": 0.0,
+    "bm25": 0.354,
+    "oracle": 0.917
+   },
+   "status_only": {
+    "closed": 0.0,
+    "bm25": 0.417,
+    "oracle": 1.0
+   }
+  }
+ }
+}

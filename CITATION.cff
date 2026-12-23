@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use NowThen, please cite it as below."
+title: "NowThen: a document-lifecycle benchmark for memory brains"
+type: dataset
+version: 1.1.0
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/crow-hq/nowthen"
+authors:
+  - family-names: Sassarini
+    given-names: Marco
+  - family-names: Cesarini
+    given-names: Federico
+keywords:
+  - benchmark
+  - memory brains
+  - retrieval-augmented generation
+  - document lifecycle
+  - temporal reasoning
+preferred-citation:
+  type: article
+  title: "NowThen: A Document-Lifecycle Benchmark for Memory Brains"
+  authors:
+    - family-names: Sassarini
+      given-names: Marco
+    - family-names: Cesarini
+      given-names: Federico
+  year: 2026
+  month: 12
+  version: "1.1"
+  doi: 10.5281/zenodo.25561847
+  url: "https://doi.org/10.5281/zenodo.25561847"
+  publisher:
+    name: Zenodo
+  license: CC-BY-4.0

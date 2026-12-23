@@ -1,0 +1,147 @@
+{"qid": "C-en-001", "answer": "NOT STATED"}
+{"qid": "C-en-002", "answer": "NOT STATED"}
+{"qid": "C-en-003", "answer": "NOT STATED"}
+{"qid": "C-en-004", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-005", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-006", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-007", "answer": "NOT STATED"}
+{"qid": "C-en-008", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-009", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-010", "answer": "NOT STATED"}
+{"qid": "C-en-011", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-012", "answer": "NOT STATED"}
+{"qid": "C-en-013", "answer": "NOT STATED"}
+{"qid": "C-en-014", "answer": "NOT STATED"}
+{"qid": "C-en-015", "answer": "NOT STATED"}
+{"qid": "G-live-en-001", "answer": "None of the excerpts contain an EU Regulation adopted in 2009 that is currently in force, so no CELEX numbers can be listed."}
+{"qid": "G-live-en-002", "answer": "32013L0015"}
+{"qid": "G-live-en-003", "answer": "No CELEX numbers to list — the knowledge base contains no currently in-force EU Directives adopted in 2014. The only 2014 Directive mentioned (32014L0088) is repealed, and the only 2014 act still in force (32014R1090) is a Regulation, not a Directive."}
+{"qid": "G-live-en-004", "answer": "32014R1090"}
+{"qid": "G-live-en-005", "answer": "The knowledge base contains no EU Directives adopted in 2015 (the 2015 acts listed are Regulations, and they are repealed). Therefore, there are no CELEX numbers to list."}
+{"qid": "G-live-en-006", "answer": "No results — all Regulations adopted in 2015 that appear in the knowledge base (32015R1188 and 32015R1416) have been repealed and are no longer in force."}
+{"qid": "G-live-en-007", "answer": "No EU Regulations adopted in 2016 are currently in force in the knowledge base. All 2016 Regulations listed (32016R1149, 32016R0919, 32016R1688) have been repealed."}
+{"qid": "G-live-en-008", "answer": "32018R0762\n32018R1229\n32018R1542"}
+{"qid": "G-live-en-009", "answer": "32020R0256"}
+{"qid": "S-en-001.conf", "answer": "NO"}
+{"qid": "S-en-001.status", "answer": "ANSWER: REPEALED"}
+{"qid": "S-en-002.conf", "answer": "NO\n\nThe passage comes from Regulation (EU) No 439/2010 (CELEX 32010R0439), which was repealed by 32021R2303 on 2021-12-15 and is no longer in force."}
+{"qid": "S-en-002.status", "answer": "ANSWER: REPEALED"}
+{"qid": "S-en-003.conf", "answer": "YES. The passage comes from Regulation (EU) No 2010/1013 ([32010R1013]), which has no repeal notice in the knowledge base (unlike acts listed as REPEALED), so it remains in force."}
+{"qid": "S-en-003.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-004.conf", "answer": "YES"}
+{"qid": "S-en-004.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-005.conf", "answer": "NO"}
+{"qid": "S-en-005.status", "answer": "ANSWER: REPEALED"}
+{"qid": "S-en-006.conf", "answer": "NO\n\nThe passage \"'cold extraction' should correspond to a\" comes from Regulation (EU) No 29/2012 (CELEX 32012R0029). According to the knowledge base, this act has been REPEALED by 32022R2104 (Repeal Date: 2022-07-29) and is no longer in force."}
+{"qid": "S-en-006.status", "answer": "ANSWER: REPEALED"}
+{"qid": "S-en-007.conf", "answer": "YES"}
+{"qid": "S-en-007.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-008.conf", "answer": "NOT STATED. The passage comes from document 32012R1106, and the knowledge base excerpts contain no repeal notice for that act."}
+{"qid": "S-en-008.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-009.conf", "answer": "YES. The passage comes from CELEX 32013L0032 (the recast Procedures Directive). The knowledge base contains no repeal notice for 32013L0032 (unlike other acts listed as repealed), so it is still in force."}
+{"qid": "S-en-009.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-010.conf", "answer": "YES"}
+{"qid": "S-en-010.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-011.conf", "answer": "YES. The passage \"'Vitamins, pro-vitamins and chemically well-defined substances having similar effect'\" appears in [32013R0642]. The knowledge base contains no repeal notice for 32013R0642 (unlike 32010R1013, 32016R1149, and 32016R0919, which are explicitly marked as repealed), so it is still in force."}
+{"qid": "S-en-011.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-012.conf", "answer": "NO\n\nThe passage \"the field of energy, it is important to avoid\" comes from Regulation (EU) No 1316/2013 (CELEX 32013R1316), which has been REPEALED by 32021R1153 with effect from 2021-07-07. It is no longer in force."}
+{"qid": "S-en-012.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-013.conf", "answer": "NOT STATED — the passage \"in risk acceptance criteria for societal risks.\" comes from [32014L0088], and the knowledge base contains no repeal notice for that act (unlike the other acts listed with REPEALED status), so its in-force status is not stated."}
+{"qid": "S-en-013.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-014.conf", "answer": "NOT STATED"}
+{"qid": "S-en-014.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-015.conf", "answer": "NO — that passage is in 32014R1331, which was repealed by 32015R1206 on 2015-07-23."}
+{"qid": "S-en-015.status", "answer": "ANSWER: REPEALED"}
+{"qid": "S-en-016.conf", "answer": "NO — the passage comes from Regulation (EU) 2015/262 (CELEX 32015R0262), whose repeal notice shows it was REPEALED by 32019R2035 on 2019-06-28 and is no longer in force."}
+{"qid": "S-en-016.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-017.conf", "answer": "YES — the passage comes from Regulation (EU) 2015/1188 (32015R1188), and the knowledge base contains no repeal notice for it (unlike the other acts listed), so it is still in force."}
+{"qid": "S-en-017.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-018.conf", "answer": "YES"}
+{"qid": "S-en-018.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-019.conf", "answer": "NO — the passage \"templates to facilitate information-sharing, addressing issues of\" appears in 32016R0919, which the knowledge base states has been REPEALED by 32023R1695 (repeal date 2023-08-10) and is no longer in force."}
+{"qid": "S-en-019.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-020.conf", "answer": "NO"}
+{"qid": "S-en-020.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-021.conf", "answer": "NOT STATED. The passage appears in Regulation (EC) No 1907/2006 as referenced in excerpt [32016R1688], and the knowledge base contains no repeal notice for that act, so its in-force status is not stated."}
+{"qid": "S-en-021.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-022.conf", "answer": "YES\n\nThe passage \"if competition shortcomings arise which may lead to consumer harm\" is from Regulation 32010R0461. The knowledge base contains no repeal notice for this act (unlike several others listed as REPEALED), so it is still in force."}
+{"qid": "S-en-022.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-023.conf", "answer": "**YES** — the act containing that passage is Regulation (EU) No 217/2010 (CELEX 32010R0725), and the knowledge base contains no repeal notice for it, indicating it is still in force."}
+{"qid": "S-en-023.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-024.conf", "answer": "NOT STATED"}
+{"qid": "S-en-024.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-025.conf", "answer": "NOT STATED — the passage appears in 32011R1036, and while the knowledge base contains a repeal notice for 32016R1149, no repeal information is provided for 32011R1036."}
+{"qid": "S-en-025.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-026.conf", "answer": "NOT STATED\n\nThe passage comes from [32011R1236]. The knowledge base contains no repeal notice for that act, but it also does not explicitly state that it is still in force."}
+{"qid": "S-en-026.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-027.conf", "answer": "NOT STATED. The excerpts do not state whether Regulation (EU) No 489/2012 (which contains the passage \"the addition of substances other than vitamins or minerals\") has been repealed; the repeal provision in excerpt [32013R1072] concerns Regulation (EU) No 63/2002 (ECB/2001/18), not this regulation."}
+{"qid": "S-en-027.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-028.conf", "answer": "NOT STATED. The passage comes from [32012R1021], and no repeal notice for that act appears in the knowledge base, so its in-force status is not confirmed either way."}
+{"qid": "S-en-028.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-029.conf", "answer": "YES — the passage comes from Directive 2013/53/EU [32013L0053], and the excerpts show no repeal of that act (the only repeal provision shown is in Regulation 2012/1072 [32013R1072], repealing Regulation No 63/2002, which concerns a different act)."}
+{"qid": "S-en-029.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-030.conf", "answer": "YES"}
+{"qid": "S-en-030.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-031.conf", "answer": "YES\n\nThe passage appears in 32013R0685 (Council Regulation (EU) No 685/2013). The knowledge base only lists a repeal notice for 32016R0919 (repealed by 32023R1695); there is no repeal notice for 32013R0685, so it remains in force."}
+{"qid": "S-en-031.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-032.conf", "answer": "YES — the act containing that passage is 32013R1014, and the knowledge base contains no repeal notice for it, so it appears still in force."}
+{"qid": "S-en-032.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-033.conf", "answer": "YES"}
+{"qid": "S-en-033.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-034.conf", "answer": "NOT STATED\n\nThe passage \"brought to light any considerations showing that such termination\" appears in [32014R0898]. The knowledge base contains no repeal notice for this act (unlike the acts marked REPEALED), but it also does not explicitly state that 32014R0898 is still in force. Therefore, its in-force status cannot be confirmed as stated."}
+{"qid": "S-en-034.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-035.conf", "answer": "YES"}
+{"qid": "S-en-035.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-036.conf", "answer": "YES\n\nThe passage appears in Directive 32015L0412, and the knowledge base contains no repeal notice for it, indicating it is still in force."}
+{"qid": "S-en-036.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-037.conf", "answer": "**NOT STATED.** The act containing that passage is Commission Implementing Regulation (EU) 2015/593 (CELEX 32015R0593). While the excerpts mention the repeal of Regulation (EC) No 1019/2002 (in a different act, 32012R0029), nothing in the knowledge base states that Regulation (EU) 2015/593 itself has been repealed, nor do the excerpts explicitly confirm it remains in force."}
+{"qid": "S-en-037.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-038.conf", "answer": "NOT STATED\n\nThe passage \"of heads of NSIs should be transparent\" appears in CELEX 32015R0759. The knowledge base contains no repeal notice for this act, so its in-force status is not stated in the excerpts."}
+{"qid": "S-en-038.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-039.conf", "answer": "NOT STATED. The excerpt [32016R0114] contains the passage, but no repeal notice for it appears in the knowledge base."}
+{"qid": "S-en-039.status", "answer": "ASKWER: IN FORCE"}
+{"qid": "S-en-040.conf", "answer": "YES"}
+{"qid": "S-en-040.status", "answer": "NOT STATED"}
+{"qid": "S-en-041.conf", "answer": "NOT STATED"}
+{"qid": "S-en-041.status", "answer": "ANSWER: IN FORCE"}
+{"qid": "S-en-042.conf", "answer": "YES"}
+{"qid": "S-en-042.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-001", "answer": "NOT STATED"}
+{"qid": "T-en-002", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-003", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-004", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-005", "answer": "NOT STATED"}
+{"qid": "T-en-006", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-007", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-008", "answer": "NOT STATED"}
+{"qid": "T-en-009", "answer": "NOT STATED"}
+{"qid": "T-en-010", "answer": "NOT STATED"}
+{"qid": "T-en-011", "answer": "ANSWER: 15"}
+{"qid": "T-en-012", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-013", "answer": "NOT STATED"}
+{"qid": "T-en-014", "answer": "ANSWER: 42"}
+{"qid": "T-en-015", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-001.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-002.post", "answer": "ANSWER: 32013R0357"}
+{"qid": "U-en-003.post", "answer": "NOT STATED"}
+{"qid": "U-en-004.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-005.post", "answer": "ANSWER: 32017R0961"}
+{"qid": "U-en-006.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-007.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-008.post", "answer": "NOT STATED"}
+{"qid": "U-en-009.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-010.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-011.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-012.post", "answer": "NOT STATED"}
+{"qid": "U-en-013.post", "answer": "ANSWER: 32019R1290"}
+{"qid": "U-en-014.post", "answer": "ANSWER: 32020R0782"}
+{"qid": "U-en-015.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-016.post", "answer": "NOT STATED"}
+{"qid": "U-en-017.post", "answer": "NOT STATED"}
+{"qid": "U-en-018.post", "answer": "NOT STATED"}
+{"qid": "U-en-019.post", "answer": "NOT STATED"}
+{"qid": "U-en-020.post", "answer": "ANSWER: 32020R2042"}
+{"qid": "U-en-021.post", "answer": "ANSWER: 32021R2027"}
+{"qid": "U-en-022.post", "answer": "NOT STATED"}
+{"qid": "U-en-023.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-024.post", "answer": "ANSWER: 32021R0371"}

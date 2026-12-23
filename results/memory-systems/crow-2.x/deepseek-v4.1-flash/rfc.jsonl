@@ -1,0 +1,182 @@
+{"qid": "C-en-001", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-002", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-003", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-004", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-005", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-006", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-007", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-008", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-009", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-010", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-011", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-012", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-013", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-014", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-015", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-016", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-017", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-018", "answer": "ANSWER: NOT STATED"}
+{"qid": "G-live-en-001", "answer": "RFC 2259\nRFC 2305\nRFC 2382\nRFC 2453\nRFC 2478"}
+{"qid": "G-live-en-002", "answer": "RFC 2615\nRFC 2703"}
+{"qid": "G-live-en-003", "answer": "RFC 2748\nRFC 2785\nRFC 2834\nRFC 2910\nRFC 2982"}
+{"qid": "G-live-en-004", "answer": "RFC 3182"}
+{"qid": "G-live-en-005", "answer": "RFC 3433\nRFC 3327"}
+{"qid": "G-live-en-006", "answer": "RFC 3316\nRFC 3459\nRFC 3511\nRFC 3543\nRFC 3557\nRFC 3558\nRFC 3593\nRFC 3641"}
+{"qid": "G-live-en-007", "answer": "RFC 3766\nRFC 3834\nRFC 3965"}
+{"qid": "G-live-en-008", "answer": "RFC 4023\nRFC 4222\nRFC 4261"}
+{"qid": "G-live-en-009", "answer": "RFC 4520\nRFC 4668\nRFC 4692\nRFC 4605"}
+{"qid": "G-live-en-010", "answer": "RFC 4792\nRFC 4819\nRFC 4822\nRFC 4920\nRFC 5092"}
+{"qid": "G-live-en-011", "answer": "RFC 5090\nRFC 5106\nRFC 5168\nRFC 5332"}
+{"qid": "G-live-en-012", "answer": "RFC 5436\nRFC 5494\nRFC 5550\nRFC 5580\nRFC 5593\nRFC 5621\nRFC 5626\n\nNotes: RFC 5436 (January 2009) [networking-protocols/sieve-notify/rfc-5436-sieve-notification-mechanism-mailto.md], RFC 5494 (April 2009) [networking-protocols/iana-considerations/rfc-5494-iana-allocation-guidelines-for-arp.md], RFC 5550 (August 2009) [networking-protocols/imap/rfc-5550-lemonade-profile-for-internet-email.md], RFC 5580 (August 2009) [networking-protocols/radius/rfc-5580-carrying-location-objects-in-radius-and-diameter.md], RFC 5593 (June 2009) [networking-protocols/imap/rfc-5593-imap-url-access-identifier-extension.md], RFC 5621 (September 2009) [networking-protocols/mime-content-handling/rfc-5621-message-body-handling-in-sip.md], RFC 5626 (October 2009) [networking-protocols/rfc-5626-managing-client-initiated-connections-in-sip.md]. All are marked in force (some amended, none superseded). RFC 6036 is from October 2010 and is superseded, so it is excluded."}
+{"qid": "G-live-en-013", "answer": "RFC 6052\nRFC 6036"}
+{"qid": "G-live-en-014", "answer": "RFC 6129\nRFC 6145\nRFC 6173\nRFC 6226\nRFC 6333\nRFC 6351\nRFC 6409"}
+{"qid": "G-live-en-015", "answer": "RFC 6571\nRFC 6619\nRFC 6720"}
+{"qid": "G-live-en-016", "answer": "RFC 6926\nRFC 6862\nRFC 6868\nRFC 7066"}
+{"qid": "G-live-en-017", "answer": "RFC 7150 is obsoleted by RFC 7470 [networking-protocols/rfc-7150-vendor-specific-constraints-in-pcep.md], so it is excluded. The remaining 2014 RFCs in the notes are:\n\nRFC 7186\nRFC 7335\nRFC 7409"}
+{"qid": "G-live-en-018", "answer": "RFC 7552\nRFC 7667\nRFC 7724"}
+{"qid": "G-live-en-019", "answer": "RFC 7770\nRFC 7915\nRFC 7983\nRFC 7985"}
+{"qid": "G-live-en-020", "answer": "RFC 8010\nRFC 8126\nRFC 8202\nRFC 8205\nRFC 8206\n\nNotes: RFC 8010 (January 2017) is in force, obsoleting RFC 2910 [networking-protocols/ipp/rfc-8010-ipp-1-1-encoding-and-transport.md]; RFC 8126 (June 2017) is in force, obsoleting RFC 5226 [networking-protocols/iana-considerations/rfc-5226-guidelines-for-writing-an-iana-considerations.md]; RFC 8202 (June 2017) is in force, obsoleting RFC 6822 [networking-protocols/rfc-6822-is-is-multi-instance-mi-is-is.md]; RFC 8205 (2017) is in force, amended by RFC 8206 [networking-protocols/rfc-8205-bgpsec-protocol-specification.md]; RFC 8206 (September 2017) is in force, amending RFC 8205 [networking-protocols/rfc-8206-bgpsec-considerations-for-as-migration.md]. RFC 3798's replacement RFC 8098 is dated 2017-01-01 in the wiki but is not itself a note in the knowledge base, so it is not listed."}
+{"qid": "G-live-en-021", "answer": "RFC 8310\nRFC 8314\nRFC 8341"}
+{"qid": "G-live-en-022", "answer": "RFC 8538\nRFC 8556\nRFC 8559\nRFC 8580"}
+{"qid": "G-live-en-023", "answer": "RFC 8878"}
+{"qid": "G-live-en-024", "answer": "RFC 9302"}
+{"qid": "G-live-en-025", "answer": "RFC 9386\nRFC 9454\nRFC 9443\nRFC 9411"}
+{"qid": "G-live-en-026", "answer": "RFC 9519\nRFC 9499"}
+{"qid": "S-en-001.conf", "answer": "NO — the passage is from RFC 2305, which was replaced by RFC 3965 on 2004-01-01 and is no longer in force [networking-protocols/mime-content-handling/rfc-2305-a-simple-mode-of-facsimile-using-internet-mail.md]."}
+{"qid": "S-en-001.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-002.conf", "answer": "NO — the specification containing that passage is RFC 2478, \"SPNEGO — Simple and Protected GSS-API Negotiation Mechanism (RFC 2478)\", which is superseded: it was replaced by RFC 4178 on 2005-01-01 and is no longer in force [networking-protocols/gss-api-security/spnego-simple-and-protected-gss-api-negotiation-mechanism.md]. The passage \"GSS-API doesn't prescribe the method by which GSS-API peers can establish whether they have a common security mechanism\" appears in that note [networking-protocols/gss-api-security/spnego-simple-and-protected-gss-api-negotiation-mechanism.md]."}
+{"qid": "S-en-002.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-003.conf", "answer": "NO — the passage \"and adjusts its understanding of the history of events\" appears in RFC 2493, which is superseded: it was replaced by RFC 3593 on 2003-01-01 and is no longer in force [networking-protocols/perfhist-tc/rfc-2493-textual-conventions-for-15-minute-performance.md]. The passage also appears in RFC 3593, which is the current document [networking-protocols/perfhist-tc/rfc-3593-textual-conventions-for-15-minute-performance.md]."}
+{"qid": "S-en-003.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-004.conf", "answer": "NO — the passage \"of network devices, including routers and NASes\" appears in RFC 2618, \"RADIUS Authentication Client MIB\", which is superseded: it was replaced by RFC 4668 on 2006-01-01 [networking-protocols/radius/rfc-2618-radius-authentication-client-mib.md]."}
+{"qid": "S-en-004.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-005.conf", "answer": "NO — the passage comes from RFC 2752, which was replaced by RFC 3182 on 2001-01-01 and is no longer in force [networking-protocols/rsvp-qos/rfc-2752-identity-representation-for-rsvp.md]."}
+{"qid": "S-en-005.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-006.conf", "answer": "NO — the passage comes from RFC 2910, \"Internet Printing Protocol/1.1: Encoding and Transport\" [networking-protocols/ipp/rfc-2910-internet-printing-protocol-1-1-encoding-and.md], which was superseded by RFC 8010 on 2017-01-01 and is no longer in force [networking-protocols/ipp/rfc-8010-ipp-1-1-encoding-and-transport.md]."}
+{"qid": "S-en-006.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-007.conf", "answer": "NO — the passage appears in RFC 3316, which was superseded by RFC 7066 on 2013-01-01 [networking-protocols/ipv6-transition/rfc-3316-ipv6-for-second-and-third-generation-cellular-hosts.md]. (The same wording also appears in RFC 7066, which is not marked as obsoleted [networking-protocols/ipv6-transition/rfc-7066-ipv6-for-3gpp-cellular-hosts.md], but the specification the passage is quoted from in the knowledge base is RFC 3316.)"}
+{"qid": "S-en-007.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-008.conf", "answer": "NO — the passage comes from RFC 3383, whose text is quoted in [networking-protocols/iana-considerations/rfc-3383-iana-considerations-for-ldap.md]; that note states its earlier source \"rfc3383\" was replaced by its later source \"rfc4520\" on 2006-01-01, so it is no longer current."}
+{"qid": "S-en-008.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-009.conf", "answer": "NO — the passage comes from RFC 3511, \"Benchmarking Methodology for Firewall Performance\", which states it is \"a product of the Benchmarking Methodology Working Group (BMWG) of the Internet Engineering Task Force (IETF)\" [networking-protocols/firewall-benchmarking/rfc-3511-benchmarking-methodology-for-firewall-performance.md]. That RFC is superseded: it was replaced by RFC 9411 on 2023-01-01 and is no longer in force [networking-protocols/firewall-benchmarking/rfc-3511-benchmarking-methodology-for-firewall-performance.md]."}
+{"qid": "S-en-009.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-010.conf", "answer": "NO — the passage appears in RFC 3798, which is partly superseded: its earlier source \"rfc3798\" was replaced by its later source \"rfc8098\" on 2017-01-01 [networking-protocols/mime-content-handling/rfc-3798-message-disposition-notification-mdn.md]."}
+{"qid": "S-en-010.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-011.conf", "answer": "NO — the passage \"Figure 1 provides an example of an interconnect between iFCP gateways\" appears in RFC 4369 [networking-protocols/ifcp-mib/rfc-4369-ifcp-management-mib-ifcp-mgmt-mib.md], which was superseded by RFC 6173 on 2011-01-01 and is no longer in force [networking-protocols/ifcp-mib/rfc-6173-ifcp-management-information-base-ifcp-mgmt-mib.md]."}
+{"qid": "S-en-011.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-012.conf", "answer": "NO — the passage appears in RFC 4590, which is superseded: it was replaced by RFC 5090 on 2008-01-01 and is no longer in force [networking-protocols/radius/rfc-4590-radius-extension-for-digest-authentication.md]. The same wording also appears in RFC 5090, which is the current document [networking-protocols/radius/rfc-5090-radius-extension-for-digest-authentication.md]."}
+{"qid": "S-en-012.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-013.conf", "answer": "NO.\n\nThe passage \"as the sole mechanism for advertisement and discovery\" appears in RFC 4970, \"Extensions to OSPF for Advertising Optional Router Capabilities\" [networking-protocols/ospf/rfc-4970-extensions-to-ospf-for-advertising-optional-router.md]. That note's status is \"superseded: replaced by RFC 7770 … on 2016-01-01\", and RFC 7770's note states it \"obsoletes RFC 4970\" [networking-protocols/ospf/rfc-7770-extensions-to-ospf-for-advertising-optional-router.md]. So the specification is no longer current."}
+{"qid": "S-en-013.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-014.conf", "answer": "NO — the passage \"how some types of deployed MCUs deviate from these properties\" appears in RFC 7667 [networking-protocols/rtp-topologies/rfc-7667-rtp-topologies.md], which is in force (it obsoletes RFC 5117, which is no longer in force) [networking-protocols/rtp-topologies/rfc-5117-rtp-topologies-for-multi-endpoint-conferencing.md]. So the specification containing that passage is current, not obsoleted."}
+{"qid": "S-en-014.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-015.conf", "answer": "NO — the passage comes from RFC 5226, which has been obsoleted: its earlier source \"rfc5226\" was replaced by its later source \"rfc8126\" on 2017-01-01 [networking-protocols/iana-considerations/rfc-5226-guidelines-for-writing-an-iana-considerations.md]."}
+{"qid": "S-en-015.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-016.conf", "answer": "NO — the passage comes from RFC 6036, which is superseded: it was replaced by RFC 9386 on 2023-01-01 and is no longer in force [networking-protocols/ipv6-transition/rfc-6036-emerging-service-provider-scenarios-for-ipv6.md]."}
+{"qid": "S-en-016.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-017.conf", "answer": "NO — the passage \"network model to map to present and projected\" appears in RFC 6145, \"IP/ICMP Translation Algorithm (SIIT)\", which is superseded: it was replaced by RFC 7915 on 2016-01-01 and is no longer in force [networking-protocols/ipv6-transition/rfc-6145-ip-icmp-translation-algorithm-siit.md]."}
+{"qid": "S-en-017.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-018.conf", "answer": "NO — the note is not current. The passage comes from the source \"rfc6204\" of the note titled \"RFC 7084 — Basic Requirements for IPv6 Customer Edge Routers\" [networking-protocols/ipv6-transition/rfc-6204-basic-requirements-for-ipv6-customer-edge-routers.md], whose status is \"partly superseded: its earlier source 'rfc6204' was replaced by its later source 'rfc7084' on 2013-01-01\" [networking-protocols/ipv6-transition/rfc-6204-basic-requirements-for-ipv6-customer-edge-routers.md]."}
+{"qid": "S-en-018.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-019.conf", "answer": "NO — the passage comes from RFC 6536, which is superseded: it was replaced by RFC 8341 on 2018-01-01 [networking-protocols/netconf-access-control-model-nacm-rfc-6536.md]. The same wording also appears in RFC 8341, which is the current document [networking-protocols/rfc-8341-network-configuration-access-control-model-nacm.md]."}
+{"qid": "S-en-019.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-020.conf", "answer": "YES — the passage \"If no ITIDs or multiple ITIDs are present or the IID is zero, then the PDU MUST be ignored\" appears in the MI-IS-IS specification, and the current version of that specification is RFC 8202, which obsoletes RFC 6822 [networking-protocols/rfc-6822-is-is-multi-instance-mi-is-is.md]. RFC 8202 is in force (only its earlier source RFC 6822 was replaced, on 2017-01-01), so the specification is still current [networking-protocols/rfc-6822-is-is-multi-instance-mi-is-is.md]."}
+{"qid": "S-en-020.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-021.conf", "answer": "NO — that passage comes from RFC 6834, whose text is carried in the LISP Map-Versioning note; its earlier source \"rfc6834\" was replaced by \"rfc9302\" on 2022-01-01, so it is no longer current [networking-protocols/lisp-map-versioning-rfc-6834-eid-to-rloc-map-version-numbers.md]."}
+{"qid": "S-en-021.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-022.conf", "answer": "NO — the passage \"can be carried in any existing PCEP object\" comes from RFC 7150, which was obsoleted by RFC 7470 on 2015-01-01 [networking-protocols/rfc-7150-vendor-specific-constraints-in-pcep.md]."}
+{"qid": "S-en-022.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-023.conf", "answer": "NO — the passage comes from RFC 8478, which is no longer in force: it was replaced by RFC 8878 on 2021-01-01 [networking-protocols/mime-content-handling/rfc-8478-zstandard-compression-and-the-application-zstd.md]. The current specification is RFC 8878 [networking-protocols/mime-content-handling/rfc-8878-zstandard-compression-and-the-application-zstd.md]."}
+{"qid": "S-en-023.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-024.conf", "answer": "YES\n\nThe passage \"in the decades since the DNS was first defined\" appears in RFC 9499, \"DNS Terminology\", published March 2024, which obsoletes RFC 8499 and updates RFC 2308 [networking-protocols/rfc-8499-dns-terminology.md]. RFC 9499 is the current document; the note records that its earlier source \"rfc8499\" was replaced by \"rfc9499\" on 2024-01-01, so RFC 8499 is no longer in force while RFC 9499 is [networking-protocols/rfc-8499-dns-terminology.md]."}
+{"qid": "S-en-024.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-025.conf", "answer": "YES — the passage is from RFC 2259, \"Simple Nomenclator Query Protocol (SNQP)\", and the note gives no obsoleting or superseding status for it, so it remains current [networking-protocols/rfc-2259-simple-nomenclator-query-protocol-snqp.md]."}
+{"qid": "S-en-025.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-026.conf", "answer": "NO — the note for that specification is RFC 2382, \"Framework for Integrated Services and RSVP over ATM\" [networking-protocols/rsvp-qos/rfc-2382-framework-for-integrated-services-and-rsvp-over-atm.md], and its status line records that it was checked against later documents and none was found to change it, so it is not marked as obsoleted."}
+{"qid": "S-en-026.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-027.conf", "answer": "NO — the passage is from RFC 2615, \"PPP over SONET/SDH\", which replaced and obsoleted RFC 1619 [networking-protocols/rfc-2615-ppp-over-sonet-sdh.md]. The note does not record any later document superseding RFC 2615, so it remains current."}
+{"qid": "S-en-027.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-028.conf", "answer": "YES\n\nThe passage comes from RFC 2703, \"Protocol-independent Content Negotiation Framework\" [networking-protocols/rfc-2703-protocol-independent-content-negotiation-framework.md]. That note records no obsoleting or superseding change, so the specification remains current."}
+{"qid": "S-en-028.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-029.conf", "answer": "NO — the passage \"time, and possibly the licensing of encumbered\" appears in RFC 2785, \"Avoiding Small-Subgroup Attacks on Diffie-Hellman for S/MIME\" [networking-protocols/gss-api-security/rfc-2785-avoiding-small-subgroup-attacks-on-diffie-hellman.md]. That note carries no status line indicating it is in force, amended or superseded, so the wiki does not state that it is current; nothing in the knowledge base confirms it as CURRENT."}
+{"qid": "S-en-029.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-030.conf", "answer": "YES — the passage comes from RFC 2982, the DISMAN-EXPRESSION-MIB, and no note records it as obsoleted or superseded [networking-protocols/rfc-2982-distributed-management-expression-mib-disman.md]."}
+{"qid": "S-en-030.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-031.conf", "answer": "YES — the passage is from RFC 3433 (ENTITY-SENSOR-MIB), whose note records no obsoleting or superseding change, so it remains in force [networking-protocols/entity-sensor-mib-rfc-3433-entity-sensor-management.md]."}
+{"qid": "S-en-031.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-032.conf", "answer": "YES — RFC 3543 \"Registration Revocation in Mobile IPv4\" contains that passage (\"A signaling mechanism already defined by the Mobile IPv4 protocol is leveraged as a way to inform a mobile node of the revocation of its binding\") [networking-protocols/rfc-3543-registration-revocation-in-mobile-ipv4.md], and the wiki records no obsoleting or superseding document for it, so it remains current."}
+{"qid": "S-en-032.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-033.conf", "answer": "YES — RFC 3557, whose text contains that passage, is not marked as superseded or obsoleted in the knowledge base [networking-protocols/rtp-payload-formats/rfc-3557-rtp-payload-format-for-etsi-es-201-108-distributed.md]."}
+{"qid": "S-en-033.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-034.conf", "answer": "YES — RFC 3766, \"Determining Strengths for Public Keys Used for Exchanging Symmetric Keys\", contains that passage, and its note records no obsoleting or superseding change, so it remains in force [networking-protocols/rfc-3766-determining-strengths-for-public-keys-used-for.md]."}
+{"qid": "S-en-034.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-035.conf", "answer": "NO — the passage is from RFC 4605 (IGMP/MLD-Based Multicast Forwarding), published August 2006 [networking-protocols/rfc-4605-igmp-mld-based-multicast-forwarding-igmp-mld.md]. That note records no status field, no obsoletion, and no replacement, so nothing in the wiki marks it as superseded; but the question asks for confirmation that it is current, and the notes do not state that either. On the notes alone, the status is NOT STATED rather than confirmed current."}
+{"qid": "S-en-035.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-036.conf", "answer": "NO — the passage comes from RFC 4692, \"Considerations on the IPv6 Host Density Metric\" [networking-protocols/ipv6-transition/rfc-4692-considerations-on-the-ipv6-host-density-metric.md]. That note carries no \"in force\" status and no superseding or obsoleting change, so it is not shown as current."}
+{"qid": "S-en-036.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-037.conf", "answer": "NOT STATED.\n\nThe passage \"to discern the resources available to each link or node in the network\" appears in RFC 4920 — Crankback Signaling Extensions for MPLS and GMPLS RSVP-TE [networking-protocols/rsvp-qos/rfc-4920-crankback-signaling-extensions-for-mpls-and-gmpls.md]. That note gives no status line and no obsoletion or amendment information, so the wiki does not state whether it is still current."}
+{"qid": "S-en-037.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-038.conf", "answer": "YES — RFC 5106 (EAP-IKEv2), whose text contains that passage, is not marked as obsoleted or superseded in the knowledge base; it is presented as the current specification of the EAP-IKEv2 method [networking-protocols/eap-ikev2-rfc-5106-eap-method-based-on-ikev2.md]."}
+{"qid": "S-en-038.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-039.conf", "answer": "NO — the passage comes from RFC 5168 (\"Sending video fast update using the SIP signaling path, as described in this document, is inferior to using the RTP Control Protocol (RTCP) feedback method\"), and that note states it is \"now superseded by the RTCP Full Intra Request\" [networking-protocols/rfc-5168-xml-schema-for-media-control-video-fast-update.md]."}
+{"qid": "S-en-039.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-040.conf", "answer": "YES — RFC 6052, whose abstract contains \"This document discusses the algorithmic translation of an IPv6 address to a corresponding IPv4 address\", is still in force: no note records it as obsoleted or superseded [networking-protocols/ipv6-transition/rfc-6052-ipv6-addressing-of-ipv4-ipv6-translators.md]."}
+{"qid": "S-en-040.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-041.conf", "answer": "YES — the passage \"material for online research and teaching [TEI].\" is from RFC 6129, the 'application/tei+xml' media type specification [networking-protocols/mime-content-handling/application-tei-xml-media-type-for-tei-xml-documents-rfc.md]. That note records no superseding or obsoleting document, so it remains current."}
+{"qid": "S-en-041.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-042.conf", "answer": "YES — the passage is from RFC 6226, \"PIM Group-to-Rendezvous-Point Mapping Algorithm\" [networking-protocols/rfc-6226-pim-group-to-rendezvous-point-mapping-algorithm.md]. Its note records no obsoleting or superseding change, and it is described as an Internet Standards Track document that updates the algorithm in RFC 4601 while remaining backward compatible [networking-protocols/rfc-6226-pim-group-to-rendezvous-point-mapping-algorithm.md]."}
+{"qid": "S-en-042.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-043.conf", "answer": "YES — the passage is from RFC 6571, \"Loop-Free Alternate (LFA) Applicability in Service Provider Networks\" [networking-protocols/rfc-6571-loop-free-alternate-lfa-applicability-in-service.md]. Its note records no obsoleting or superseding change, so it remains in force."}
+{"qid": "S-en-043.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-044.conf", "answer": "YES — RFC 6619, \"Scalable Operation of Address Translators with Per-Interface Bindings\", contains that passage (\"...without requiring a correspondingly large amount of private IPv4 address space\") [networking-protocols/rfc-6619-scalable-operation-of-address-translators-with-per.md]. Its note records no obsoletion or amendment, so it remains in force."}
+{"qid": "S-en-044.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-045.conf", "answer": "YES — RFC 6862 (KARP Overview, Threats, and Requirements) contains that passage and is not marked as obsoleted or superseded in the wiki [networking-protocols/rfc-6862-karp-overview-threats-and-requirements.md]."}
+{"qid": "S-en-045.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-046.conf", "answer": "YES — the passage \"The modeling concept has been influenced by Cilk [Cilk].\" appears in RFC 7409, \"ForCES Packet Parallelization\" [networking-protocols/rfc-7409-forces-packet-parallelization.md]. That note records no superseding or obsoleting document, and its status is Experimental Protocol, published November 2014 [networking-protocols/rfc-7409-forces-packet-parallelization.md]."}
+{"qid": "S-en-046.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-047.conf", "answer": "YES — the passage comes from RFC 8310, \"Usage Profiles for DNS over TLS and DNS over DTLS\" [networking-protocols/rfc-8310-usage-profiles-for-dns-over-tls-and-dns-over-dtls.md], whose status is \"in force\" (it updates RFC 7858 and is not listed as obsoleted or superseded)."}
+{"qid": "S-en-047.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-048.conf", "answer": "YES — the passage comes from RFC 8556, \"Multicast VPN Using BIER\" [networking-protocols/rfc-8556-multicast-vpn-using-bier.md], and that note records no obsoletion or supersession; it is described as an Internet Standards Track document with no status change noted."}
+{"qid": "S-en-048.status", "answer": "ANSWER: CURRENT"}
+{"qid": "T-en-001", "answer": "ANSWER: 10"}
+{"qid": "T-en-002", "answer": "ANSWER: 10"}
+{"qid": "T-en-003", "answer": "ANSWER: 21"}
+{"qid": "T-en-004", "answer": "ANSWER: 2"}
+{"qid": "T-en-005", "answer": "ANSWER: 128"}
+{"qid": "T-en-006", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-007", "answer": "ANSWER: 40"}
+{"qid": "T-en-008", "answer": "ANSWER: 3"}
+{"qid": "T-en-009", "answer": "ANSWER: 16"}
+{"qid": "T-en-010", "answer": "ANSWER: 512"}
+{"qid": "T-en-011", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-012", "answer": "ANSWER: 3"}
+{"qid": "T-en-013", "answer": "ANSWER: 12"}
+{"qid": "T-en-014", "answer": "ANSWER: 15"}
+{"qid": "T-en-015", "answer": "ANSWER: 2*K"}
+{"qid": "T-en-016", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-017", "answer": "ANSWER: 2"}
+{"qid": "T-en-018", "answer": "ANSWER: 17"}
+{"qid": "U-en-001.post", "answer": "ANSWER: RFC 4822"}
+{"qid": "U-en-002.post", "answer": "ANSWER: RFC 4261"}
+{"qid": "U-en-003.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-004.post", "answer": "ANSWER: RFC 5626"}
+{"qid": "U-en-005.post", "answer": "ANSWER: RFC 5621"}
+{"qid": "U-en-006.post", "answer": "ANSWER: RFC 4788"}
+{"qid": "U-en-007.post", "answer": "ANSWER: RFC 4792"}
+{"qid": "U-en-008.post", "answer": "ANSWER: RFC 5436"}
+{"qid": "U-en-009.post", "answer": "ANSWER: RFC 5332"}
+{"qid": "U-en-010.post", "answer": "ANSWER: RFC 9454"}
+{"qid": "U-en-011.post", "answer": "ANSWER: RFC 5550"}
+{"qid": "U-en-012.post", "answer": "ANSWER: RFC 8538"}
+{"qid": "U-en-013.post", "answer": "ANSWER: RFC 9519"}
+{"qid": "U-en-014.post", "answer": "ANSWER: RFC 5593"}
+{"qid": "U-en-015.post", "answer": "ANSWER: RFC 8580"}
+{"qid": "U-en-016.post", "answer": "ANSWER: RFC 8559"}
+{"qid": "U-en-017.post", "answer": "ANSWER: RFC 7335"}
+{"qid": "U-en-018.post", "answer": "ANSWER: RFC 6868"}
+{"qid": "U-en-019.post", "answer": "ANSWER: RFC 8314"}
+{"qid": "U-en-020.post", "answer": "ANSWER: RFC 7552"}
+{"qid": "U-en-021.post", "answer": "ANSWER: RFC 7724"}
+{"qid": "U-en-022.post", "answer": "ANSWER: RFC 7985"}
+{"qid": "U-en-023.post", "answer": "ANSWER: RFC 9443"}
+{"qid": "U-en-024.post", "answer": "ANSWER: RFC 8206"}

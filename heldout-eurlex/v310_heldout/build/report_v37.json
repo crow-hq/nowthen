@@ -1,0 +1,29 @@
+{
+ "corpus": "eurlex",
+ "counts": {
+  "C": 15,
+  "G_live": 9,
+  "S": 42,
+  "T": 15,
+  "UH_xdoc": 24
+ },
+ "disjoint_from_v32_to_v39": true,
+ "gold_sha256": "729f6a6f291c857976f5867cca1c3d5d30b4a7687ee6bc4bb124cc9e1bf48b00",
+ "questions_total": 147,
+ "split": "v3.10-heldout-prod",
+ "year_only_baseline": {
+  "best_acc": 0.5238,
+  "best_threshold": "<=2014",
+  "best_youden": 0.0476,
+  "n_neg": 21,
+  "n_pos": 21,
+  "neg_year_range": [
+   2010,
+   2016
+  ],
+  "pos_year_range": [
+   2010,
+   2016
+  ]
+ }
+}

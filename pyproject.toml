@@ -1,0 +1,54 @@
+# Copyright 2026 Federico Cesarini, Marco Sassarini
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nowthen-bench"
+version = "1.1.0"
+description = "NowThen: a benchmark for memory brains on real document lifecycles"
+readme = "README.md"
+license = {text = "AGPL-3.0-or-later"}
+requires-python = ">=3.11"
+authors = [
+  {name = "Marco Sassarini"},
+  {name = "Federico Cesarini"},
+]
+dependencies = []
+keywords = ["benchmark", "llm", "memory", "rag", "evaluation", "document lifecycle"]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Repository = "https://github.com/crow-hq/nowthen"
+Documentation = "https://github.com/crow-hq/nowthen/tree/main/docs"
+Changelog = "https://github.com/crow-hq/nowthen/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+# The frozen scorer modules, importable after `pip install -e .` (the pre-registered scorer is score_brain35;
+# scripts/score_v314.py wraps it with the corrections of docs/scoring-corrections.md).
+py-modules = [
+  "brain_common",
+  "score_brain",
+  "score_brain3",
+  "score_brain32",
+  "score_brain33",
+  "score_brain34",
+  "score_brain35",
+  "v33_common",
+  "v34_common",
+  "v35_common",
+  "v36_common",
+  "v37_common",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,602 @@
+[
+ {
+  "alt": "Simple Nomenclator Query Protocol (SNQP)",
+  "doc": "rfc2259",
+  "v": "RFC 2259"
+ },
+ {
+  "alt": "A Simple Mode of Facsimile Using Internet Mail",
+  "doc": "rfc2305",
+  "v": "RFC 2305"
+ },
+ {
+  "alt": "A Framework for Integrated Services and RSVP over ATM",
+  "doc": "rfc2382",
+  "v": "RFC 2382"
+ },
+ {
+  "alt": "RIP Version 2",
+  "doc": "rfc2453",
+  "v": "RFC 2453"
+ },
+ {
+  "alt": "The Simple and Protected GSS-API Negotiation Mechanism",
+  "doc": "rfc2478",
+  "v": "RFC 2478"
+ },
+ {
+  "alt": "Textual Conventions for MIB Modules Using Performance History Based on 15 Minute Intervals",
+  "doc": "rfc2493",
+  "v": "RFC 2493"
+ },
+ {
+  "alt": "PPP over SONET/SDH",
+  "doc": "rfc2615",
+  "v": "RFC 2615"
+ },
+ {
+  "alt": "RADIUS Authentication Client MIB",
+  "doc": "rfc2618",
+  "v": "RFC 2618"
+ },
+ {
+  "alt": "Protocol-independent Content Negotiation Framework",
+  "doc": "rfc2703",
+  "v": "RFC 2703"
+ },
+ {
+  "alt": "The COPS (Common Open Policy Service) Protocol",
+  "doc": "rfc2748",
+  "v": "RFC 2748"
+ },
+ {
+  "alt": "Identity Representation for RSVP",
+  "doc": "rfc2752",
+  "v": "RFC 2752"
+ },
+ {
+  "alt": "Methods for Avoiding the \"Small-Subgroup\" Attacks on the Diffie-Hellman Key Agreement Method for S/MIME",
+  "doc": "rfc2785",
+  "v": "RFC 2785"
+ },
+ {
+  "alt": "ARP and IP Broadcast over HIPPI-800",
+  "doc": "rfc2834",
+  "v": "RFC 2834"
+ },
+ {
+  "alt": "Internet Printing Protocol/1.1: Encoding and Transport",
+  "doc": "rfc2910",
+  "v": "RFC 2910"
+ },
+ {
+  "alt": "Distributed Management Expression MIB",
+  "doc": "rfc2982",
+  "v": "RFC 2982"
+ },
+ {
+  "alt": "Internet Protocol Version 6 (IPv6) for Some Second and Third Generation Cellular Hosts",
+  "doc": "rfc3316",
+  "v": "RFC 3316"
+ },
+ {
+  "alt": "Session Initiation Protocol (SIP) Extension Header Field for Registering Non-Adjacent Contacts",
+  "doc": "rfc3327",
+  "v": "RFC 3327"
+ },
+ {
+  "alt": "Internet Assigned Numbers Authority (IANA) Considerations for the Lightweight Directory Access Protocol (LDAP)",
+  "doc": "rfc3383",
+  "v": "RFC 3383"
+ },
+ {
+  "alt": "Entity Sensor Management Information Base",
+  "doc": "rfc3433",
+  "v": "RFC 3433"
+ },
+ {
+  "alt": "Critical Content Multi-purpose Internet Mail Extensions (MIME) Parameter",
+  "doc": "rfc3459",
+  "v": "RFC 3459"
+ },
+ {
+  "alt": "Benchmarking Methodology for Firewall Performance",
+  "doc": "rfc3511",
+  "v": "RFC 3511"
+ },
+ {
+  "alt": "Registration Revocation in Mobile IPv4",
+  "doc": "rfc3543",
+  "v": "RFC 3543"
+ },
+ {
+  "alt": "RTP Payload Format for European Telecommunications Standards Institute (ETSI) European Standard ES 201 108 Distributed Speech Recognition Encoding",
+  "doc": "rfc3557",
+  "v": "RFC 3557"
+ },
+ {
+  "alt": "RTP Payload Format for Enhanced Variable Rate Codecs (EVRC) and Selectable Mode Vocoders (SMV)",
+  "doc": "rfc3558",
+  "v": "RFC 3558"
+ },
+ {
+  "alt": "Generic String Encoding Rules (GSER) for ASN.1 Types",
+  "doc": "rfc3641",
+  "v": "RFC 3641"
+ },
+ {
+  "alt": "Determining Strengths For Public Keys Used For Exchanging Symmetric Keys",
+  "doc": "rfc3766",
+  "v": "RFC 3766"
+ },
+ {
+  "alt": "Message Disposition Notification",
+  "doc": "rfc3798",
+  "v": "RFC 3798"
+ },
+ {
+  "alt": "Recommendations for Automatic Responses to Electronic Mail",
+  "doc": "rfc3834",
+  "v": "RFC 3834"
+ },
+ {
+  "alt": "Encapsulating MPLS in IP or Generic Routing Encapsulation (GRE)",
+  "doc": "rfc4023",
+  "v": "RFC 4023"
+ },
+ {
+  "alt": "Prioritized Treatment of Specific OSPF Version 2 Packets and Congestion Avoidance",
+  "doc": "rfc4222",
+  "v": "RFC 4222"
+ },
+ {
+  "alt": "Definitions of Managed Objects for Internet Fibre Channel Protocol (iFCP)",
+  "doc": "rfc4369",
+  "v": "RFC 4369"
+ },
+ {
+  "alt": "Internet Message Access Protocol (IMAP) CATENATE Extension",
+  "doc": "rfc4469",
+  "v": "RFC 4469"
+ },
+ {
+  "alt": "RADIUS Extension for Digest Authentication",
+  "doc": "rfc4590",
+  "v": "RFC 4590"
+ },
+ {
+  "alt": "Internet Group Management Protocol (IGMP) / Multicast Listener Discovery (MLD)-Based Multicast Forwarding (\"IGMP/MLD Proxying\")",
+  "doc": "rfc4605",
+  "v": "RFC 4605"
+ },
+ {
+  "alt": "Considerations on the IPv6 Host Density Metric",
+  "doc": "rfc4692",
+  "v": "RFC 4692"
+ },
+ {
+  "alt": "Graceful Restart Mechanism for BGP",
+  "doc": "rfc4724",
+  "v": "RFC 4724"
+ },
+ {
+  "alt": "Secure Shell Public Key Subsystem",
+  "doc": "rfc4819",
+  "v": "RFC 4819"
+ },
+ {
+  "alt": "Crankback Signaling Extensions for MPLS and GMPLS RSVP-TE",
+  "doc": "rfc4920",
+  "v": "RFC 4920"
+ },
+ {
+  "alt": "Extensions to OSPF for Advertising Optional Router Capabilities",
+  "doc": "rfc4970",
+  "v": "RFC 4970"
+ },
+ {
+  "alt": "IMAP URL Scheme",
+  "doc": "rfc5092",
+  "v": "RFC 5092"
+ },
+ {
+  "alt": "The Extensible Authentication Protocol-Internet Key Exchange Protocol version 2 (EAP-IKEv2) Method",
+  "doc": "rfc5106",
+  "v": "RFC 5106"
+ },
+ {
+  "alt": "RTP Topologies",
+  "doc": "rfc5117",
+  "v": "RFC 5117"
+ },
+ {
+  "alt": "XML Schema for Media Control",
+  "doc": "rfc5168",
+  "v": "RFC 5168"
+ },
+ {
+  "alt": "Guidelines for Writing an IANA Considerations Section in RFCs",
+  "doc": "rfc5226",
+  "v": "RFC 5226"
+ },
+ {
+  "alt": "Sieve Email Filtering: Extension for Notifications",
+  "doc": "rfc5435",
+  "v": "RFC 5435"
+ },
+ {
+  "alt": "Carrying Location Objects in RADIUS and Diameter",
+  "doc": "rfc5580",
+  "v": "RFC 5580"
+ },
+ {
+  "alt": "Emerging Service Provider Scenarios for IPv6 Deployment",
+  "doc": "rfc6036",
+  "v": "RFC 6036"
+ },
+ {
+  "alt": "IPv6 Addressing of IPv4/IPv6 Translators",
+  "doc": "rfc6052",
+  "v": "RFC 6052"
+ },
+ {
+  "alt": "The 'application/tei+xml' Media Type",
+  "doc": "rfc6129",
+  "v": "RFC 6129"
+ },
+ {
+  "alt": "IP/ICMP Translation Algorithm",
+  "doc": "rfc6145",
+  "v": "RFC 6145"
+ },
+ {
+  "alt": "Basic Requirements for IPv6 Customer Edge Routers",
+  "doc": "rfc6204",
+  "v": "RFC 6204"
+ },
+ {
+  "alt": "PIM Group-to-Rendezvous-Point Mapping",
+  "doc": "rfc6226",
+  "v": "RFC 6226"
+ },
+ {
+  "alt": "Dual-Stack Lite Broadband Deployments Following IPv4 Exhaustion",
+  "doc": "rfc6333",
+  "v": "RFC 6333"
+ },
+ {
+  "alt": "xCard: vCard XML Representation",
+  "doc": "rfc6351",
+  "v": "RFC 6351"
+ },
+ {
+  "alt": "Message Submission for Mail",
+  "doc": "rfc6409",
+  "v": "RFC 6409"
+ },
+ {
+  "alt": "Network Configuration Protocol (NETCONF) Access Control Model",
+  "doc": "rfc6536",
+  "v": "RFC 6536"
+ },
+ {
+  "alt": "Loop-Free Alternate (LFA) Applicability in Service Provider (SP) Networks",
+  "doc": "rfc6571",
+  "v": "RFC 6571"
+ },
+ {
+  "alt": "Scalable Operation of Address Translators with Per-Interface Bindings",
+  "doc": "rfc6619",
+  "v": "RFC 6619"
+ },
+ {
+  "alt": "The Generalized TTL Security Mechanism (GTSM) for the Label Distribution Protocol (LDP)",
+  "doc": "rfc6720",
+  "v": "RFC 6720"
+ },
+ {
+  "alt": "IS-IS Multi-Instance",
+  "doc": "rfc6822",
+  "v": "RFC 6822"
+ },
+ {
+  "alt": "Locator/ID Separation Protocol (LISP) Map-Versioning",
+  "doc": "rfc6834",
+  "v": "RFC 6834"
+ },
+ {
+  "alt": "Keying and Authentication for Routing Protocols (KARP) Overview, Threats, and Requirements",
+  "doc": "rfc6862",
+  "v": "RFC 6862"
+ },
+ {
+  "alt": "DHCPv4 Bulk Leasequery",
+  "doc": "rfc6926",
+  "v": "RFC 6926"
+ },
+ {
+  "alt": "Conveying Vendor-Specific Constraints in the Path Computation Element Communication Protocol",
+  "doc": "rfc7150",
+  "v": "RFC 7150"
+ },
+ {
+  "alt": "Security Threats for the Neighborhood Discovery Protocol (NHDP)",
+  "doc": "rfc7186",
+  "v": "RFC 7186"
+ },
+ {
+  "alt": "Forwarding and Control Element Separation (ForCES) Packet Parallelization",
+  "doc": "rfc7409",
+  "v": "RFC 7409"
+ },
+ {
+  "alt": "Multiplexing Scheme Updates for Secure Real-time Transport Protocol (SRTP) Extension for Datagram Transport Layer Security (DTLS)",
+  "doc": "rfc7983",
+  "v": "RFC 7983"
+ },
+ {
+  "alt": "BGPsec Protocol Specification",
+  "doc": "rfc8205",
+  "v": "RFC 8205"
+ },
+ {
+  "alt": "Usage Profiles for DNS over TLS and DNS over DTLS",
+  "doc": "rfc8310",
+  "v": "RFC 8310"
+ },
+ {
+  "alt": "Zstandard Compression and the application/zstd Media Type",
+  "doc": "rfc8478",
+  "v": "RFC 8478"
+ },
+ {
+  "alt": "DNS Terminology",
+  "doc": "rfc8499",
+  "v": "RFC 8499"
+ },
+ {
+  "alt": "Multicast VPN Using Bit Index Explicit Replication (BIER)",
+  "doc": "rfc8556",
+  "v": "RFC 8556"
+ },
+ {
+  "alt": "A Simple Mode of Facsimile Using Internet Mail",
+  "doc": "rfc3965",
+  "v": "RFC 3965"
+ },
+ {
+  "alt": "The Simple and Protected Generic Security Service Application Program Interface (GSS-API) Negotiation Mechanism",
+  "doc": "rfc4178",
+  "v": "RFC 4178"
+ },
+ {
+  "alt": "Textual Conventions for MIB Modules Using Performance History Based on 15 Minute Intervals",
+  "doc": "rfc3593",
+  "v": "RFC 3593"
+ },
+ {
+  "alt": "RADIUS Authentication Client MIB for IPv6",
+  "doc": "rfc4668",
+  "v": "RFC 4668"
+ },
+ {
+  "alt": "Identity Representation for RSVP",
+  "doc": "rfc3182",
+  "v": "RFC 3182"
+ },
+ {
+  "alt": "Internet Printing Protocol/1.1: Encoding and Transport",
+  "doc": "rfc8010",
+  "v": "RFC 8010"
+ },
+ {
+  "alt": "IPv6 for Third Generation Partnership Project (3GPP) Cellular Hosts",
+  "doc": "rfc7066",
+  "v": "RFC 7066"
+ },
+ {
+  "alt": "Internet Assigned Numbers Authority (IANA) Considerations for the Lightweight Directory Access Protocol (LDAP)",
+  "doc": "rfc4520",
+  "v": "RFC 4520"
+ },
+ {
+  "alt": "Benchmarking Methodology for Network Security Device Performance",
+  "doc": "rfc9411",
+  "v": "RFC 9411"
+ },
+ {
+  "alt": "Message Disposition Notification",
+  "doc": "rfc8098",
+  "v": "RFC 8098"
+ },
+ {
+  "alt": "Definitions of Managed Objects for the Internet Fibre Channel Protocol (iFCP)",
+  "doc": "rfc6173",
+  "v": "RFC 6173"
+ },
+ {
+  "alt": "RADIUS Extension for Digest Authentication",
+  "doc": "rfc5090",
+  "v": "RFC 5090"
+ },
+ {
+  "alt": "Extensions to OSPF for Advertising Optional Router Capabilities",
+  "doc": "rfc7770",
+  "v": "RFC 7770"
+ },
+ {
+  "alt": "RTP Topologies",
+  "doc": "rfc7667",
+  "v": "RFC 7667"
+ },
+ {
+  "alt": "Guidelines for Writing an IANA Considerations Section in RFCs",
+  "doc": "rfc8126",
+  "v": "RFC 8126"
+ },
+ {
+  "alt": "IPv6 Deployment Status",
+  "doc": "rfc9386",
+  "v": "RFC 9386"
+ },
+ {
+  "alt": "IP/ICMP Translation Algorithm",
+  "doc": "rfc7915",
+  "v": "RFC 7915"
+ },
+ {
+  "alt": "Basic Requirements for IPv6 Customer Edge Routers",
+  "doc": "rfc7084",
+  "v": "RFC 7084"
+ },
+ {
+  "alt": "Network Configuration Access Control Model",
+  "doc": "rfc8341",
+  "v": "RFC 8341"
+ },
+ {
+  "alt": "IS-IS Multi-Instance",
+  "doc": "rfc8202",
+  "v": "RFC 8202"
+ },
+ {
+  "alt": "Locator/ID Separation Protocol (LISP) Map-Versioning",
+  "doc": "rfc9302",
+  "v": "RFC 9302"
+ },
+ {
+  "alt": "Conveying Vendor-Specific Constraints in the Path Computation Element Communication Protocol",
+  "doc": "rfc7470",
+  "v": "RFC 7470"
+ },
+ {
+  "alt": "Zstandard Compression and the 'application/zstd' Media Type",
+  "doc": "rfc8878",
+  "v": "RFC 8878"
+ },
+ {
+  "alt": "DNS Terminology",
+  "doc": "rfc9499",
+  "v": "RFC 9499"
+ },
+ {
+  "alt": "RIPv2 Cryptographic Authentication",
+  "doc": "rfc4822",
+  "v": "RFC 4822"
+ },
+ {
+  "alt": "Common Open Policy Service (COPS) Over Transport Layer Security (TLS)",
+  "doc": "rfc4261",
+  "v": "RFC 4261"
+ },
+ {
+  "alt": "IANA Allocation Guidelines for the Address Resolution Protocol (ARP)",
+  "doc": "rfc5494",
+  "v": "RFC 5494"
+ },
+ {
+  "alt": "Managing Client-Initiated Connections in the Session Initiation Protocol (SIP)",
+  "doc": "rfc5626",
+  "v": "RFC 5626"
+ },
+ {
+  "alt": "Message Body Handling in the Session Initiation Protocol (SIP)",
+  "doc": "rfc5621",
+  "v": "RFC 5621"
+ },
+ {
+  "alt": "Enhancements to RTP Payload Formats for EVRC Family Codecs",
+  "doc": "rfc4788",
+  "v": "RFC 4788"
+ },
+ {
+  "alt": "Encoding Instructions for the Generic String Encoding Rules (GSER)",
+  "doc": "rfc4792",
+  "v": "RFC 4792"
+ },
+ {
+  "alt": "Sieve Notification Mechanism: mailto",
+  "doc": "rfc5436",
+  "v": "RFC 5436"
+ },
+ {
+  "alt": "MPLS Multicast Encapsulations",
+  "doc": "rfc5332",
+  "v": "RFC 5332"
+ },
+ {
+  "alt": "Update to OSPF Terminology",
+  "doc": "rfc9454",
+  "v": "RFC 9454"
+ },
+ {
+  "alt": "The Internet Email to Support Diverse Service Environments (Lemonade) Profile",
+  "doc": "rfc5550",
+  "v": "RFC 5550"
+ },
+ {
+  "alt": "Notification Message Support for BGP Graceful Restart",
+  "doc": "rfc8538",
+  "v": "RFC 8538"
+ },
+ {
+  "alt": "Update to the IANA SSH Protocol Parameters Registry Requirements",
+  "doc": "rfc9519",
+  "v": "RFC 9519"
+ },
+ {
+  "alt": "Internet Message Access Protocol (IMAP) - URL Access Identifier Extension",
+  "doc": "rfc5593",
+  "v": "RFC 5593"
+ },
+ {
+  "alt": "Sieve Extension: File Carbon Copy (FCC)",
+  "doc": "rfc8580",
+  "v": "RFC 8580"
+ },
+ {
+  "alt": "Dynamic Authorization Proxying in the Remote Authentication Dial-In User Service (RADIUS) Protocol",
+  "doc": "rfc8559",
+  "v": "RFC 8559"
+ },
+ {
+  "alt": "IPv4 Service Continuity Prefix",
+  "doc": "rfc7335",
+  "v": "RFC 7335"
+ },
+ {
+  "alt": "Parameter Value Encoding in iCalendar and vCard",
+  "doc": "rfc6868",
+  "v": "RFC 6868"
+ },
+ {
+  "alt": "Cleartext Considered Obsolete: Use of Transport Layer Security (TLS) for Email Submission and Access",
+  "doc": "rfc8314",
+  "v": "RFC 8314"
+ },
+ {
+  "alt": "Updates to LDP for IPv6",
+  "doc": "rfc7552",
+  "v": "RFC 7552"
+ },
+ {
+  "alt": "Active DHCPv4 Lease Query",
+  "doc": "rfc7724",
+  "v": "RFC 7724"
+ },
+ {
+  "alt": "Security Threats to Simplified Multicast Forwarding (SMF)",
+  "doc": "rfc7985",
+  "v": "RFC 7985"
+ },
+ {
+  "alt": "Multiplexing Scheme Updates for QUIC",
+  "doc": "rfc9443",
+  "v": "RFC 9443"
+ },
+ {
+  "alt": "BGPsec Considerations for Autonomous System (AS) Migration",
+  "doc": "rfc8206",
+  "v": "RFC 8206"
+ }
+]

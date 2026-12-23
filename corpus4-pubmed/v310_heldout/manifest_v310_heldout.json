@@ -1,0 +1,488 @@
+{
+ "split": "v3.10-heldout-prod",
+ "corpus": "pubmed",
+ "retracted": [
+  {
+   "orig_pmcid": "PMC9443073",
+   "notice_pmcid": "PMC13218210",
+   "title": "Repurposing food molecules as a potential BACE1 inhibitor for Alzheimer’s disease",
+   "journal": "Frontiers in Aging Neuroscience",
+   "pub_date": "2022-08-22",
+   "year": 2022,
+   "notice_title": "Retraction: Repurposing food molecules as a potential BACE1 inhibitor for Alzheimer's disease",
+   "notice_date": "2026-05-14",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC9381244",
+   "notice_pmcid": "PMC12904141",
+   "title": "Intangible Cultural Heritage Reproduction and Revitalization: Value Feedback, Practice, and Exploration Based on the IPA Model",
+   "journal": "Computational Intelligence and Neuroscience",
+   "pub_date": "2022-08-09",
+   "year": 2022,
+   "notice_title": "RETRACTION: Intangible Cultural Heritage Reproduction and Revitalization: Value Feedback, Practice, and Exploration Based on the IPA Model",
+   "notice_date": "2026-02-11",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC5469333",
+   "notice_pmcid": "PMC13189528",
+   "title": "Dysregulation of Fra1 expression by Wnt/β-catenin signalling promotes glioma aggressiveness through epithelial–mesenchymal transition",
+   "journal": "Bioscience Reports",
+   "pub_date": "2017-03-27",
+   "year": 2017,
+   "notice_title": "Retraction: Dysregulation of Fra1 expression by Wnt/β-catenin signalling promotes glioma aggressiveness through epithelial–mesenchymal transition",
+   "notice_date": "2026-05-13",
+   "license_orig": "http://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC10586705",
+   "notice_pmcid": "PMC13008093",
+   "title": "Utilization of solid mine waste in the building materials for 3D printing",
+   "journal": "PLOS One",
+   "pub_date": "2023-10-19",
+   "year": 2023,
+   "notice_title": "Retraction: Utilization of solid mine waste in the building materials for 3D printing",
+   "notice_date": "2026-03-23",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC4447448",
+   "notice_pmcid": "PMC12851436",
+   "title": "Jaeumganghwa-Tang Induces Apoptosis via the Mitochondrial Pathway and Lactobacillus Fermentation Enhances Its Anti-Cancer Activity in HT1080 Human Fibrosarcoma Cells",
+   "journal": "PLOS One",
+   "pub_date": "2015-05-28",
+   "year": 2015,
+   "notice_title": "Retraction: Jaeumganghwa-Tang Induces Apoptosis via the Mitochondrial Pathway and Lactobacillus Fermentation Enhances Its Anti-Cancer Activity in HT1080 Human Fibrosarcoma Cells",
+   "notice_date": "2026-01-28",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC9995134",
+   "notice_pmcid": "PMC13196623",
+   "title": "Therapeutic effects of Panax notoginseng saponins in rheumatoid arthritis: network pharmacology and experimental validation",
+   "journal": "Bioengineered",
+   "pub_date": "2023-01-24",
+   "year": 2023,
+   "notice_title": "Statement of Retraction: Therapeutic effects of Panax notoginseng saponins in rheumatoid arthritis: network pharmacology and experimental validation",
+   "notice_date": "2026-05-21",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC4591363",
+   "notice_pmcid": "PMC13143086",
+   "title": "Therapeutic Potential of Date Palm Pollen for Testicular Dysfunction Induced by Thyroid Disorders in Male Rats",
+   "journal": "PLOS One",
+   "pub_date": "2015-10-01",
+   "year": 2015,
+   "notice_title": "Retraction: Therapeutic Potential of Date Palm Pollen for Testicular Dysfunction Induced by Thyroid Disorders in Male Rats",
+   "notice_date": "2026-05-05",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC12283317",
+   "notice_pmcid": "PMC12894413",
+   "title": "From molecular mechanism to plant intervention: the bidirectional regulation of inflammation and oxidative stress in bone aging",
+   "journal": "Frontiers in Endocrinology",
+   "pub_date": "2025-07-09",
+   "year": 2025,
+   "notice_title": "Retraction: From molecular mechanism to plant intervention: the bidirectional regulation of inflammation and oxidative stress in bone aging",
+   "notice_date": "2026-01-29",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC4585153",
+   "notice_pmcid": "PMC13186445",
+   "title": "Interaction of fibrinogen and muramidase-released protein promotes the development of Streptococcus suis meningitis",
+   "journal": "Frontiers in Microbiology",
+   "pub_date": "2015-09-24",
+   "year": 2015,
+   "notice_title": "Retraction: Interaction of fibrinogen and muramidase-released protein promotes the development of Streptococcus suis meningitis",
+   "notice_date": "2026-05-05",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC5827893",
+   "notice_pmcid": "PMC12893222",
+   "title": "Qi-Dong-Huo-Xue-Yin Inhibits Inflammation in Acute Lung Injury in Mice via Toll-Like Receptor 4/Caveolin-1 Signaling",
+   "journal": "Evidence-based Complementary and Alternative Medicine : eCAM",
+   "pub_date": "2018-02-11",
+   "year": 2018,
+   "notice_title": "RETRACTION: Qi‐Dong‐Huo‐Xue‐Yin Inhibits Inflammation in Acute Lung Injury in Mice via Toll‐Like Receptor 4/Caveolin‐1 Signaling",
+   "notice_date": "2026-02-10",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC6273331",
+   "notice_pmcid": "PMC13101398",
+   "title": "Application of Super-Amphiphilic Silica-Nanogel Composites for Fast Removal of Water Pollutants",
+   "journal": "Molecules",
+   "pub_date": "2016-10-19",
+   "year": 2016,
+   "notice_title": "RETRACTED: Atta et al. Application of Super-Amphiphilic Silica-Nanogel Composites for Fast Removal of Water Pollutants. Molecules 2016, 21, 1392",
+   "notice_date": "2026-04-21",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC5456028",
+   "notice_pmcid": "PMC13086322",
+   "title": "Myogenic differentiation of VCP disease-induced pluripotent stem cells: A novel platform for drug discovery",
+   "journal": "PLoS ONE",
+   "pub_date": "2017-06-02",
+   "year": 2017,
+   "notice_title": "Retraction: Myogenic differentiation of VCP disease-induced pluripotent stem cells: A novel platform for drug discovery",
+   "notice_date": "2026-04-16",
+   "license_orig": "http://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC9894469",
+   "notice_pmcid": "PMC13143096",
+   "title": "Exploring novel fluorine-rich fuberidazole derivatives as hypoxic cancer inhibitors: Design, synthesis, pharmacokinetics, molecular docking, and DFT evaluations",
+   "journal": "PLOS One",
+   "pub_date": "2023-02-02",
+   "year": 2023,
+   "notice_title": "Retraction: Exploring novel fluorine-rich fuberidazole derivatives as hypoxic cancer inhibitors: Design, synthesis, pharmacokinetics, molecular docking, and DFT evaluations",
+   "notice_date": "2026-05-05",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC12688111",
+   "notice_pmcid": "PMC13016287",
+   "title": "Ph-triazole as a therapeutic agent for pancreatic cancer: Synthesis, in silico, and in vitro evaluation",
+   "journal": "PLOS One",
+   "pub_date": "2025-12-09",
+   "year": 2025,
+   "notice_title": "Retraction: Ph-triazole as a therapeutic agent for pancreatic cancer: Synthesis, in silico, and in vitro evaluation",
+   "notice_date": "2026-03-25",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC12301299",
+   "notice_pmcid": "PMC13191897",
+   "title": "Predictive modeling of surgical outcomes in lumbar stenosis and degenerative scoliosis using 3D gait-based spine-pelvic compensation analysis",
+   "journal": "Frontiers in Surgery",
+   "pub_date": "2025-07-14",
+   "year": 2025,
+   "notice_title": "Retraction: Predictive modeling of surgical outcomes in lumbar stenosis and degenerative scoliosis using 3D gait-based spine-pelvic compensation analysis",
+   "notice_date": "2026-05-07",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC9232449",
+   "notice_pmcid": "PMC13124828",
+   "title": "Alleviation of nicotine-induced reproductive disorder, clastogenicity, and histopathological alterations by fenugreek saponin bulk and nanoparticles in male rats",
+   "journal": "Environmental Science and Pollution Research International",
+   "pub_date": "2022-02-19",
+   "year": 2022,
+   "notice_title": "Retraction Note: Alleviation of nicotine-induced reproductive disorder, clastogenicity, and histopathological alterations by fenugreek saponin bulk and nanoparticles in male rats",
+   "notice_date": "2026-04-21",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC8648688",
+   "notice_pmcid": "PMC10698105",
+   "title": "IFIT1 modulates the proliferation, migration and invasion of pancreatic cancer cells via Wnt/β-catenin signaling",
+   "journal": "Cellular Oncology",
+   "pub_date": "2021-11-18",
+   "year": 2021,
+   "notice_title": "Retraction Note: IFIT1 modulates the proliferation, migration and invasion of pancreatic cancer cells via Wnt/β-catenin signaling",
+   "notice_date": "2023-10-30",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC10434046",
+   "notice_pmcid": "PMC12955482",
+   "title": "Long-Read Metagenomics of Marine Microbes Reveals Diversely Expressed Secondary Metabolites",
+   "journal": "Microbiology Spectrum",
+   "pub_date": "2023-07-06",
+   "year": 2023,
+   "notice_title": "Retraction for Huang et al., “Long-Read Metagenomics of Marine Microbes Reveals Diversely Expressed Secondary Metabolites",
+   "notice_date": "2026-01-29",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC7917213",
+   "notice_pmcid": "PMC12930266",
+   "title": "A Phase II, Single-Arm Study of Apatinib and Oral Etoposide in Heavily Pre-Treated Metastatic Breast Cancer",
+   "journal": "Frontiers in Oncology",
+   "pub_date": "2021-02-15",
+   "year": 2021,
+   "notice_title": "Retraction: A phase II, single-arm study of apatinib and oral etoposide in heavily pre-treated metastatic breast cancer",
+   "notice_date": "2026-02-10",
+   "license_orig": "http://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC8051777",
+   "notice_pmcid": "PMC13086296",
+   "title": "Knowledge and attitude of the communities towards COVID-19 and associated factors among Gondar City residents, northwest Ethiopia: A community based cross-sectional study",
+   "journal": "PLoS ONE",
+   "pub_date": "2021-04-16",
+   "year": 2021,
+   "notice_title": "Retraction: Knowledge and attitude of the communities towards COVID-19 and associated factors among Gondar City residents, northwest Ethiopia: A community based cross-sectional study",
+   "notice_date": "2026-04-16",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC7084861",
+   "notice_pmcid": "PMC13027617",
+   "title": "Rosa davurica Pall. Improves Propionibacterium acnes-Induced Inflammatory Responses in Mouse Ear Edema Model and Suppresses Pro-Inflammatory Chemokine Production via MAPK and NF-κB Pathways in HaCaT Cells",
+   "journal": "International Journal of Molecular Sciences",
+   "pub_date": "2020-03-03",
+   "year": 2020,
+   "notice_title": "RETRACTED: Hwang et al. Rosa davurica Pall. Improves Propionibacterium acnes-Induced Inflammatory Responses in Mouse Ear Edema Model and Suppresses Pro-Inflammatory Chemokine Production via MAPK and NF-κB Pathways in HaCaT Cells. Int. J. Mol. Sci. 2020, 21, 1717",
+   "notice_date": "2026-03-27",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC5675668",
+   "notice_pmcid": "PMC13112270",
+   "title": "microRNA-526b servers as a prognostic factor and exhibits tumor suppressive property by targeting Sirtuin 7 in hepatocellular carcinoma",
+   "journal": "Oncotarget",
+   "pub_date": "2017-09-23",
+   "year": 2017,
+   "notice_title": "Retraction: microRNA526b servers as a prognostic factor and exhibits tumor suppressive property by targeting Sirtuin 7 in hepatocellular carcinoma",
+   "notice_date": "2026-04-24",
+   "license_orig": "http://creativecommons.org/licenses/by/3.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC6246772",
+   "notice_pmcid": "PMC13089785",
+   "title": "ANRIL promotes chemoresistance via disturbing expression of ABCC1 by regulating the expression of Let-7a in colorectal cancer",
+   "journal": "Bioscience Reports",
+   "pub_date": "2018-11-21",
+   "year": 2018,
+   "notice_title": "Retraction: ANRIL promotes chemoresistance via disturbing expression of ABCC1 by regulating the expression of Let-7a in colorectal cancer",
+   "notice_date": "2026-03-26",
+   "license_orig": "http://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "orig_pmcid": "PMC10877004",
+   "notice_pmcid": "PMC12896213",
+   "title": "Rhodomyrtus tomentosa (Aiton) Hassk. (haramonting) protects against allethrin-exposed pulmo damage in rats: mechanistic interleukins",
+   "journal": "Frontiers in Pharmacology",
+   "pub_date": "2024-02-06",
+   "year": 2024,
+   "notice_title": "Retraction: Rhodomyrtus tomentosa (Aiton) Hassk. (haramonting) protects against allethrin-exposed pulmo damage in rats: mechanistic interleukins",
+   "notice_date": "2026-01-29",
+   "license_orig": "https://creativecommons.org/licenses/by/4.0/",
+   "license_notice": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "controls": [
+  {
+   "pmcid": "PMC4601266",
+   "title": "Driving biomass breakdown through engineered cellulosomes",
+   "journal": "Bioengineered",
+   "pub_date": "2015-06-11",
+   "year": 2015,
+   "license": "http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "pmcid": "PMC4601512",
+   "title": "Effects of different media supplements on the production of an active recombinant plant peroxidase in a Pichia pastoris Δoch1 strain",
+   "journal": "Bioengineered",
+   "pub_date": "2015-04-02",
+   "year": 2015,
+   "license": "http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "pmcid": "PMC4613705",
+   "title": "The regulation of mitochondrial transcription factor A (Tfam) expression during skeletal muscle cell differentiation",
+   "journal": "Bioscience Reports",
+   "pub_date": "2015-06-25",
+   "year": 2015,
+   "license": "http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "pmcid": "PMC5293553",
+   "title": "Genomic analyses of multidrug resistant Pseudomonas aeruginosa PA1 resequenced by single-molecule real-time sequencing",
+   "journal": "Bioscience Reports",
+   "pub_date": "2016-11-29",
+   "year": 2016,
+   "license": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC5757167",
+   "title": "Discriminant WSRC for Large-Scale Plant Species Recognition",
+   "journal": "Computational Intelligence and Neuroscience",
+   "pub_date": "2017-12-25",
+   "year": 2017,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC5757164",
+   "title": "Selection of the Optimal Algorithm for Real-Time Estimation of Beta Band Power during DBS Surgeries in Patients with Parkinson's Disease",
+   "journal": "Computational Intelligence and Neuroscience",
+   "pub_date": "2017-12-24",
+   "year": 2017,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC7920890",
+   "title": "An update of the Worldwide Integrated Assessment (WIA) on systemic insecticides. Part 1: new molecules, metabolism, fate, and transport",
+   "journal": "Environmental Science and Pollution Research International",
+   "pub_date": "2017-11-05",
+   "year": 2017,
+   "license": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC8298369",
+   "title": "A kinetic study for the Fenton and photo-Fenton paracetamol degradation in an annular photoreactor",
+   "journal": "Environmental Science and Pollution Research International",
+   "pub_date": "2018-09-18",
+   "year": 2018,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC6317105",
+   "title": "Medicinal Plants Used in the Treatment of Mental and Neurological Disorders in Ghana",
+   "journal": "Evidence-based Complementary and Alternative Medicine : eCAM",
+   "pub_date": "2018-12-20",
+   "year": 2018,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC11410445",
+   "title": "Fufang Xueshuantong for Diabetic Kidney Disease: A Systematic Review and Meta-Analysis",
+   "journal": "Evidence-based Complementary and Alternative Medicine : eCAM",
+   "pub_date": "2020-11-12",
+   "year": 2020,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC9549381",
+   "title": "Mind–Body Exercises for Non-motor Symptoms of Patients With Parkinson’s Disease: A Systematic Review and Meta-Analysis",
+   "journal": "Frontiers in Aging Neuroscience",
+   "pub_date": "2021-12-03",
+   "year": 2021,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC8867082",
+   "title": "Effects of Anosognosia on Static and Dynamic Amplitudes of Low-Frequency Fluctuation in Mild Cognitive Impairment",
+   "journal": "Frontiers in Aging Neuroscience",
+   "pub_date": "2021-09-07",
+   "year": 2021,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC8763682",
+   "title": "Sellar Region Lesions and Intracranial Aneurysms in the Era of Endoscopic Endonasal Approach",
+   "journal": "Frontiers in Endocrinology",
+   "pub_date": "2021-01-04",
+   "year": 2021,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC10204704",
+   "title": "Clinical Features and Management of Suboptimal Ovarian Response During in vitro Fertilization and Embryo Transfer: Analysis Based on a Retrospective Cohort Study",
+   "journal": "Frontiers in Endocrinology",
+   "pub_date": "2022-07-22",
+   "year": 2022,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC9881461",
+   "title": "Gut microbiota and calcium balance",
+   "journal": "Frontiers in Microbiology",
+   "pub_date": "2022-12-20",
+   "year": 2022,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC9847572",
+   "title": "Diversity of Lysis-Resistant Bacteria and Archaea in the Polyextreme Environment of Salar de Huasco",
+   "journal": "Frontiers in Microbiology",
+   "pub_date": "2022-04-25",
+   "year": 2022,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC10795173",
+   "title": "Primary hepatic squamous cell carcinoma: case report and systematic review of the literature",
+   "journal": "Frontiers in Oncology",
+   "pub_date": "2023-10-10",
+   "year": 2023,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC10786446",
+   "title": "Treating patients with platinum-sensitive extensive-stage small-cell lung cancer in a real-world setting",
+   "journal": "Frontiers in Oncology",
+   "pub_date": "2023-12-22",
+   "year": 2023,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC10797415",
+   "title": "Glucagon-like peptide-1 receptor agonists as add-on therapy to insulin for type 1 diabetes mellitus",
+   "journal": "Frontiers in Pharmacology",
+   "pub_date": "2023-03-16",
+   "year": 2023,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC10790757",
+   "title": "Brief isoflurane administration as an adjunct treatment to control organophosphate-induced convulsions and neuropathology",
+   "journal": "Frontiers in Pharmacology",
+   "pub_date": "2023-12-05",
+   "year": 2023,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC11703809",
+   "title": "Gastrocnemius muscle flap for coverage of knee defects in the injuries of popliteal artery: a clinical case report",
+   "journal": "Frontiers in Surgery",
+   "pub_date": "2024-12-24",
+   "year": 2024,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC12793105",
+   "title": "Meniscal attachment reconstruction combined with high tibial osteotomy in a patient with genu varum and posterior root injury of the lateral meniscus: a case report and brief review of the literature",
+   "journal": "Frontiers in Surgery",
+   "pub_date": "2025-12-29",
+   "year": 2025,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC13086175",
+   "title": "The Role of Accessible Hematological Markers in Bullous Pemphigoid: A Systematic Review",
+   "journal": "International Journal of Molecular Sciences",
+   "pub_date": "2025-12-28",
+   "year": 2025,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "pmcid": "PMC12958000",
+   "title": "Synergistic Efficacy of Gedatolisib and Darolutamide in Prostate Cancer to Overcome Resistance to Androgen-Targeted Therapy",
+   "journal": "International Journal of Molecular Sciences",
+   "pub_date": "2025-12-06",
+   "year": 2025,
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ]
+}

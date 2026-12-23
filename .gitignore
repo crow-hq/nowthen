@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+/dist/
+/build/
+.DS_Store
+# raw source downloads (scripts/fetch_sources.py)
+raw/
+runs/
+runs_*/
+# IETF RFC texts are not redistributed (see NOTICE); materialize them with: python scripts/fetch_sources.py rfc
+corpus3-ietf-rfc/v310_heldout/build/corpus/

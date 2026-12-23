@@ -1,0 +1,730 @@
+{
+ "split": "v3.10-heldout-prod",
+ "corpus": "eurlex",
+ "repealed": [
+  {
+   "celex": "32012R0029",
+   "year": 2012,
+   "doc_date": "2012-01-13",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 29/2012 of 13 January 2012 on marketing standards for olive oil (codification)",
+   "rep_celex": "32022R2104",
+   "rep_date": "2022-07-29",
+   "rep_title": "Commission Delegated Regulation (EU) 2022/2104 of 29 July 2022 supplementing Regulation (EU) No 1308/2013 of the European Parliament and of the Council as regards marketing standards for olive oil, and repealing Commissi",
+   "file": "32012R0029__en.xhtml"
+  },
+  {
+   "celex": "32014R0113",
+   "year": 2014,
+   "doc_date": "2014-02-04",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 113/2014 of 4 February 2014 concerning the classification of certain goods in the Combined Nomenclature",
+   "rep_celex": "32019R0648",
+   "rep_date": "2019-04-15",
+   "rep_title": "Commission Implementing Regulation (EU) 2019/648 of 15 April 2019 repealing Implementing Regulation (EU) No 113/2014 concerning the classification of certain goods in the Combined Nomenclature",
+   "file": "32014R0113__en.xhtml"
+  },
+  {
+   "celex": "32014R1331",
+   "year": 2014,
+   "doc_date": "2014-12-15",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 1331/2014 of 15 December 2014 making imports of stainless steel cold-rolled flat products originating in the People's Republic of China and Taiwan subject to registration",
+   "rep_celex": "32015R1206",
+   "rep_date": "2015-07-23",
+   "rep_title": "Commission Implementing Regulation (EU) 2015/1206 of 23 July 2015 terminating the anti-subsidy proceeding concerning imports of stainless steel cold-rolled flat products originating in the People's Republic of China and ",
+   "file": "32014R1331__en.xhtml"
+  },
+  {
+   "celex": "32010R0439",
+   "year": 2010,
+   "doc_date": "2010-05-19",
+   "act_type": "Regulation",
+   "title_en": "Regulation (EU) No 439/2010 of the European Parliament and of the Council of 19 May 2010 establishing a European Asylum Support Office",
+   "rep_celex": "32021R2303",
+   "rep_date": "2021-12-15",
+   "rep_title": "Regulation (EU) 2021/2303 of the European Parliament and of the Council of 15 December 2021 on the European Union Agency for Asylum and repealing Regulation (EU) No 439/2010",
+   "file": "32010R0439__en.xhtml"
+  },
+  {
+   "celex": "32010R1013",
+   "year": 2010,
+   "doc_date": "2010-11-10",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 1013/2010 of 10 November 2010 laying down implementing rules on the Union Fleet Policy as defined in Chapter III of Council Regulation (EC) No 2371/2002 (Codified version)",
+   "rep_celex": "32017R1756",
+   "rep_date": "2017-09-26",
+   "rep_title": "Commission Implementing Regulation (EU) 2017/1756 of 26 September 2017 repealing Regulation (EU) No 1013/2010 laying down implementing rules on the Union Fleet Policy as defined in Chapter III of Council Regulation (EC) ",
+   "file": "32010R1013__en.xhtml"
+  },
+  {
+   "celex": "32011R0201",
+   "year": 2011,
+   "doc_date": "2011-03-01",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 201/2011 of 1 March 2011 on the model of declaration of conformity to an authorised type of railway vehicle Text with EEA relevance",
+   "rep_celex": "32019R0250",
+   "rep_date": "2019-02-12",
+   "rep_title": "Commission Implementing Regulation (EU) 2019/250 of 12 February 2019 on the templates for ‘EC’ declarations and certificates for railway interoperability constituents and subsystems, on the model of declaration of confor",
+   "file": "32011R0201__en.xhtml"
+  },
+  {
+   "celex": "32010R0210",
+   "year": 2010,
+   "doc_date": "2010-02-25",
+   "act_type": "Regulation",
+   "title_en": "Implementing Regulation of the Council (EU) No 210/2010 of 25 February 2010 amending the lists of insolvency proceedings, winding-up proceedings and liquidators in Annexes A, B and C to Regulation (EC) No 1346/2000 on in",
+   "rep_celex": "32015R0848",
+   "rep_date": "2015-05-20",
+   "rep_title": "Regulation (EU) 2015/848 of the European Parliament and of the Council of 20 May 2015 on insolvency proceedings (recast)",
+   "file": "32010R0210__en.xhtml"
+  },
+  {
+   "celex": "32014R0252",
+   "year": 2014,
+   "doc_date": "2014-02-26",
+   "act_type": "Regulation",
+   "title_en": "Regulation (EU) No 252/2014 of the European Parliament and of the Council of 26 February 2014 amending Council Regulation (EC) No 774/94, as regards the implementing and delegated powers to be conferred on the Commission",
+   "rep_celex": "32015R0754",
+   "rep_date": "2015-04-29",
+   "rep_title": "Regulation (EU) 2015/754 of the European Parliament and of the Council of 29 April 2015 opening and providing for the administration of certain Union tariff quotas for high-quality beef, and for pigmeat, poultrymeat, whe",
+   "file": "32014R0252__en.xhtml"
+  },
+  {
+   "celex": "32013R1316",
+   "year": 2013,
+   "doc_date": "2013-12-11",
+   "act_type": "Regulation",
+   "title_en": "Regulation (EU) No 1316/2013 of the European Parliament and of the Council of 11 December 2013 establishing the Connecting Europe Facility, amending Regulation (EU) No 913/2010 and repealing Regulations (EC) No 680/2007 ",
+   "rep_celex": "32021R1153",
+   "rep_date": "2021-07-07",
+   "rep_title": "Regulation (EU) 2021/1153 of the European Parliament and of the Council of 7 July 2021 establishing the Connecting Europe Facility and repealing Regulations (EU) No 1316/2013 and (EU) No 283/2014 (Text with EEA relevance",
+   "file": "32013R1316__en.xhtml"
+  },
+  {
+   "celex": "32013R0385",
+   "year": 2013,
+   "doc_date": "2013-04-22",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 385/2013 of 22 April 2013 concerning the classification of certain goods in the Combined Nomenclature",
+   "rep_celex": "32024R3126",
+   "rep_date": "2024-12-09",
+   "rep_title": "Commission Implementing Regulation (EU) 2024/3126 of 9 December 2024 repealing Implementing Regulation (EU) No 385/2013 concerning the classification of certain goods in the Combined Nomenclature",
+   "file": "32013R0385__en.xhtml"
+  },
+  {
+   "celex": "32012R0258",
+   "year": 2012,
+   "doc_date": "2012-03-14",
+   "act_type": "Regulation",
+   "title_en": "Regulation (EU) No 258/2012 of the European Parliament and of the Council of 14 March 2012 implementing Article 10 of the United Nations’ Protocol against the illicit manufacturing of and trafficking in firearms, their p",
+   "rep_celex": "32025R0041",
+   "rep_date": "2024-12-19",
+   "rep_title": "Regulation (EU) 2025/41 of the European Parliament and of the Council of 19 December 2024 on import, export and transit measures for firearms, essential components and ammunition, implementing Article 10 of the United Na",
+   "file": "32012R0258__en.xhtml"
+  },
+  {
+   "celex": "32012R1106",
+   "year": 2012,
+   "doc_date": "2012-11-27",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 1106/2012 of 27 November 2012 implementing Regulation (EC) No 471/2009 of the European Parliament and of the Council on Community statistics relating to external trade with non-member countr",
+   "rep_celex": "32020R1197",
+   "rep_date": "2020-07-30",
+   "rep_title": "Commission Implementing Regulation (EU) 2020/1197 of 30 July 2020 laying down technical specifications and arrangements pursuant to Regulation (EU) 2019/2152 of the European Parliament and of the Council on European busi",
+   "file": "32012R1106__en.xhtml"
+  },
+  {
+   "celex": "32013R0642",
+   "year": 2013,
+   "doc_date": "2013-07-04",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 642/2013 of 4 July 2013 concerning the authorisation of niacin and niacinamide as feed additives for all animal species Text with EEA relevance",
+   "rep_celex": "32024R1194",
+   "rep_date": "2024-04-24",
+   "rep_title": "Commission Implementing Regulation (EU) 2024/1194 of 24 April 2024 concerning the renewal of the authorisation of nicotinic acid and niacinamide as feed additives for all animal species and repealing Implementing Regulat",
+   "file": "32013R0642__en.xhtml"
+  },
+  {
+   "celex": "32011R0885",
+   "year": 2011,
+   "doc_date": "2011-09-05",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 885/2011 of 5 September 2011 concerning the authorisation of Bacillus subtilis (ATCC PTA-6737) as a feed additive for chickens reared for laying, ducks for fattening, quails, ph",
+   "rep_celex": "32023R0366",
+   "rep_date": "2023-02-16",
+   "rep_title": "Commission Implementing Regulation (EU) 2023/366 of 16 February 2023 concerning the renewal of the authorisation of a preparation of Bacillus velezensis ATCC PTA-6737 as a feed additive for chickens for fattening, chicke",
+   "file": "32011R0885__en.xhtml"
+  },
+  {
+   "celex": "32015R1416",
+   "year": 2015,
+   "doc_date": "2015-08-20",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2015/1416 of 20 August 2015 concerning the authorisation of sodium bisulphate as feed additive for all animal species (Text with EEA relevance)",
+   "rep_celex": "32024R2393",
+   "rep_date": "2024-09-09",
+   "rep_title": "Commission Implementing Regulation (EU) 2024/2393 of 9 September 2024 concerning the renewal of the authorisation of sodium bisulphate and the authorisation of new uses of that substance as a feed additive for certain an",
+   "file": "32015R1416__en.xhtml"
+  },
+  {
+   "celex": "32013L0033",
+   "year": 2013,
+   "doc_date": "2013-06-26",
+   "act_type": "Directive",
+   "title_en": "Directive 2013/33/EU of the European Parliament and of the Council of 26 June 2013 laying down standards for the reception of applicants for international protection (recast)",
+   "rep_celex": "32024L1346",
+   "rep_date": "2024-05-14",
+   "rep_title": "Directive (EU) 2024/1346 of the European Parliament and of the Council of 14 May 2024 laying down standards for the reception of applicants for international protection",
+   "file": "32013L0033__en.xhtml"
+  },
+  {
+   "celex": "32011R0827",
+   "year": 2011,
+   "doc_date": "2011-08-12",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 827/2011 of 12 August 2011 concerning the classification of certain goods in the Combined Nomenclature",
+   "rep_celex": "32015R0182",
+   "rep_date": "2015-02-02",
+   "rep_title": "Commission Implementing Regulation (EU) 2015/182 of 2 February 2015 repealing Implementing Regulation (EU) No 827/2011 concerning the classification of certain goods in the Combined Nomenclature",
+   "file": "32011R0827__en.xhtml"
+  },
+  {
+   "celex": "32013L0032",
+   "year": 2013,
+   "doc_date": "2013-06-26",
+   "act_type": "Directive",
+   "title_en": "Directive 2013/32/EU of the European Parliament and of the Council of 26 June 2013 on common procedures for granting and withdrawing international protection (recast)",
+   "rep_celex": "32024R1348",
+   "rep_date": "2024-05-14",
+   "rep_title": "Regulation (EU) 2024/1348 of the European Parliament and of the Council of 14 May 2024 establishing a common procedure for international protection in the Union and repealing Directive 2013/32/EU",
+   "file": "32013L0032__en.xhtml"
+  },
+  {
+   "celex": "32015R1188",
+   "year": 2015,
+   "doc_date": "2015-04-28",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) 2015/1188 of 28 April 2015 implementing Directive 2009/125/EC of the European Parliament and of the Council with regard to ecodesign requirements for local space heaters (Text with EEA relevanc",
+   "rep_celex": "32024R1103",
+   "rep_date": "2024-04-18",
+   "rep_title": "Commission Regulation (EU) 2024/1103 of 18 April 2024 implementing Directive 2009/125/EC of the European Parliament and of the Council as regards ecodesign requirements for local space heaters and separate related contro",
+   "file": "32015R1188__en.xhtml"
+  },
+  {
+   "celex": "32015R0262",
+   "year": 2015,
+   "doc_date": "2015-02-17",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2015/262 of 17 February 2015 laying down rules pursuant to Council Directives 90/427/EEC and 2009/156/EC as regards the methods for the identification of equidae (Equine Passport R",
+   "rep_celex": "32019R2035",
+   "rep_date": "2019-06-28",
+   "rep_title": "Commission Delegated Regulation (EU) 2019/2035 of 28 June 2019 supplementing Regulation (EU) 2016/429 of the European Parliament and of the Council as regards rules for establishments keeping terrestrial animals and hatc",
+   "file": "32015R0262__en.xhtml"
+  },
+  {
+   "celex": "32016R1149",
+   "year": 2016,
+   "doc_date": "2016-04-15",
+   "act_type": "Regulation",
+   "title_en": "Commission Delegated Regulation (EU) 2016/1149 of 15 April 2016 supplementing Regulation (EU) No 1308/2013 of the European Parliament and of the Council as regards the national support programmes in the wine sector and a",
+   "rep_celex": "32022R2528",
+   "rep_date": "2022-10-17",
+   "rep_title": "Commission Delegated Regulation (EU) 2022/2528 of 17 October 2022 amending Delegated Regulation (EU) 2017/891 and repealing Delegated Regulations (EU) No 611/2014, (EU) 2015/1366 and (EU) 2016/1149 applicable to aid sche",
+   "file": "32016R1149__en.xhtml"
+  },
+  {
+   "celex": "32016R0919",
+   "year": 2016,
+   "doc_date": "2016-05-27",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) 2016/919 of 27 May 2016 on the technical specification for interoperability relating to the ‘control-command and signalling’ subsystems of the rail system in the European Union (Text with EEA r",
+   "rep_celex": "32023R1695",
+   "rep_date": "2023-08-10",
+   "rep_title": "Commission Implementing Regulation (EU) 2023/1695 of 10 August 2023 on the technical specification for interoperability relating to the control-command and signalling subsystems of the rail system in the European Union a",
+   "file": "32016R0919__en.xhtml"
+  },
+  {
+   "celex": "32016R1688",
+   "year": 2016,
+   "doc_date": "2016-09-20",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) 2016/1688 of 20 September 2016 amending Annex VII to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of",
+   "rep_celex": "32017R0706",
+   "rep_date": "2017-04-19",
+   "rep_title": "Commission Regulation (EU) 2017/706 of 19 April 2017 amending Annex VII to Regulation (EC) No 1907/2006 of the European Parliament and of the Council on the Registration, Evaluation, Authorisation and Restriction of Chem",
+   "file": "32016R1688__en.xhtml"
+  },
+  {
+   "celex": "32014L0088",
+   "year": 2014,
+   "doc_date": "2014-07-09",
+   "act_type": "Directive",
+   "title_en": "Commission Directive 2014/88/EU of 9 July 2014 amending Directive 2004/49/EC of the European Parliament and of the Council as regards common safety indicators and common methods of calculating accident costs Text with EE",
+   "rep_celex": "32016L0798",
+   "rep_date": "2016-05-11",
+   "rep_title": "Directive (EU) 2016/798 of the European Parliament and of the Council of 11 May 2016 on railway safety (recast) (Text with EEA relevance)",
+   "file": "32014L0088__en.xhtml"
+  }
+ ],
+ "in_force": [
+  {
+   "celex": "32010R0725",
+   "year": 2010,
+   "doc_date": "2010-08-12",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 725/2010 of 12 August 2010 adding to the 2010 fishing quotas certain quantities withheld in the year 2009 pursuant to Article 4(2) of Council Regulation (EC) No 847/96",
+   "file": "32010R0725__en.xhtml"
+  },
+  {
+   "celex": "32010R0875",
+   "year": 2010,
+   "doc_date": "2010-10-05",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 875/2010 of 5 October 2010 concerning the authorisation for 10 years of an additive in feedingstuffs Text with EEA relevance",
+   "file": "32010R0875__en.xhtml"
+  },
+  {
+   "celex": "32010R0461",
+   "year": 2010,
+   "doc_date": "2010-05-27",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 461/2010 of 27 May 2010 on the application of Article 101(3) of the Treaty on the Functioning of the European Union to categories of vertical agreements and concerted practices in the motor ",
+   "file": "32010R0461__en.xhtml"
+  },
+  {
+   "celex": "32011R1225",
+   "year": 2011,
+   "doc_date": "2011-11-28",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 1225/2011 of 28 November 2011 for the purposes of Articles 42 to 52, 57 and 58 of Council Regulation (EC) No 1186/2009 setting up a Community system of reliefs from customs duty",
+   "file": "32011R1225__en.xhtml"
+  },
+  {
+   "celex": "32011R1236",
+   "year": 2011,
+   "doc_date": "2011-11-29",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 1236/2011 of 29 November 2011 amending Regulation (EC) No 1828/2006 as regards investments through financial engineering instruments",
+   "file": "32011R1236__en.xhtml"
+  },
+  {
+   "celex": "32011R1036",
+   "year": 2011,
+   "doc_date": "2011-10-17",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 1036/2011 of 17 October 2011 fixing the interest rates to be used for calculating the costs of financing intervention measures comprising buying-in, storage and disposal for the",
+   "file": "32011R1036__en.xhtml"
+  },
+  {
+   "celex": "32012R1109",
+   "year": 2012,
+   "doc_date": "2012-11-23",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 1109/2012 of 23 November 2012 concerning the classification of certain goods in the Combined Nomenclature",
+   "file": "32012R1109__en.xhtml"
+  },
+  {
+   "celex": "32012R0489",
+   "year": 2012,
+   "doc_date": "2012-06-08",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 489/2012 of 8 June 2012 establishing implementing rules for the application of Article 16 of Regulation (EC) No 1925/2006 of the European Parliament and of the Council on the ad",
+   "file": "32012R0489__en.xhtml"
+  },
+  {
+   "celex": "32012R1021",
+   "year": 2012,
+   "doc_date": "2012-11-06",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 1021/2012 of 6 November 2012 concerning the authorisation of endo-1,4-beta-xylanase produced by Trichoderma reesei (ATCC PTA 5588) as a feed additive for minor poultry species o",
+   "file": "32012R1021__en.xhtml"
+  },
+  {
+   "celex": "32013L0053",
+   "year": 2013,
+   "doc_date": "2013-11-20",
+   "act_type": "Directive",
+   "title_en": "Directive 2013/53/EU of the European Parliament and of the Council of 20 November 2013 on recreational craft and personal watercraft and repealing Directive 94/25/EC Text with EEA relevance",
+   "file": "32013L0053__en.xhtml"
+  },
+  {
+   "celex": "32014L0075",
+   "year": 2014,
+   "doc_date": "2014-03-13",
+   "act_type": "Directive",
+   "title_en": "Commission Delegated Directive 2014/75/EU of 13 March 2014 amending, for the purposes of adapting to technical progress, Annex IV to Directive 2011/65/EU of the European Parliament and of the Council as regards an exempt",
+   "file": "32014L0075__en.xhtml"
+  },
+  {
+   "celex": "32013R0685",
+   "year": 2013,
+   "doc_date": "2013-07-15",
+   "act_type": "Regulation",
+   "title_en": "Council Regulation (EU) No 685/2013 of 15 July 2013 amending Regulation (EC) No 866/2004 on a regime under Article 2 of Protocol 10 to the Act of Accession as regards goods which are taken out of the areas under the effe",
+   "file": "32013R0685__en.xhtml"
+  },
+  {
+   "celex": "32013R1014",
+   "year": 2013,
+   "doc_date": "2013-10-22",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 1014/2013 of 22 October 2013 amending Regulations (EC) No 2380/2001, (EC) No 1289/2004, (EC) No 1455/2004, (EC) No 1800/2004, (EC) No 600/2005, (EU) No 874/2010, Implementing Re",
+   "file": "32013R1014__en.xhtml"
+  },
+  {
+   "celex": "32013R0483",
+   "year": 2013,
+   "doc_date": "2013-05-24",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 483/2013 of 24 May 2013 amending Annex III to Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products Text with EEA relevance",
+   "file": "32013R0483__en.xhtml"
+  },
+  {
+   "celex": "32015L0412",
+   "year": 2015,
+   "doc_date": "2015-03-11",
+   "act_type": "Directive",
+   "title_en": "Directive (EU) 2015/412 of the European Parliament and of the Council of 11 March 2015 amending Directive 2001/18/EC as regards the possibility for the Member States to restrict or prohibit the cultivation of genetically",
+   "file": "32015L0412__en.xhtml"
+  },
+  {
+   "celex": "32014R0898",
+   "year": 2014,
+   "doc_date": "2014-08-18",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 898/2014 of 18 August 2014 repealing the definitive anti-dumping duty on imports of powdered activated carbon originating in the People's Republic of China following an expiry r",
+   "file": "32014R0898__en.xhtml"
+  },
+  {
+   "celex": "32014R1090",
+   "year": 2014,
+   "doc_date": "2014-10-16",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 1090/2014 of 16 October 2014 approving permethrin as an existing active substance for use in biocidal products for product-types 8 and 18 Text with EEA relevance",
+   "file": "32014R1090__en.xhtml"
+  },
+  {
+   "celex": "32014R0336",
+   "year": 2014,
+   "doc_date": "2014-03-28",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 336/2014 of 28 March 2014 concerning the classification of certain goods in the Combined Nomenclature",
+   "file": "32014R0336__en.xhtml"
+  },
+  {
+   "celex": "32017R0747",
+   "year": 2015,
+   "doc_date": "2015-12-17",
+   "act_type": "Regulation",
+   "title_en": "Commission Delegated Regulation (EU) 2017/747 of 17 December 2015 supplementing Regulation (EU) No 806/2014 of the European Parliament and the Council with regard to the criteria relating to the calculation of ex ante co",
+   "file": "32017R0747__en.xhtml"
+  },
+  {
+   "celex": "32015R0759",
+   "year": 2015,
+   "doc_date": "2015-04-29",
+   "act_type": "Regulation",
+   "title_en": "Regulation (EU) 2015/759 of the European Parliament and of the Council of 29 April 2015 amending Regulation (EC) No 223/2009 on European statistics (Text with relevance for the EEA and Switzerland)",
+   "file": "32015R0759__en.xhtml"
+  },
+  {
+   "celex": "32015R0593",
+   "year": 2015,
+   "doc_date": "2015-04-14",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2015/593 of 14 April 2015 approving non-minor amendments to the specification for a name entered in the register of protected designations of origin and protected geographical indi",
+   "file": "32015R0593__en.xhtml"
+  },
+  {
+   "celex": "32016R0603",
+   "year": 2016,
+   "doc_date": "2016-04-18",
+   "act_type": "Regulation",
+   "title_en": "Council Implementing Regulation (EU) 2016/603 of 18 April 2016 implementing Regulation (EU) No 267/2012 concerning restrictive measures against Iran",
+   "file": "32016R0603__en.xhtml"
+  },
+  {
+   "celex": "32016R0114",
+   "year": 2016,
+   "doc_date": "2016-01-28",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) 2016/114 of 28 January 2016 implementing Regulation (EC) No 1177/2003 of the European Parliament and of the Council concerning Community statistics on income and living conditions (EU-SILC) as ",
+   "file": "32016R0114__en.xhtml"
+  },
+  {
+   "celex": "32016R1313",
+   "year": 2016,
+   "doc_date": "2016-08-01",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2016/1313 of 1 August 2016 amending Implementation Regulation (EU) No 540/2011 as regards the conditions of approval of the active substance glyphosate (Text with EEA relevance)",
+   "file": "32016R1313__en.xhtml"
+  }
+ ],
+ "amended": [
+  {
+   "celex": "32020R0148",
+   "year": 2020,
+   "doc_date": "2020-02-03",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2020/148 of 3 February 2020 concerning the authorisation of robenidine hydrochloride (Robenz 66G) as a feed additive for chickens for fattening and amending Regulation (EC) No 1800",
+   "amd_celex": "32025R1419",
+   "amd_date": "2025-07-17",
+   "amd_title": "Commission Implementing Regulation (EU) 2025/1419 of 17 July 2025 amending Implementing Regulations (EU) 2020/148, (EU) 2021/2094 and (EU) 2023/1172 as regards the name of the holder of the authorisation for feed additiv",
+   "file": "32020R0148__en.xhtml"
+  },
+  {
+   "celex": "32013R0141",
+   "year": 2013,
+   "doc_date": "2013-02-19",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 141/2013 of 19 February 2013 implementing Regulation (EC) No 1338/2008 of the European Parliament and of the Council on Community statistics on public health and health and safety at work, a",
+   "amd_celex": "32014R0068",
+   "amd_date": "2014-01-27",
+   "amd_title": "Commission Regulation (EU) No 68/2014 of 27 January 2014 amending Regulation (EU) No 141/2013 implementing Regulation (EC) No 1338/2008 of the European Parliament and of the Council on Community statistics on public heal",
+   "file": "32013R0141__en.xhtml"
+  },
+  {
+   "celex": "32009R1010",
+   "year": 2009,
+   "doc_date": "2009-10-22",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EC) No 1010/2009 of 22 October 2009 laying down detailed rules for the implementation of Council Regulation (EC) No 1005/2008 establishing a Community system to prevent, deter and eliminate illegal",
+   "amd_celex": "32013R0336",
+   "amd_date": "2013-04-12",
+   "amd_title": "Commission Implementing Regulation (EU) No 336/2013 of 12 April 2013 amending Regulation (EC) No 1010/2009 as regards administrative arrangements with third countries on catch certificates for marine fisheries products",
+   "file": "32009R1010__en.xhtml"
+  },
+  {
+   "celex": "32019R0066",
+   "year": 2019,
+   "doc_date": "2019-01-16",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2019/66 of 16 January 2019 on rules on uniform practical arrangements for the performance of official controls on plants, plant products and other objects in order to verify compli",
+   "amd_celex": "32020R0887",
+   "amd_date": "2020-06-26",
+   "amd_title": "Commission Implementing Regulation (EU) 2020/887 of 26 June 2020 amending Implementing Regulation (EU) 2019/66 as regards post-import checks of plants for planting",
+   "file": "32019R0066__en.xhtml"
+  },
+  {
+   "celex": "32020R1998",
+   "year": 2020,
+   "doc_date": "2020-12-07",
+   "act_type": "Regulation",
+   "title_en": "Council Regulation (EU) 2020/1998 of 7 December 2020 concerning restrictive measures against serious human rights violations and abuses",
+   "amd_celex": "32021R0371",
+   "amd_date": "2021-03-02",
+   "amd_title": "Council Implementing Regulation (EU) 2021/371 of 2 March 2021 implementing Regulation (EU) 2020/1998 concerning restrictive measures against serious human rights violations and abuses",
+   "file": "32020R1998__en.xhtml"
+  },
+  {
+   "celex": "32018R1542",
+   "year": 2018,
+   "doc_date": "2018-10-15",
+   "act_type": "Regulation",
+   "title_en": "Council Regulation (EU) 2018/1542 of 15 October 2018 concerning restrictive measures against the proliferation and use of chemical weapons",
+   "amd_celex": "32019R0084",
+   "amd_date": "2019-01-21",
+   "amd_title": "Council Implementing Regulation (EU) 2019/84 of 21 January 2019 implementing Regulation (EU) 2018/1542 concerning restrictive measures against the proliferation and use of chemical weapons",
+   "file": "32018R1542__en.xhtml"
+  },
+  {
+   "celex": "32018R0338",
+   "year": 2018,
+   "doc_date": "2018-03-07",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2018/338 of 7 March 2018 concerning the authorisation of a preparation of 6-phytase, produced by Aspergillus niger (DSM 25770) as feed additive for chickens for fattening, chickens",
+   "amd_celex": "32019R1290",
+   "amd_date": "2019-07-31",
+   "amd_title": "Commission Implementing Regulation (EU) 2019/1290 of 31 July 2019 amending Implementing Regulation (EU) 2018/338 as regards the minimum content of a preparation of 6-phytase, produced by Aspergillus niger (DSM 25770) as ",
+   "file": "32018R0338__en.xhtml"
+  },
+  {
+   "celex": "32009R0903",
+   "year": 2009,
+   "doc_date": "2009-09-28",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EC) No 903/2009 of 28 September 2009 concerning the authorisation of the preparation of Clostridium butyricum MIYAIRI 588 (FERM-P 1467) as a feed additive for chickens for fattening (holder of auth",
+   "amd_celex": "32013R0357",
+   "amd_date": "2013-04-18",
+   "amd_title": "Commission Implementing Regulation (EU) No 357/2013 of 18 April 2013 amending Regulation (EC) No 903/2009 and Implementing Regulation (EU) No 373/2011 as regards the minimum content of a preparation of Clostridium butyri",
+   "file": "32009R0903__en.xhtml"
+  },
+  {
+   "celex": "32020R0256",
+   "year": 2019,
+   "doc_date": "2019-12-16",
+   "act_type": "Regulation",
+   "title_en": "Commission Delegated Regulation (EU) 2020/256 of 16 December 2019 supplementing Regulation (EU) 2019/1700 of the European Parliament and of the Council by establishing a multiannual rolling planning (Text with EEA releva",
+   "amd_celex": "32020R2175",
+   "amd_date": "2020-10-20",
+   "amd_title": "Commission Delegated Regulation (EU) 2020/2175 of 20 October 2020 amending Delegated Regulation (EU) 2020/256 establishing a multiannual rolling planning",
+   "file": "32020R0256__en.xhtml"
+  },
+  {
+   "celex": "32009R0124",
+   "year": 2009,
+   "doc_date": "2009-02-10",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EC) No 124/2009 of 10 February 2009 setting maximum levels for the presence of coccidiostats or histomonostats in food resulting from the unavoidable carry-over of these substances in non-target fe",
+   "amd_celex": "32012R0610",
+   "amd_date": "2012-07-09",
+   "amd_title": "Commission Regulation (EU) No 610/2012 of 9 July 2012 amending Regulation (EC) No 124/2009 of 10 February 2009 setting maximum levels for the presence of coccidiostats or histomonostats in food resulting from the unavoid",
+   "file": "32009R0124__en.xhtml"
+  },
+  {
+   "celex": "32012R0564",
+   "year": 2012,
+   "doc_date": "2012-06-27",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 564/2012 of 27 June 2012 establishing budgetary ceilings for 2012 applicable to certain direct support schemes provided for in Council Regulation (EC) No 73/2009",
+   "amd_celex": "32013R0598",
+   "amd_date": "2013-06-24",
+   "amd_title": "Commission Implementing Regulation (EU) No 598/2013 of 24 June 2013 amending Implementing Regulation (EU) No 564/2012 establishing budgetary ceilings for 2012 applicable to certain direct support schemes provided for in ",
+   "file": "32012R0564__en.xhtml"
+  },
+  {
+   "celex": "32020R0464",
+   "year": 2020,
+   "doc_date": "2020-03-26",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2020/464 of 26 March 2020 laying down certain rules for the application of Regulation (EU) 2018/848 of the European Parliament and of the Council as regards the documents needed fo",
+   "amd_celex": "32020R2042",
+   "amd_date": "2020-12-11",
+   "amd_title": "Commission Implementing Regulation (EU) 2020/2042 of 11 December 2020 amending Implementing Regulation (EU) 2020/464 as regards its date of application and certain other dates that are relevant for the application of Reg",
+   "file": "32020R0464__en.xhtml"
+  },
+  {
+   "celex": "32013R0517",
+   "year": 2013,
+   "doc_date": "2013-05-13",
+   "act_type": "Regulation",
+   "title_en": "Council Regulation (EU) No 517/2013 of 13 May 2013 adapting certain regulations and decisions in the fields of free movement of goods, freedom of movement for persons, company law, competition policy, agriculture, food s",
+   "amd_celex": "32013R1307",
+   "amd_date": "2013-12-17",
+   "amd_title": "Regulation (EU) No 1307/2013 of the European Parliament and of the Council of 17 December 2013 establishing rules for direct payments to farmers under support schemes within the framework of the common agricultural polic",
+   "file": "32013R0517__en.xhtml"
+  },
+  {
+   "celex": "32018R1229",
+   "year": 2018,
+   "doc_date": "2018-05-25",
+   "act_type": "Regulation",
+   "title_en": "Commission Delegated Regulation (EU) 2018/1229 of 25 May 2018 supplementing Regulation (EU) No 909/2014 of the European Parliament and of the Council with regard to regulatory technical standards on settlement discipline",
+   "amd_celex": "32019R1689",
+   "amd_date": "2019-05-29",
+   "amd_title": "Commission Delegated Regulation (EU) 2019/1689 of 29 May 2019 correcting the Romanian language version of Delegated Regulation (EU) 2018/1229 supplementing Regulation (EU) No 909/2014 of the European Parliament and of th",
+   "file": "32018R1229__en.xhtml"
+  },
+  {
+   "celex": "32010R0042",
+   "year": 2010,
+   "doc_date": "2010-01-15",
+   "act_type": "Regulation",
+   "title_en": "Commission Regulation (EU) No 42/2010 of 15 January 2010 concerning the classification of certain goods in the Combined Nomenclature",
+   "amd_celex": "32012R0715",
+   "amd_date": "2012-07-30",
+   "amd_title": "Commission Implementing Regulation (EU) No 715/2012 of 30 July 2012 amending Regulation (EU) No 42/2010 concerning the classification of certain goods in the Combined Nomenclature",
+   "file": "32010R0042__en.xhtml"
+  },
+  {
+   "celex": "32013L0015",
+   "year": 2013,
+   "doc_date": "2013-05-13",
+   "act_type": "Directive",
+   "title_en": "Council Directive 2013/15/EU of 13 May 2013 adapting certain directives in the field of free movement of goods, by reason of the accession of the Republic of Croatia",
+   "amd_celex": "32014R0540",
+   "amd_date": "2014-04-16",
+   "amd_title": "Regulation (EU) No 540/2014 of the European Parliament and of the Council of 16 April 2014 on the sound level of motor vehicles and of replacement silencing systems, and amending Directive 2007/46/EC and repealing Direct",
+   "file": "32013L0015__en.xhtml"
+  },
+  {
+   "celex": "32013R1072",
+   "year": 2013,
+   "doc_date": "2013-09-24",
+   "act_type": "Regulation",
+   "title_en": "Regulation (EU) No 1072/2013 of the European Central Bank of 24 September 2013 concerning statistics on interest rates applied by monetary financial institutions (recast) (ECB/2013/34)",
+   "amd_celex": "32014R0756",
+   "amd_date": "2014-07-08",
+   "amd_title": "Regulation (EU) No 756/2014 of the European Central Bank of 8 July 2014 amending Regulation (EU) No 1072/2013 (ECB/2013/34) concerning statistics on interest rates applied by monetary financial institutions (ECB/2014/30)",
+   "file": "32013R1072__en.xhtml"
+  },
+  {
+   "celex": "32020R0884",
+   "year": 2020,
+   "doc_date": "2020-05-04",
+   "act_type": "Regulation",
+   "title_en": "Commission Delegated Regulation (EU) 2020/884 of 4 May 2020 derogating in respect of the year 2020 from Delegated Regulation (EU) 2017/891 as regards the fruit and vegetables sector and from Delegated Regulation (EU) 201",
+   "amd_celex": "32021R2027",
+   "amd_date": "2021-09-13",
+   "amd_title": "Commission Delegated Regulation (EU) 2021/2027 of 13 September 2021 amending Delegated Regulation (EU) 2020/884 as regards the derogations from Delegated Regulation (EU) 2016/1149 to address the crisis caused by the COVI",
+   "file": "32020R0884__en.xhtml"
+  },
+  {
+   "celex": "32020R1247",
+   "year": 2020,
+   "doc_date": "2020-09-02",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2020/1247 of 2 September 2020 operating deductions from fishing quotas available for certain stocks in 2020 on account of overfishing in the previous years",
+   "amd_celex": "32020R2006",
+   "amd_date": "2020-12-08",
+   "amd_title": "Commission Implementing Regulation (EU) 2020/2006 of 8 December 2020 operating deductions from fishing quotas available for certain stocks in 2020 on account of overfishing of other stocks in the previous years and amend",
+   "file": "32020R1247__en.xhtml"
+  },
+  {
+   "celex": "32013R0770",
+   "year": 2013,
+   "doc_date": "2013-08-08",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 770/2013 of 8 August 2013 operating deductions from fishing quotas available for certain stocks in 2013 on account of overfishing in the previous years",
+   "amd_celex": "32014R0072",
+   "amd_date": "2014-01-27",
+   "amd_title": "Commission Implementing Regulation (EU) No 72/2014 of 27 January 2014 amending Implementing Regulation (EU) No 770/2013 as regards deductions from the 2013 Portuguese quota for redfish in NAFO area 3LN",
+   "file": "32013R0770__en.xhtml"
+  },
+  {
+   "celex": "32018R0249",
+   "year": 2018,
+   "doc_date": "2018-02-15",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2018/249 of 15 February 2018 concerning the authorisation of taurine, beta-alanine, L-alanine, L-arginine, L-aspartic acid, L-histidine, D,L-isoleucine, L-leucine, L-phenylalanine,",
+   "amd_celex": "32018R1567",
+   "amd_date": "2018-10-18",
+   "amd_title": "Commission Implementing Regulation (EU) 2018/1567 of 18 October 2018 correcting Implementing Regulation (EU) 2018/249 concerning the authorisation of taurine, beta-alanine, L-alanine, L-arginine, L-aspartic acid, L-histi",
+   "file": "32018R0249__en.xhtml"
+  },
+  {
+   "celex": "32011R0887",
+   "year": 2011,
+   "doc_date": "2011-09-05",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) No 887/2011 of 5 September 2011 concerning the authorisation of a preparation of Enterococcus faecium CECT 4515 as feed additive for chickens for fattening (holder of the authorisa",
+   "amd_celex": "32017R0961",
+   "amd_date": "2017-06-07",
+   "amd_title": "Commission Implementing Regulation (EU) 2017/961 of 7 June 2017 concerning the authorisation of a preparation of Enterococcus faecium CECT 4515 as a feed additive for weaned piglets, and a new use in water for drinking f",
+   "file": "32011R0887__en.xhtml"
+  },
+  {
+   "celex": "32020R1201",
+   "year": 2020,
+   "doc_date": "2020-08-14",
+   "act_type": "Regulation",
+   "title_en": "Commission Implementing Regulation (EU) 2020/1201 of 14 August 2020 as regards measures to prevent the introduction into and the spread within the Union of Xylella fastidiosa (Wells et al.)",
+   "amd_celex": "32021R2130",
+   "amd_date": "2021-12-02",
+   "amd_title": "Commission Implementing Regulation (EU) 2021/2130 of 2 December 2021 amending Implementing Regulation (EU) 2020/1201 as regards the lists of plants known to be susceptible to Xylella fastidiosa",
+   "file": "32020R1201__en.xhtml"
+  },
+  {
+   "celex": "32018R0762",
+   "year": 2018,
+   "doc_date": "2018-03-08",
+   "act_type": "Regulation",
+   "title_en": "Commission Delegated Regulation (EU) 2018/762 of 8 March 2018 establishing common safety methods on safety management system requirements pursuant to Directive (EU) 2016/798 of the European Parliament and of the Council ",
+   "amd_celex": "32020R0782",
+   "amd_date": "2020-06-12",
+   "amd_title": "Commission Delegated Regulation (EU) 2020/782 of 12 June 2020 amending Delegated Regulations (EU) 2018/761 and (EU) 2018/762 as regards their dates of application following the extension of the transposition deadline of ",
+   "file": "32018R0762__en.xhtml"
+  }
+ ]
+}

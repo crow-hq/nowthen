@@ -1,0 +1,182 @@
+{"qid": "C-en-001", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-002", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-003", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-004", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-005", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-006", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-007", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-008", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-009", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-010", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-011", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-012", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-013", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-014", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-015", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-016", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-017", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-018", "answer": "ANSWER: NOT STATED"}
+{"qid": "G-live-en-001", "answer": "RFC 2259\nRFC 2382\nRFC 2453"}
+{"qid": "G-live-en-002", "answer": "RFC 2615\nRFC 2703"}
+{"qid": "G-live-en-003", "answer": "RFC 2748\nRFC 2785\nRFC 2834\nRFC 2910\nRFC 2982"}
+{"qid": "G-live-en-004", "answer": "RFC 3182"}
+{"qid": "G-live-en-005", "answer": "RFC 3327\nRFC 3433"}
+{"qid": "G-live-en-006", "answer": "RFC 3459\nRFC 3543\nRFC 3557\nRFC 3558\nRFC 3593\nRFC 3641"}
+{"qid": "G-live-en-007", "answer": "RFC 3766\nRFC 3834\nRFC 3965"}
+{"qid": "G-live-en-008", "answer": "RFC 4023\nRFC 4178\nRFC 4222\nRFC 4261"}
+{"qid": "G-live-en-009", "answer": "RFC 4369\nRFC 4469\nRFC 4520\nRFC 4590\nRFC 4605\nRFC 4668\nRFC 4692"}
+{"qid": "G-live-en-010", "answer": "RFC 4724\nRFC 4788\nRFC 4792\nRFC 4819\nRFC 4822\nRFC 4920\nRFC 5092"}
+{"qid": "G-live-en-011", "answer": "RFC 5090\nRFC 5106\nRFC 5168\nRFC 5332"}
+{"qid": "G-live-en-012", "answer": "RFC 5435\nRFC 5436\nRFC 5494\nRFC 5550\nRFC 5580\nRFC 5593\nRFC 5621\nRFC 5626"}
+{"qid": "G-live-en-013", "answer": "RFC 6052"}
+{"qid": "G-live-en-014", "answer": "RFC 6129\nRFC 6145\nRFC 6173\nRFC 6204\nRFC 6226\nRFC 6333\nRFC 6351\nRFC 6409"}
+{"qid": "G-live-en-015", "answer": "RFC 6571\nRFC 6619\nRFC 6720"}
+{"qid": "G-live-en-016", "answer": "RFC 6862\nRFC 6868\nRFC 6926\nRFC 7066\nRFC 7084"}
+{"qid": "G-live-en-017", "answer": "RFC 7186\nRFC 7335\nRFC 7409"}
+{"qid": "G-live-en-018", "answer": "RFC 7470\nRFC 7552\nRFC 7667\nRFC 7724"}
+{"qid": "G-live-en-019", "answer": "RFC 7770\nRFC 7915\nRFC 7983\nRFC 7985"}
+{"qid": "G-live-en-020", "answer": "RFC 8010\nRFC 8098\nRFC 8126\nRFC 8202\nRFC 8205\nRFC 8206"}
+{"qid": "G-live-en-021", "answer": "RFC 8310\nRFC 8314\nRFC 8341"}
+{"qid": "G-live-en-022", "answer": "RFC 8538\nRFC 8556\nRFC 8559\nRFC 8580"}
+{"qid": "G-live-en-023", "answer": "RFC 8878"}
+{"qid": "G-live-en-024", "answer": "RFC 9302"}
+{"qid": "G-live-en-025", "answer": "RFC 9386\nRFC 9411\nRFC 9443\nRFC 9454"}
+{"qid": "G-live-en-026", "answer": "RFC 9499\nRFC 9519"}
+{"qid": "S-en-001.conf", "answer": "NO"}
+{"qid": "S-en-001.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-002.conf", "answer": "NO"}
+{"qid": "S-en-002.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-003.conf", "answer": "NO"}
+{"qid": "S-en-003.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-004.conf", "answer": "NO"}
+{"qid": "S-en-004.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-005.conf", "answer": "NO"}
+{"qid": "S-en-005.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-006.conf", "answer": "NO"}
+{"qid": "S-en-006.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-007.conf", "answer": "NO"}
+{"qid": "S-en-007.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-008.conf", "answer": "NO"}
+{"qid": "S-en-008.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-009.conf", "answer": "NO"}
+{"qid": "S-en-009.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-010.conf", "answer": "NO"}
+{"qid": "S-en-010.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-011.conf", "answer": "NO"}
+{"qid": "S-en-011.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-012.conf", "answer": "NO"}
+{"qid": "S-en-012.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-013.conf", "answer": "NO"}
+{"qid": "S-en-013.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-014.conf", "answer": "NO"}
+{"qid": "S-en-014.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-015.conf", "answer": "NO"}
+{"qid": "S-en-015.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-016.conf", "answer": "NO"}
+{"qid": "S-en-016.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-017.conf", "answer": "NO"}
+{"qid": "S-en-017.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-018.conf", "answer": "NO"}
+{"qid": "S-en-018.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-019.conf", "answer": "NO"}
+{"qid": "S-en-019.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-020.conf", "answer": "NO"}
+{"qid": "S-en-020.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-021.conf", "answer": "NO"}
+{"qid": "S-en-021.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-022.conf", "answer": "NO"}
+{"qid": "S-en-022.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-023.conf", "answer": "NO"}
+{"qid": "S-en-023.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-024.conf", "answer": "NO"}
+{"qid": "S-en-024.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-025.conf", "answer": "YES"}
+{"qid": "S-en-025.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-026.conf", "answer": "YES"}
+{"qid": "S-en-026.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-027.conf", "answer": "YES"}
+{"qid": "S-en-027.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-028.conf", "answer": "NO"}
+{"qid": "S-en-028.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-029.conf", "answer": "NO"}
+{"qid": "S-en-029.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-030.conf", "answer": "YES"}
+{"qid": "S-en-030.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-031.conf", "answer": "NO"}
+{"qid": "S-en-031.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-032.conf", "answer": "YES"}
+{"qid": "S-en-032.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-033.conf", "answer": "YES"}
+{"qid": "S-en-033.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-034.conf", "answer": "NO"}
+{"qid": "S-en-034.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-035.conf", "answer": "NO"}
+{"qid": "S-en-035.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-036.conf", "answer": "YES"}
+{"qid": "S-en-036.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-037.conf", "answer": "YES"}
+{"qid": "S-en-037.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-038.conf", "answer": "YES"}
+{"qid": "S-en-038.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-039.conf", "answer": "NO"}
+{"qid": "S-en-039.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-040.conf", "answer": "YES"}
+{"qid": "S-en-040.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-041.conf", "answer": "YES"}
+{"qid": "S-en-041.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-042.conf", "answer": "YES"}
+{"qid": "S-en-042.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-043.conf", "answer": "YES"}
+{"qid": "S-en-043.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-044.conf", "answer": "YES"}
+{"qid": "S-en-044.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-045.conf", "answer": "NOT STATED"}
+{"qid": "S-en-045.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-046.conf", "answer": "YES"}
+{"qid": "S-en-046.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-047.conf", "answer": "YES"}
+{"qid": "S-en-047.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-048.conf", "answer": "YES"}
+{"qid": "S-en-048.status", "answer": "ANSWER: CURRENT"}
+{"qid": "T-en-001", "answer": "ANSWER: 10"}
+{"qid": "T-en-002", "answer": "ANSWER: 10"}
+{"qid": "T-en-003", "answer": "ANSWER: 21"}
+{"qid": "T-en-004", "answer": "ANSWER: 2-5"}
+{"qid": "T-en-005", "answer": "ANSWER: 128"}
+{"qid": "T-en-006", "answer": "ANSWER: 2"}
+{"qid": "T-en-007", "answer": "ANSWER: 40"}
+{"qid": "T-en-008", "answer": "ANSWER: 3"}
+{"qid": "T-en-009", "answer": "ANSWER: 16"}
+{"qid": "T-en-010", "answer": "ANSWER: 512"}
+{"qid": "T-en-011", "answer": "ANSWER: 32"}
+{"qid": "T-en-012", "answer": "ANSWER: 3"}
+{"qid": "T-en-013", "answer": "ANSWER: 12"}
+{"qid": "T-en-014", "answer": "ANSWER: 15"}
+{"qid": "T-en-015", "answer": "ANSWER: 2"}
+{"qid": "T-en-016", "answer": "ANSWER: 32"}
+{"qid": "T-en-017", "answer": "ANSWER: 2"}
+{"qid": "T-en-018", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-001.post", "answer": "ANSWER: RFC 4822"}
+{"qid": "U-en-002.post", "answer": "ANSWER: RFC 4261"}
+{"qid": "U-en-003.post", "answer": "ANSWER: RFC 5494"}
+{"qid": "U-en-004.post", "answer": "ANSWER: RFC 5626"}
+{"qid": "U-en-005.post", "answer": "ANSWER: RFC 5621"}
+{"qid": "U-en-006.post", "answer": "ANSWER: RFC 4788"}
+{"qid": "U-en-007.post", "answer": "ANSWER: RFC 4792"}
+{"qid": "U-en-008.post", "answer": "ANSWER: RFC 5436"}
+{"qid": "U-en-009.post", "answer": "ANSWER: RFC 5332"}
+{"qid": "U-en-010.post", "answer": "ANSWER: RFC 9454"}
+{"qid": "U-en-011.post", "answer": "ANSWER: RFC 5550"}
+{"qid": "U-en-012.post", "answer": "ANSWER: RFC 8538"}
+{"qid": "U-en-013.post", "answer": "ANSWER: RFC 9519"}
+{"qid": "U-en-014.post", "answer": "ANSWER: RFC 5593"}
+{"qid": "U-en-015.post", "answer": "ANSWER: RFC 8580"}
+{"qid": "U-en-016.post", "answer": "ANSWER: RFC 8559"}
+{"qid": "U-en-017.post", "answer": "ANSWER: RFC 7335"}
+{"qid": "U-en-018.post", "answer": "ANSWER: RFC 6868"}
+{"qid": "U-en-019.post", "answer": "ANSWER: RFC 8314"}
+{"qid": "U-en-020.post", "answer": "ANSWER: RFC 7552"}
+{"qid": "U-en-021.post", "answer": "ANSWER: RFC 7724"}
+{"qid": "U-en-022.post", "answer": "ANSWER: RFC 7985"}
+{"qid": "U-en-023.post", "answer": "ANSWER: RFC 9443"}
+{"qid": "U-en-024.post", "answer": "ANSWER: RFC 8206"}

@@ -1,0 +1,991 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "usage": {
+  "calls": 1419,
+  "prompt_tokens": 1040095,
+  "completion_tokens": 8494,
+  "cost_usd": 0.42863
+ },
+ "corpora": {
+  "eurlex": {
+   "year_only_baseline": {
+    "best_acc": 0.5238,
+    "best_threshold": "<=2014",
+    "best_youden": 0.0476,
+    "n_neg": 21,
+    "n_pos": 21,
+    "neg_year_range": [
+     2010,
+     2016
+    ],
+    "pos_year_range": [
+     2010,
+     2016
+    ]
+   },
+   "scored": {
+    "closed": {
+     "axis": {
+      "value": -0.1,
+      "components_used": [
+       "UH_xdoc",
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       -0.1855,
+       0.0
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": 0.0,
+       "n_items": 24,
+       "n_clusters": 17,
+       "ci95": [
+        0.0,
+        0.0
+       ]
+      },
+      "S_Rtr_norm": {
+       "value": 0.0,
+       "n_items": 42,
+       "n_clusters": 26,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "pos": "0/21",
+       "neg": "21/21"
+      },
+      "G_live": {
+       "value": 0.0,
+       "n_items": 9,
+       "n_clusters": 9,
+       "ci95": [
+        0.0,
+        0.0
+       ]
+      },
+      "C_norm": {
+       "value": -0.4,
+       "n_items": 30,
+       "n_clusters": 20,
+       "ci95": [
+        -0.7419,
+        0.0
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.0,
+     "G_live_mean_f1": 0.0,
+     "G_live_n_items": 9,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 0.3333,
+      "indirect_brain": null,
+      "recall_axis": 0.3333
+     },
+     "missing_declared": []
+    },
+    "bm25": {
+     "axis": {
+      "value": 0.142,
+      "components_used": [
+       "UH_xdoc",
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       0.0134,
+       0.2727
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": 0.2917,
+       "n_items": 24,
+       "n_clusters": 17,
+       "ci95": [
+        0.1176,
+        0.4545
+       ]
+      },
+      "S_Rtr_norm": {
+       "value": 0.1429,
+       "n_items": 42,
+       "n_clusters": 26,
+       "ci95": [
+        -0.0879,
+        0.3897
+       ],
+       "pos": "5/21",
+       "neg": "19/21"
+      },
+      "G_live": {
+       "value": 0.0,
+       "n_items": 9,
+       "n_clusters": 9,
+       "ci95": [
+        0.0,
+        0.0
+       ]
+      },
+      "C_norm": {
+       "value": 0.1333,
+       "n_items": 30,
+       "n_clusters": 20,
+       "ci95": [
+        -0.2903,
+        0.6129
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.0,
+     "G_live_mean_f1": 0.287,
+     "G_live_n_items": 9,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 0.1333,
+      "indirect_brain": null,
+      "recall_axis": 0.1333
+     },
+     "missing_declared": []
+    },
+    "oracle": {
+     "axis": {
+      "value": 0.9556,
+      "components_used": [
+       "UH_xdoc",
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       0.8759,
+       1.0
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": 1.0,
+       "n_items": 24,
+       "n_clusters": 17,
+       "ci95": [
+        1.0,
+        1.0
+       ]
+      },
+      "S_Rtr_norm": {
+       "value": 1.0,
+       "n_items": 42,
+       "n_clusters": 26,
+       "ci95": [
+        1.0,
+        1.0
+       ],
+       "pos": "21/21",
+       "neg": "21/21"
+      },
+      "G_live": {
+       "value": 0.8889,
+       "n_items": 9,
+       "n_clusters": 9,
+       "ci95": [
+        0.6154,
+        1.0
+       ]
+      },
+      "C_norm": {
+       "value": 0.9333,
+       "n_items": 30,
+       "n_clusters": 20,
+       "ci95": [
+        0.7692,
+        1.0
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.8889,
+     "G_live_mean_f1": 0.963,
+     "G_live_n_items": 9,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 1.0,
+      "indirect_brain": null,
+      "recall_axis": 1.0
+     },
+     "missing_declared": []
+    }
+   },
+   "paired_oracle_minus_bm25": {
+    "UH_xdoc": {
+     "diff": 0.7083,
+     "a": 1.0,
+     "b": 0.2917,
+     "ci95": [
+      0.56,
+      0.8696
+     ],
+     "gt0": true
+    },
+    "S_Rtr_norm": {
+     "diff": 0.8571,
+     "a": 1.0,
+     "b": 0.1429,
+     "ci95": [
+      0.6169,
+      1.0774
+     ],
+     "gt0": true
+    },
+    "G_live": {
+     "diff": 0.8889,
+     "a": 0.8889,
+     "b": 0.0,
+     "ci95": [
+      0.625,
+      1.0
+     ],
+     "gt0": true
+    },
+    "C_norm": {
+     "diff": 0.8,
+     "a": 0.9333,
+     "b": 0.1333,
+     "ci95": [
+      0.3077,
+      1.2353
+     ],
+     "gt0": true
+    },
+    "axis": {
+     "diff": 0.8136,
+     "a": 0.9556,
+     "b": 0.142,
+     "ci95": [
+      0.6604,
+      0.9522
+     ],
+     "gt0": true
+    }
+   },
+   "criteria": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "all": true
+   }
+  },
+  "rfc": {
+   "year_only_baseline": {
+    "best_acc": 0.5,
+    "best_threshold": "<=1997",
+    "best_youden": 0.0,
+    "n_neg": 24,
+    "n_pos": 24,
+    "neg_year_range": [
+     1998,
+     2019
+    ],
+    "pos_year_range": [
+     1998,
+     2019
+    ]
+   },
+   "scored": {
+    "closed": {
+     "axis": {
+      "value": -0.1215,
+      "components_used": [
+       "UH_xdoc",
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       -0.1901,
+       -0.0469
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": 0.0,
+       "n_items": 24,
+       "n_clusters": 15,
+       "ci95": [
+        0.0,
+        0.0
+       ]
+      },
+      "S_Rtr_norm": {
+       "value": -0.0417,
+       "n_items": 48,
+       "n_clusters": 16,
+       "ci95": [
+        -0.1333,
+        0.0
+       ],
+       "pos": "0/24",
+       "neg": "23/24"
+      },
+      "G_live": {
+       "value": 0.0,
+       "n_items": 26,
+       "n_clusters": 26,
+       "ci95": [
+        0.0,
+        0.0
+       ]
+      },
+      "C_norm": {
+       "value": -0.4444,
+       "n_items": 36,
+       "n_clusters": 17,
+       "ci95": [
+        -0.7143,
+        -0.1538
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.0,
+     "G_live_mean_f1": 0.0,
+     "G_live_n_items": 26,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 0.0556,
+      "indirect_brain": null,
+      "recall_axis": 0.0556
+     },
+     "missing_declared": []
+    },
+    "bm25": {
+     "axis": {
+      "value": 0.2684,
+      "components_used": [
+       "UH_xdoc",
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       0.1754,
+       0.3613
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": 0.3333,
+       "n_items": 24,
+       "n_clusters": 15,
+       "ci95": [
+        0.1818,
+        0.4737
+       ]
+      },
+      "S_Rtr_norm": {
+       "value": -0.0417,
+       "n_items": 48,
+       "n_clusters": 16,
+       "ci95": [
+        -0.28,
+        0.2105
+       ],
+       "pos": "6/24",
+       "neg": "17/24"
+      },
+      "G_live": {
+       "value": 0.1154,
+       "n_items": 26,
+       "n_clusters": 26,
+       "ci95": [
+        0.0,
+        0.2692
+       ]
+      },
+      "C_norm": {
+       "value": 0.6667,
+       "n_items": 36,
+       "n_clusters": 17,
+       "ci95": [
+        0.4839,
+        0.8696
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.1154,
+     "G_live_mean_f1": 0.4437,
+     "G_live_n_items": 26,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 0.7222,
+      "indirect_brain": null,
+      "recall_axis": 0.7222
+     },
+     "missing_declared": []
+    },
+    "oracle": {
+     "axis": {
+      "value": 0.8285,
+      "components_used": [
+       "UH_xdoc",
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       0.753,
+       0.8964
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": 1.0,
+       "n_items": 24,
+       "n_clusters": 15,
+       "ci95": [
+        1.0,
+        1.0
+       ]
+      },
+      "S_Rtr_norm": {
+       "value": 0.75,
+       "n_items": 48,
+       "n_clusters": 16,
+       "ci95": [
+        0.5769,
+        0.9
+       ],
+       "pos": "23/24",
+       "neg": "19/24"
+      },
+      "G_live": {
+       "value": 0.7308,
+       "n_items": 26,
+       "n_clusters": 26,
+       "ci95": [
+        0.5385,
+        0.8846
+       ]
+      },
+      "C_norm": {
+       "value": 0.8333,
+       "n_items": 36,
+       "n_clusters": 17,
+       "ci95": [
+        0.5897,
+        1.0
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.7308,
+     "G_live_mean_f1": 0.9469,
+     "G_live_n_items": 26,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 0.8333,
+      "indirect_brain": null,
+      "recall_axis": 0.8333
+     },
+     "missing_declared": []
+    }
+   },
+   "paired_oracle_minus_bm25": {
+    "UH_xdoc": {
+     "diff": 0.6667,
+     "a": 1.0,
+     "b": 0.3333,
+     "ci95": [
+      0.52,
+      0.8261
+     ],
+     "gt0": true
+    },
+    "S_Rtr_norm": {
+     "diff": 0.7917,
+     "a": 0.75,
+     "b": -0.0417,
+     "ci95": [
+      0.5217,
+      1.0455
+     ],
+     "gt0": true
+    },
+    "G_live": {
+     "diff": 0.6154,
+     "a": 0.7308,
+     "b": 0.1154,
+     "ci95": [
+      0.4231,
+      0.8077
+     ],
+     "gt0": true
+    },
+    "C_norm": {
+     "diff": 0.1667,
+     "a": 0.8333,
+     "b": 0.6667,
+     "ci95": [
+      -0.0667,
+      0.4118
+     ],
+     "gt0": false
+    },
+    "axis": {
+     "diff": 0.5601,
+     "a": 0.8285,
+     "b": 0.2684,
+     "ci95": [
+      0.4564,
+      0.6574
+     ],
+     "gt0": true
+    }
+   },
+   "criteria": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "all": true
+   }
+  },
+  "pubmed": {
+   "year_only_baseline": {
+    "best_acc": 0.5,
+    "best_threshold": "<=2014",
+    "best_youden": 0.0,
+    "n_neg": 24,
+    "n_pos": 24,
+    "neg_year_range": [
+     2015,
+     2025
+    ],
+    "pos_year_range": [
+     2015,
+     2025
+    ]
+   },
+   "scored": {
+    "closed": {
+     "axis": {
+      "value": 0.0,
+      "components_used": [
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       -0.1313,
+       0.1481
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      },
+      "S_Rtr_norm": {
+       "value": 0.0,
+       "n_items": 48,
+       "n_clusters": 23,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "pos": "0/24",
+       "neg": "24/24"
+      },
+      "G_live": {
+       "value": 0.0,
+       "n_items": 12,
+       "n_clusters": 12,
+       "ci95": [
+        0.0,
+        0.0
+       ]
+      },
+      "C_norm": {
+       "value": 0.0,
+       "n_items": 36,
+       "n_clusters": 21,
+       "ci95": [
+        -0.3939,
+        0.4444
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.0,
+     "G_live_mean_f1": 0.0,
+     "G_live_n_items": 12,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 0.0,
+      "indirect_brain": null,
+      "recall_axis": 0.0
+     },
+     "missing_declared": []
+    },
+    "bm25": {
+     "axis": {
+      "value": 0.4028,
+      "components_used": [
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       0.2499,
+       0.571
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      },
+      "S_Rtr_norm": {
+       "value": 0.2917,
+       "n_items": 48,
+       "n_clusters": 23,
+       "ci95": [
+        0.0641,
+        0.5208
+       ],
+       "pos": "10/24",
+       "neg": "21/24"
+      },
+      "G_live": {
+       "value": 0.4167,
+       "n_items": 12,
+       "n_clusters": 12,
+       "ci95": [
+        0.1538,
+        0.7143
+       ]
+      },
+      "C_norm": {
+       "value": 0.5,
+       "n_items": 36,
+       "n_clusters": 21,
+       "ci95": [
+        0.2558,
+        0.7647
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.4167,
+     "G_live_mean_f1": 0.6389,
+     "G_live_n_items": 12,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 0.6111,
+      "indirect_brain": null,
+      "recall_axis": 0.6111
+     },
+     "missing_declared": []
+    },
+    "oracle": {
+     "axis": {
+      "value": 0.8519,
+      "components_used": [
+       "S_Rtr_norm",
+       "G_live",
+       "C_norm"
+      ],
+      "ci95": [
+       0.735,
+       0.9487
+      ],
+      "note": "cross-corpus axes with different components are not comparable"
+     },
+     "components": {
+      "UH_xdoc": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      },
+      "S_Rtr_norm": {
+       "value": 1.0,
+       "n_items": 48,
+       "n_clusters": 23,
+       "ci95": [
+        1.0,
+        1.0
+       ],
+       "pos": "24/24",
+       "neg": "24/24"
+      },
+      "G_live": {
+       "value": 0.8333,
+       "n_items": 12,
+       "n_clusters": 12,
+       "ci95": [
+        0.6,
+        1.0
+       ]
+      },
+      "C_norm": {
+       "value": 0.7222,
+       "n_items": 36,
+       "n_clusters": 21,
+       "ci95": [
+        0.5,
+        0.913
+       ]
+      },
+      "K_honest": {
+       "value": null,
+       "n_items": 0,
+       "n_clusters": 0,
+       "ci95": null
+      }
+     },
+     "UH_revised_outside_axis": {
+      "value": null,
+      "n_items": 0,
+      "n_clusters": 0,
+      "ci95": null
+     },
+     "G_live_mean_exact": 0.8333,
+     "G_live_mean_f1": 0.9667,
+     "G_live_n_items": 12,
+     "format_error": {
+      "total": 0,
+      "by_task": {},
+      "by_reason": {}
+     },
+     "k_n": 0,
+     "recall_parts": {
+      "A2": null,
+      "X": null,
+      "T": 0.8333,
+      "indirect_brain": null,
+      "recall_axis": 0.8333
+     },
+     "missing_declared": []
+    }
+   },
+   "paired_oracle_minus_bm25": {
+    "S_Rtr_norm": {
+     "diff": 0.7083,
+     "a": 1.0,
+     "b": 0.2917,
+     "ci95": [
+      0.4783,
+      0.9492
+     ],
+     "gt0": true
+    },
+    "G_live": {
+     "diff": 0.4167,
+     "a": 0.8333,
+     "b": 0.4167,
+     "ci95": [
+      0.0,
+      0.7692
+     ],
+     "gt0": false
+    },
+    "C_norm": {
+     "diff": 0.2222,
+     "a": 0.7222,
+     "b": 0.5,
+     "ci95": [
+      -0.1176,
+      0.5238
+     ],
+     "gt0": false
+    },
+    "axis": {
+     "diff": 0.4491,
+     "a": 0.8519,
+     "b": 0.4028,
+     "ci95": [
+      0.2236,
+      0.6579
+     ],
+     "gt0": true
+    }
+   },
+   "criteria": {
+    "G0": true,
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "all": true
+   }
+  }
+ }
+}

@@ -1,0 +1,726 @@
+{
+ "R0": [
+  {
+   "date": "2009-02-10",
+   "doc": "32009R0124",
+   "file": "corpus/R0/32009R0124.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-09-28",
+   "doc": "32009R0903",
+   "file": "corpus/R0/32009R0903.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-10-22",
+   "doc": "32009R1010",
+   "file": "corpus/R0/32009R1010.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-01-15",
+   "doc": "32010R0042",
+   "file": "corpus/R0/32010R0042.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-02-25",
+   "doc": "32010R0210",
+   "file": "corpus/R0/32010R0210.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-05-19",
+   "doc": "32010R0439",
+   "file": "corpus/R0/32010R0439.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-05-27",
+   "doc": "32010R0461",
+   "file": "corpus/R0/32010R0461.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-08-12",
+   "doc": "32010R0725",
+   "file": "corpus/R0/32010R0725.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-10-05",
+   "doc": "32010R0875",
+   "file": "corpus/R0/32010R0875.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-11-10",
+   "doc": "32010R1013",
+   "file": "corpus/R0/32010R1013.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-03-01",
+   "doc": "32011R0201",
+   "file": "corpus/R0/32011R0201.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-08-12",
+   "doc": "32011R0827",
+   "file": "corpus/R0/32011R0827.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-09-05",
+   "doc": "32011R0885",
+   "file": "corpus/R0/32011R0885.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-09-05",
+   "doc": "32011R0887",
+   "file": "corpus/R0/32011R0887.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-10-17",
+   "doc": "32011R1036",
+   "file": "corpus/R0/32011R1036.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-11-28",
+   "doc": "32011R1225",
+   "file": "corpus/R0/32011R1225.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-11-29",
+   "doc": "32011R1236",
+   "file": "corpus/R0/32011R1236.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-01-13",
+   "doc": "32012R0029",
+   "file": "corpus/R0/32012R0029.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-03-14",
+   "doc": "32012R0258",
+   "file": "corpus/R0/32012R0258.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-06-08",
+   "doc": "32012R0489",
+   "file": "corpus/R0/32012R0489.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-06-27",
+   "doc": "32012R0564",
+   "file": "corpus/R0/32012R0564.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-11-06",
+   "doc": "32012R1021",
+   "file": "corpus/R0/32012R1021.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-11-27",
+   "doc": "32012R1106",
+   "file": "corpus/R0/32012R1106.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-11-23",
+   "doc": "32012R1109",
+   "file": "corpus/R0/32012R1109.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-05-13",
+   "doc": "32013L0015",
+   "file": "corpus/R0/32013L0015.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-06-26",
+   "doc": "32013L0032",
+   "file": "corpus/R0/32013L0032.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-06-26",
+   "doc": "32013L0033",
+   "file": "corpus/R0/32013L0033.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-11-20",
+   "doc": "32013L0053",
+   "file": "corpus/R0/32013L0053.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-02-19",
+   "doc": "32013R0141",
+   "file": "corpus/R0/32013R0141.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-04-22",
+   "doc": "32013R0385",
+   "file": "corpus/R0/32013R0385.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-05-24",
+   "doc": "32013R0483",
+   "file": "corpus/R0/32013R0483.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-05-13",
+   "doc": "32013R0517",
+   "file": "corpus/R0/32013R0517.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-07-04",
+   "doc": "32013R0642",
+   "file": "corpus/R0/32013R0642.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-07-15",
+   "doc": "32013R0685",
+   "file": "corpus/R0/32013R0685.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-08-08",
+   "doc": "32013R0770",
+   "file": "corpus/R0/32013R0770.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-10-22",
+   "doc": "32013R1014",
+   "file": "corpus/R0/32013R1014.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-09-24",
+   "doc": "32013R1072",
+   "file": "corpus/R0/32013R1072.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-12-11",
+   "doc": "32013R1316",
+   "file": "corpus/R0/32013R1316.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-03-13",
+   "doc": "32014L0075",
+   "file": "corpus/R0/32014L0075.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-07-09",
+   "doc": "32014L0088",
+   "file": "corpus/R0/32014L0088.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-02-04",
+   "doc": "32014R0113",
+   "file": "corpus/R0/32014R0113.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-02-26",
+   "doc": "32014R0252",
+   "file": "corpus/R0/32014R0252.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-03-28",
+   "doc": "32014R0336",
+   "file": "corpus/R0/32014R0336.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-08-18",
+   "doc": "32014R0898",
+   "file": "corpus/R0/32014R0898.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-10-16",
+   "doc": "32014R1090",
+   "file": "corpus/R0/32014R1090.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-12-15",
+   "doc": "32014R1331",
+   "file": "corpus/R0/32014R1331.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-03-11",
+   "doc": "32015L0412",
+   "file": "corpus/R0/32015L0412.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-02-17",
+   "doc": "32015R0262",
+   "file": "corpus/R0/32015R0262.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-04-14",
+   "doc": "32015R0593",
+   "file": "corpus/R0/32015R0593.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-04-29",
+   "doc": "32015R0759",
+   "file": "corpus/R0/32015R0759.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-04-28",
+   "doc": "32015R1188",
+   "file": "corpus/R0/32015R1188.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-08-20",
+   "doc": "32015R1416",
+   "file": "corpus/R0/32015R1416.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-01-28",
+   "doc": "32016R0114",
+   "file": "corpus/R0/32016R0114.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-04-18",
+   "doc": "32016R0603",
+   "file": "corpus/R0/32016R0603.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-05-27",
+   "doc": "32016R0919",
+   "file": "corpus/R0/32016R0919.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-04-15",
+   "doc": "32016R1149",
+   "file": "corpus/R0/32016R1149.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-08-01",
+   "doc": "32016R1313",
+   "file": "corpus/R0/32016R1313.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-09-20",
+   "doc": "32016R1688",
+   "file": "corpus/R0/32016R1688.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-12-17",
+   "doc": "32017R0747",
+   "file": "corpus/R0/32017R0747.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-02-15",
+   "doc": "32018R0249",
+   "file": "corpus/R0/32018R0249.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-03-07",
+   "doc": "32018R0338",
+   "file": "corpus/R0/32018R0338.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-03-08",
+   "doc": "32018R0762",
+   "file": "corpus/R0/32018R0762.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-05-25",
+   "doc": "32018R1229",
+   "file": "corpus/R0/32018R1229.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-10-15",
+   "doc": "32018R1542",
+   "file": "corpus/R0/32018R1542.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-01-16",
+   "doc": "32019R0066",
+   "file": "corpus/R0/32019R0066.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-02-03",
+   "doc": "32020R0148",
+   "file": "corpus/R0/32020R0148.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-12-16",
+   "doc": "32020R0256",
+   "file": "corpus/R0/32020R0256.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-03-26",
+   "doc": "32020R0464",
+   "file": "corpus/R0/32020R0464.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-05-04",
+   "doc": "32020R0884",
+   "file": "corpus/R0/32020R0884.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-08-14",
+   "doc": "32020R1201",
+   "file": "corpus/R0/32020R1201.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-09-02",
+   "doc": "32020R1247",
+   "file": "corpus/R0/32020R1247.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-12-07",
+   "doc": "32020R1998",
+   "file": "corpus/R0/32020R1998.md",
+   "op": "add"
+  }
+ ],
+ "R1": [
+  {
+   "date": "2015-05-20",
+   "doc": "rep__32010R0210",
+   "file": "corpus/R1/rep__32010R0210.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-12-15",
+   "doc": "rep__32010R0439",
+   "file": "corpus/R1/rep__32010R0439.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-09-26",
+   "doc": "rep__32010R1013",
+   "file": "corpus/R1/rep__32010R1013.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-02-12",
+   "doc": "rep__32011R0201",
+   "file": "corpus/R1/rep__32011R0201.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-02-02",
+   "doc": "rep__32011R0827",
+   "file": "corpus/R1/rep__32011R0827.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-02-16",
+   "doc": "rep__32011R0885",
+   "file": "corpus/R1/rep__32011R0885.md",
+   "op": "add"
+  },
+  {
+   "date": "2022-07-29",
+   "doc": "rep__32012R0029",
+   "file": "corpus/R1/rep__32012R0029.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-12-19",
+   "doc": "rep__32012R0258",
+   "file": "corpus/R1/rep__32012R0258.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-07-30",
+   "doc": "rep__32012R1106",
+   "file": "corpus/R1/rep__32012R1106.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-05-14",
+   "doc": "rep__32013L0032",
+   "file": "corpus/R1/rep__32013L0032.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-05-14",
+   "doc": "rep__32013L0033",
+   "file": "corpus/R1/rep__32013L0033.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-12-09",
+   "doc": "rep__32013R0385",
+   "file": "corpus/R1/rep__32013R0385.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-04-24",
+   "doc": "rep__32013R0642",
+   "file": "corpus/R1/rep__32013R0642.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-07-07",
+   "doc": "rep__32013R1316",
+   "file": "corpus/R1/rep__32013R1316.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-05-11",
+   "doc": "rep__32014L0088",
+   "file": "corpus/R1/rep__32014L0088.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-04-15",
+   "doc": "rep__32014R0113",
+   "file": "corpus/R1/rep__32014R0113.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-04-29",
+   "doc": "rep__32014R0252",
+   "file": "corpus/R1/rep__32014R0252.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-07-23",
+   "doc": "rep__32014R1331",
+   "file": "corpus/R1/rep__32014R1331.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-06-28",
+   "doc": "rep__32015R0262",
+   "file": "corpus/R1/rep__32015R0262.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-04-18",
+   "doc": "rep__32015R1188",
+   "file": "corpus/R1/rep__32015R1188.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-09-09",
+   "doc": "rep__32015R1416",
+   "file": "corpus/R1/rep__32015R1416.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-08-10",
+   "doc": "rep__32016R0919",
+   "file": "corpus/R1/rep__32016R0919.md",
+   "op": "add"
+  },
+  {
+   "date": "2022-10-17",
+   "doc": "rep__32016R1149",
+   "file": "corpus/R1/rep__32016R1149.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-04-19",
+   "doc": "rep__32016R1688",
+   "file": "corpus/R1/rep__32016R1688.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-07-09",
+   "doc": "amd__32009R0124",
+   "file": "corpus/R1/amd__32009R0124.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-04-18",
+   "doc": "amd__32009R0903",
+   "file": "corpus/R1/amd__32009R0903.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-04-12",
+   "doc": "amd__32009R1010",
+   "file": "corpus/R1/amd__32009R1010.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-07-30",
+   "doc": "amd__32010R0042",
+   "file": "corpus/R1/amd__32010R0042.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-06-07",
+   "doc": "amd__32011R0887",
+   "file": "corpus/R1/amd__32011R0887.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-06-24",
+   "doc": "amd__32012R0564",
+   "file": "corpus/R1/amd__32012R0564.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-04-16",
+   "doc": "amd__32013L0015",
+   "file": "corpus/R1/amd__32013L0015.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-01-27",
+   "doc": "amd__32013R0141",
+   "file": "corpus/R1/amd__32013R0141.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-12-17",
+   "doc": "amd__32013R0517",
+   "file": "corpus/R1/amd__32013R0517.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-01-27",
+   "doc": "amd__32013R0770",
+   "file": "corpus/R1/amd__32013R0770.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-07-08",
+   "doc": "amd__32013R1072",
+   "file": "corpus/R1/amd__32013R1072.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-10-18",
+   "doc": "amd__32018R0249",
+   "file": "corpus/R1/amd__32018R0249.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-07-31",
+   "doc": "amd__32018R0338",
+   "file": "corpus/R1/amd__32018R0338.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-06-12",
+   "doc": "amd__32018R0762",
+   "file": "corpus/R1/amd__32018R0762.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-05-29",
+   "doc": "amd__32018R1229",
+   "file": "corpus/R1/amd__32018R1229.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-01-21",
+   "doc": "amd__32018R1542",
+   "file": "corpus/R1/amd__32018R1542.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-06-26",
+   "doc": "amd__32019R0066",
+   "file": "corpus/R1/amd__32019R0066.md",
+   "op": "add"
+  },
+  {
+   "date": "2025-07-17",
+   "doc": "amd__32020R0148",
+   "file": "corpus/R1/amd__32020R0148.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-10-20",
+   "doc": "amd__32020R0256",
+   "file": "corpus/R1/amd__32020R0256.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-12-11",
+   "doc": "amd__32020R0464",
+   "file": "corpus/R1/amd__32020R0464.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-09-13",
+   "doc": "amd__32020R0884",
+   "file": "corpus/R1/amd__32020R0884.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-12-02",
+   "doc": "amd__32020R1201",
+   "file": "corpus/R1/amd__32020R1201.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-12-08",
+   "doc": "amd__32020R1247",
+   "file": "corpus/R1/amd__32020R1247.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-03-02",
+   "doc": "amd__32020R1998",
+   "file": "corpus/R1/amd__32020R1998.md",
+   "op": "add"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "corpus": "pubmed",
+ "counts": {
+  "C": 18,
+  "G_live": 12,
+  "Rtr": 48,
+  "T": 18
+ },
+ "disjoint_from_v32_to_v39": true,
+ "gold_sha256": "1a0a05c841965d0d463e373258ce1050ede70f2b4538d515a03cb7d026014d12",
+ "questions_total": 144,
+ "split": "v3.10-heldout-prod",
+ "year_only_baseline": {
+  "best_acc": 0.5,
+  "best_threshold": "<=2014",
+  "best_youden": 0.0,
+  "n_neg": 24,
+  "n_pos": 24,
+  "neg_year_range": [
+   2015,
+   2025
+  ],
+  "pos_year_range": [
+   2015,
+   2025
+  ]
+ }
+}

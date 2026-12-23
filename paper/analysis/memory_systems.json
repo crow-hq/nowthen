@@ -1,0 +1,1668 @@
+{
+ "v3.10": {
+  "glm-5.3-flash": {
+   "corpora": {
+    "eurlex": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.005,
+       "ci95": [
+        -0.114,
+        0.109
+       ],
+       "format_errors": 0,
+       "UH_xdoc": 0.0,
+       "S_Rtr_norm": 0.048,
+       "G_live": 0.0,
+       "C_norm": -0.067,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.154,
+       "ci95": [
+        0.028,
+        0.292
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.292,
+       "S_Rtr_norm": 0.191,
+       "G_live": 0.0,
+       "C_norm": 0.133,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.501,
+       "ci95": [
+        0.366,
+        0.641
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.792,
+       "S_Rtr_norm": 0.191,
+       "G_live": 0.556,
+       "C_norm": 0.467,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.649,
+       "ci95": [
+        0.551,
+        0.76
+       ],
+       "format_errors": 5,
+       "UH_xdoc": 0.792,
+       "S_Rtr_norm": 0.714,
+       "G_live": 0.556,
+       "C_norm": 0.533,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.905,
+       "ci95": [
+        0.812,
+        0.968
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 1.0,
+       "S_Rtr_norm": 0.952,
+       "G_live": 1.0,
+       "C_norm": 0.667,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.148,
+       "ci95": [
+        0.033,
+        0.255
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.347,
+       "ci95": [
+        0.173,
+        0.546
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.495,
+       "ci95": [
+        0.338,
+        0.654
+       ]
+      }
+     }
+    },
+    "rfc": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.059,
+       "ci95": [
+        -0.172,
+        0.06
+       ],
+       "format_errors": 5,
+       "UH_xdoc": 0.042,
+       "S_Rtr_norm": -0.167,
+       "G_live": 0.0,
+       "C_norm": -0.111,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.369,
+       "ci95": [
+        0.28,
+        0.464
+       ],
+       "format_errors": 0,
+       "UH_xdoc": 0.333,
+       "S_Rtr_norm": 0.417,
+       "G_live": 0.115,
+       "C_norm": 0.611,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.55,
+       "ci95": [
+        0.439,
+        0.653
+       ],
+       "format_errors": 2,
+       "UH_xdoc": 0.625,
+       "S_Rtr_norm": 0.333,
+       "G_live": 0.577,
+       "C_norm": 0.667,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.611,
+       "ci95": [
+        0.52,
+        0.703
+       ],
+       "format_errors": 4,
+       "UH_xdoc": 0.917,
+       "S_Rtr_norm": 0.458,
+       "G_live": 0.346,
+       "C_norm": 0.722,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.794,
+       "ci95": [
+        0.699,
+        0.886
+       ],
+       "format_errors": 0,
+       "UH_xdoc": 1.0,
+       "S_Rtr_norm": 1.0,
+       "G_live": 0.731,
+       "C_norm": 0.444,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.06,
+       "ci95": [
+        -0.042,
+        0.184
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.181,
+       "ci95": [
+        0.058,
+        0.313
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.242,
+       "ci95": [
+        0.112,
+        0.366
+       ]
+      }
+     }
+    },
+    "pubmed": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.093,
+       "ci95": [
+        -0.214,
+        0.057
+       ],
+       "format_errors": 1,
+       "UH_xdoc": null,
+       "S_Rtr_norm": -0.167,
+       "G_live": 0.0,
+       "C_norm": -0.111,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.412,
+       "ci95": [
+        0.22,
+        0.588
+       ],
+       "format_errors": 2,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.292,
+       "G_live": 0.5,
+       "C_norm": 0.444,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.458,
+       "ci95": [
+        0.33,
+        0.591
+       ],
+       "format_errors": 0,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.875,
+       "G_live": 0.167,
+       "C_norm": 0.333,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.458,
+       "ci95": [
+        0.328,
+        0.589
+       ],
+       "format_errors": 2,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.875,
+       "G_live": 0.167,
+       "C_norm": 0.333,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.75,
+       "ci95": [
+        0.625,
+        0.873
+       ],
+       "format_errors": 0,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 1.0,
+       "G_live": 0.583,
+       "C_norm": 0.667,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.0,
+       "ci95": [
+        -0.192,
+        0.175
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.046,
+       "ci95": [
+        -0.16,
+        0.253
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.046,
+       "ci95": [
+        -0.152,
+        0.245
+       ]
+      }
+     }
+    }
+   },
+   "pooled": {
+    "clusters": 92,
+    "systems": {
+     "closed": {
+      "lifecycle": -0.045,
+      "ci95": [
+       -0.108,
+       0.021
+      ],
+      "UH_xdoc": 0.021,
+      "S_Rtr_norm": -0.101,
+      "G_live": 0.0,
+      "C_norm": -0.098
+     },
+     "bm25": {
+      "lifecycle": 0.305,
+      "ci95": [
+       0.231,
+       0.379
+      ],
+      "UH_xdoc": 0.312,
+      "S_Rtr_norm": 0.304,
+      "G_live": 0.191,
+      "C_norm": 0.412
+     },
+     "mem0": {
+      "lifecycle": 0.536,
+      "ci95": [
+       0.465,
+       0.608
+      ],
+      "UH_xdoc": 0.708,
+      "S_Rtr_norm": 0.478,
+      "G_live": 0.468,
+      "C_norm": 0.49
+     },
+     "crow-2.x": {
+      "lifecycle": 0.601,
+      "ci95": [
+       0.539,
+       0.66
+      ],
+      "UH_xdoc": 0.854,
+      "S_Rtr_norm": 0.681,
+      "G_live": 0.34,
+      "C_norm": 0.529
+     },
+     "oracle": {
+      "lifecycle": 0.83,
+      "ci95": [
+       0.775,
+       0.881
+      ],
+      "UH_xdoc": 1.0,
+      "S_Rtr_norm": 0.986,
+      "G_live": 0.745,
+      "C_norm": 0.588
+     }
+    },
+    "differences": {
+     "crow-2.x - mem0": {
+      "diff": 0.065,
+      "ci95": [
+       -0.01,
+       0.143
+      ],
+      "p": 0.099,
+      "p_holm": 0.1979
+     },
+     "mem0 - bm25": {
+      "diff": 0.231,
+      "ci95": [
+       0.13,
+       0.321
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     },
+     "crow-2.x - bm25": {
+      "diff": 0.296,
+      "ci95": [
+       0.205,
+       0.388
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     }
+    }
+   }
+  },
+  "deepseek-v4.1-flash": {
+   "corpora": {
+    "eurlex": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.012,
+       "ci95": [
+        -0.132,
+        0.129
+       ],
+       "format_errors": 2,
+       "UH_xdoc": 0.0,
+       "S_Rtr_norm": -0.048,
+       "G_live": 0.0,
+       "C_norm": 0.0,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.142,
+       "ci95": [
+        0.015,
+        0.288
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.292,
+       "S_Rtr_norm": 0.143,
+       "G_live": 0.0,
+       "C_norm": 0.133,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.577,
+       "ci95": [
+        0.466,
+        0.697
+       ],
+       "format_errors": 3,
+       "UH_xdoc": 0.75,
+       "S_Rtr_norm": 0.048,
+       "G_live": 0.778,
+       "C_norm": 0.733,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.598,
+       "ci95": [
+        0.449,
+        0.738
+       ],
+       "format_errors": 7,
+       "UH_xdoc": 0.958,
+       "S_Rtr_norm": 0.143,
+       "G_live": 0.556,
+       "C_norm": 0.733,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.96,
+       "ci95": [
+        0.905,
+        1.0
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 1.0,
+       "S_Rtr_norm": 0.905,
+       "G_live": 1.0,
+       "C_norm": 0.933,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.02,
+       "ci95": [
+        -0.183,
+        0.191
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.435,
+       "ci95": [
+        0.247,
+        0.62
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.456,
+       "ci95": [
+        0.302,
+        0.608
+       ]
+      }
+     }
+    },
+    "rfc": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.073,
+       "ci95": [
+        -0.183,
+        0.055
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.0,
+       "S_Rtr_norm": -0.292,
+       "G_live": 0.0,
+       "C_norm": 0.0,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.32,
+       "ci95": [
+        0.204,
+        0.444
+       ],
+       "format_errors": 2,
+       "UH_xdoc": 0.333,
+       "S_Rtr_norm": 0.292,
+       "G_live": 0.154,
+       "C_norm": 0.5,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.534,
+       "ci95": [
+        0.41,
+        0.665
+       ],
+       "format_errors": 5,
+       "UH_xdoc": 0.625,
+       "S_Rtr_norm": 0.25,
+       "G_live": 0.538,
+       "C_norm": 0.722,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.642,
+       "ci95": [
+        0.542,
+        0.737
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.958,
+       "S_Rtr_norm": 0.333,
+       "G_live": 0.5,
+       "C_norm": 0.778,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.867,
+       "ci95": [
+        0.778,
+        0.95
+       ],
+       "format_errors": 0,
+       "UH_xdoc": 1.0,
+       "S_Rtr_norm": 0.75,
+       "G_live": 0.885,
+       "C_norm": 0.833,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.108,
+       "ci95": [
+        -0.042,
+        0.271
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.214,
+       "ci95": [
+        0.053,
+        0.385
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.323,
+       "ci95": [
+        0.179,
+        0.485
+       ]
+      }
+     }
+    },
+    "pubmed": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.014,
+       "ci95": [
+        -0.153,
+        0.133
+       ],
+       "format_errors": 1,
+       "UH_xdoc": null,
+       "S_Rtr_norm": -0.042,
+       "G_live": 0.0,
+       "C_norm": 0.0,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.375,
+       "ci95": [
+        0.261,
+        0.5
+       ],
+       "format_errors": 2,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.292,
+       "G_live": 0.333,
+       "C_norm": 0.5,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.588,
+       "ci95": [
+        0.49,
+        0.697
+       ],
+       "format_errors": 1,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.875,
+       "G_live": 0.167,
+       "C_norm": 0.722,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.551,
+       "ci95": [
+        0.445,
+        0.661
+       ],
+       "format_errors": 2,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.792,
+       "G_live": 0.083,
+       "C_norm": 0.778,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.87,
+       "ci95": [
+        0.778,
+        0.952
+       ],
+       "format_errors": 0,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 1.0,
+       "G_live": 0.833,
+       "C_norm": 0.778,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": -0.037,
+       "ci95": [
+        -0.165,
+        0.078
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.213,
+       "ci95": [
+        0.101,
+        0.328
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.176,
+       "ci95": [
+        0.033,
+        0.325
+       ]
+      }
+     }
+    }
+   },
+   "pooled": {
+    "clusters": 92,
+    "systems": {
+     "closed": {
+      "lifecycle": -0.033,
+      "ci95": [
+       -0.097,
+       0.037
+      ],
+      "UH_xdoc": 0.0,
+      "S_Rtr_norm": -0.13,
+      "G_live": 0.0,
+      "C_norm": 0.0
+     },
+     "bm25": {
+      "lifecycle": 0.28,
+      "ci95": [
+       0.211,
+       0.356
+      ],
+      "UH_xdoc": 0.312,
+      "S_Rtr_norm": 0.246,
+      "G_live": 0.17,
+      "C_norm": 0.392
+     },
+     "mem0": {
+      "lifecycle": 0.577,
+      "ci95": [
+       0.503,
+       0.652
+      ],
+      "UH_xdoc": 0.688,
+      "S_Rtr_norm": 0.406,
+      "G_live": 0.489,
+      "C_norm": 0.725
+     },
+     "crow-2.x": {
+      "lifecycle": 0.641,
+      "ci95": [
+       0.576,
+       0.701
+      ],
+      "UH_xdoc": 0.958,
+      "S_Rtr_norm": 0.435,
+      "G_live": 0.404,
+      "C_norm": 0.765
+     },
+     "oracle": {
+      "lifecycle": 0.905,
+      "ci95": [
+       0.859,
+       0.946
+      ],
+      "UH_xdoc": 1.0,
+      "S_Rtr_norm": 0.884,
+      "G_live": 0.894,
+      "C_norm": 0.843
+     }
+    },
+    "differences": {
+     "crow-2.x - mem0": {
+      "diff": 0.063,
+      "ci95": [
+       -0.025,
+       0.154
+      ],
+      "p": 0.1679,
+      "p_holm": 0.1979
+     },
+     "mem0 - bm25": {
+      "diff": 0.297,
+      "ci95": [
+       0.195,
+       0.395
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     },
+     "crow-2.x - bm25": {
+      "diff": 0.36,
+      "ci95": [
+       0.275,
+       0.446
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     }
+    }
+   }
+  }
+ },
+ "v3.11": {
+  "glm-5.3-flash": {
+   "corpora": {},
+   "pooled": {
+    "clusters": 92,
+    "systems": {
+     "closed": {
+      "lifecycle": -0.045,
+      "ci95": [
+       -0.108,
+       0.021
+      ],
+      "UH_xdoc": 0.021,
+      "S_Rtr_norm": -0.101,
+      "G_live": 0.0,
+      "C_norm": -0.098
+     },
+     "bm25": {
+      "lifecycle": 0.305,
+      "ci95": [
+       0.231,
+       0.379
+      ],
+      "UH_xdoc": 0.312,
+      "S_Rtr_norm": 0.304,
+      "G_live": 0.191,
+      "C_norm": 0.412
+     },
+     "mem0": {
+      "lifecycle": 0.51,
+      "ci95": [
+       0.439,
+       0.585
+      ],
+      "UH_xdoc": 0.708,
+      "S_Rtr_norm": 0.478,
+      "G_live": 0.362,
+      "C_norm": 0.49
+     },
+     "crow-2.x": {
+      "lifecycle": 0.656,
+      "ci95": [
+       0.598,
+       0.713
+      ],
+      "UH_xdoc": 0.875,
+      "S_Rtr_norm": 0.71,
+      "G_live": 0.511,
+      "C_norm": 0.529
+     },
+     "oracle": {
+      "lifecycle": 0.83,
+      "ci95": [
+       0.775,
+       0.881
+      ],
+      "UH_xdoc": 1.0,
+      "S_Rtr_norm": 0.986,
+      "G_live": 0.745,
+      "C_norm": 0.588
+     }
+    },
+    "differences": {
+     "crow-2.x - mem0": {
+      "diff": 0.147,
+      "ci95": [
+       0.077,
+       0.219
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     },
+     "mem0 - bm25": {
+      "diff": 0.205,
+      "ci95": [
+       0.107,
+       0.299
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     },
+     "crow-2.x - bm25": {
+      "diff": 0.351,
+      "ci95": [
+       0.269,
+       0.432
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     }
+    }
+   }
+  },
+  "deepseek-v4.1-flash": {
+   "corpora": {},
+   "pooled": {
+    "clusters": 92,
+    "systems": {
+     "closed": {
+      "lifecycle": -0.033,
+      "ci95": [
+       -0.097,
+       0.037
+      ],
+      "UH_xdoc": 0.0,
+      "S_Rtr_norm": -0.13,
+      "G_live": 0.0,
+      "C_norm": 0.0
+     },
+     "bm25": {
+      "lifecycle": 0.275,
+      "ci95": [
+       0.208,
+       0.351
+      ],
+      "UH_xdoc": 0.312,
+      "S_Rtr_norm": 0.246,
+      "G_live": 0.149,
+      "C_norm": 0.392
+     },
+     "mem0": {
+      "lifecycle": 0.556,
+      "ci95": [
+       0.487,
+       0.629
+      ],
+      "UH_xdoc": 0.688,
+      "S_Rtr_norm": 0.406,
+      "G_live": 0.404,
+      "C_norm": 0.725
+     },
+     "crow-2.x": {
+      "lifecycle": 0.651,
+      "ci95": [
+       0.585,
+       0.714
+      ],
+      "UH_xdoc": 0.958,
+      "S_Rtr_norm": 0.435,
+      "G_live": 0.447,
+      "C_norm": 0.765
+     },
+     "oracle": {
+      "lifecycle": 0.905,
+      "ci95": [
+       0.859,
+       0.946
+      ],
+      "UH_xdoc": 1.0,
+      "S_Rtr_norm": 0.884,
+      "G_live": 0.894,
+      "C_norm": 0.843
+     }
+    },
+    "differences": {
+     "crow-2.x - mem0": {
+      "diff": 0.095,
+      "ci95": [
+       0.01,
+       0.18
+      ],
+      "p": 0.029,
+      "p_holm": 0.029
+     },
+     "mem0 - bm25": {
+      "diff": 0.281,
+      "ci95": [
+       0.19,
+       0.372
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     },
+     "crow-2.x - bm25": {
+      "diff": 0.376,
+      "ci95": [
+       0.29,
+       0.462
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     }
+    }
+   }
+  }
+ },
+ "v3.14": {
+  "glm-5.3-flash": {
+   "corpora": {
+    "eurlex": {
+     "systems": {
+      "closed": {
+       "lifecycle": 0.012,
+       "ci95": [
+        -0.103,
+        0.131
+       ],
+       "format_errors": 0,
+       "UH_xdoc": 0.0,
+       "S_Rtr_norm": 0.048,
+       "G_live": 0.0,
+       "C_norm": 0.0,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.157,
+       "ci95": [
+        0.032,
+        0.298
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.304,
+       "S_Rtr_norm": 0.191,
+       "G_live": 0.0,
+       "C_norm": 0.133,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.504,
+       "ci95": [
+        0.371,
+        0.645
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.826,
+       "S_Rtr_norm": 0.191,
+       "G_live": 0.333,
+       "C_norm": 0.667,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.735,
+       "ci95": [
+        0.627,
+        0.852
+       ],
+       "format_errors": 5,
+       "UH_xdoc": 0.87,
+       "S_Rtr_norm": 0.714,
+       "G_live": 0.556,
+       "C_norm": 0.8,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.955,
+       "ci95": [
+        0.895,
+        1.0
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 1.0,
+       "S_Rtr_norm": 0.952,
+       "G_live": 1.0,
+       "C_norm": 0.867,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.231,
+       "ci95": [
+        0.099,
+        0.391
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.347,
+       "ci95": [
+        0.152,
+        0.537
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.578,
+       "ci95": [
+        0.436,
+        0.729
+       ]
+      }
+     }
+    },
+    "rfc": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.031,
+       "ci95": [
+        -0.136,
+        0.088
+       ],
+       "format_errors": 5,
+       "UH_xdoc": 0.042,
+       "S_Rtr_norm": -0.109,
+       "G_live": 0.0,
+       "C_norm": -0.056,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.408,
+       "ci95": [
+        0.296,
+        0.517
+       ],
+       "format_errors": 0,
+       "UH_xdoc": 0.333,
+       "S_Rtr_norm": 0.462,
+       "G_live": 0.115,
+       "C_norm": 0.722,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.561,
+       "ci95": [
+        0.403,
+        0.691
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.625,
+       "S_Rtr_norm": 0.378,
+       "G_live": 0.462,
+       "C_norm": 0.778,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.744,
+       "ci95": [
+        0.665,
+        0.82
+       ],
+       "format_errors": 2,
+       "UH_xdoc": 0.917,
+       "S_Rtr_norm": 0.686,
+       "G_live": 0.538,
+       "C_norm": 0.833,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.822,
+       "ci95": [
+        0.719,
+        0.907
+       ],
+       "format_errors": 0,
+       "UH_xdoc": 1.0,
+       "S_Rtr_norm": 1.0,
+       "G_live": 0.731,
+       "C_norm": 0.556,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.183,
+       "ci95": [
+        0.063,
+        0.319
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.152,
+       "ci95": [
+        -0.01,
+        0.312
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.336,
+       "ci95": [
+        0.2,
+        0.475
+       ]
+      }
+     }
+    },
+    "pubmed": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.074,
+       "ci95": [
+        -0.189,
+        0.06
+       ],
+       "format_errors": 1,
+       "UH_xdoc": null,
+       "S_Rtr_norm": -0.167,
+       "G_live": 0.0,
+       "C_norm": -0.056,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.449,
+       "ci95": [
+        0.274,
+        0.62
+       ],
+       "format_errors": 2,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.292,
+       "G_live": 0.5,
+       "C_norm": 0.556,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.495,
+       "ci95": [
+        0.36,
+        0.627
+       ],
+       "format_errors": 0,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.875,
+       "G_live": 0.167,
+       "C_norm": 0.444,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.643,
+       "ci95": [
+        0.485,
+        0.784
+       ],
+       "format_errors": 0,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.958,
+       "G_live": 0.417,
+       "C_norm": 0.556,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.787,
+       "ci95": [
+        0.667,
+        0.902
+       ],
+       "format_errors": 0,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 1.0,
+       "G_live": 0.583,
+       "C_norm": 0.778,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.148,
+       "ci95": [
+        -0.004,
+        0.296
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.046,
+       "ci95": [
+        -0.162,
+        0.225
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.194,
+       "ci95": [
+        0.047,
+        0.335
+       ]
+      }
+     }
+    }
+   },
+   "pooled": {
+    "clusters": 91,
+    "systems": {
+     "closed": {
+      "lifecycle": -0.032,
+      "ci95": [
+       -0.091,
+       0.034
+      ],
+      "UH_xdoc": 0.021,
+      "S_Rtr_norm": -0.108,
+      "G_live": 0.0,
+      "C_norm": -0.039
+     },
+     "bm25": {
+      "lifecycle": 0.326,
+      "ci95": [
+       0.248,
+       0.402
+      ],
+      "UH_xdoc": 0.319,
+      "S_Rtr_norm": 0.304,
+      "G_live": 0.191,
+      "C_norm": 0.49
+     },
+     "mem0": {
+      "lifecycle": 0.557,
+      "ci95": [
+       0.483,
+       0.632
+      ],
+      "UH_xdoc": 0.723,
+      "S_Rtr_norm": 0.516,
+      "G_live": 0.362,
+      "C_norm": 0.627
+     },
+     "crow-2.x": {
+      "lifecycle": 0.736,
+      "ci95": [
+       0.681,
+       0.788
+      ],
+      "UH_xdoc": 0.894,
+      "S_Rtr_norm": 0.815,
+      "G_live": 0.511,
+      "C_norm": 0.725
+     },
+     "oracle": {
+      "lifecycle": 0.864,
+      "ci95": [
+       0.816,
+       0.912
+      ],
+      "UH_xdoc": 1.0,
+      "S_Rtr_norm": 0.986,
+      "G_live": 0.745,
+      "C_norm": 0.725
+     }
+    },
+    "differences": {
+     "crow-2.x - mem0": {
+      "diff": 0.179,
+      "ci95": [
+       0.101,
+       0.258
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     },
+     "mem0 - bm25": {
+      "diff": 0.231,
+      "ci95": [
+       0.135,
+       0.326
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     },
+     "crow-2.x - bm25": {
+      "diff": 0.41,
+      "ci95": [
+       0.331,
+       0.491
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     }
+    }
+   }
+  },
+  "deepseek-v4.1-flash": {
+   "corpora": {
+    "eurlex": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.012,
+       "ci95": [
+        -0.135,
+        0.13
+       ],
+       "format_errors": 2,
+       "UH_xdoc": 0.0,
+       "S_Rtr_norm": -0.048,
+       "G_live": 0.0,
+       "C_norm": 0.0,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.145,
+       "ci95": [
+        0.018,
+        0.289
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.304,
+       "S_Rtr_norm": 0.143,
+       "G_live": 0.0,
+       "C_norm": 0.133,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.508,
+       "ci95": [
+        0.398,
+        0.638
+       ],
+       "format_errors": 3,
+       "UH_xdoc": 0.739,
+       "S_Rtr_norm": 0.048,
+       "G_live": 0.444,
+       "C_norm": 0.8,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.597,
+       "ci95": [
+        0.451,
+        0.734
+       ],
+       "format_errors": 7,
+       "UH_xdoc": 0.957,
+       "S_Rtr_norm": 0.143,
+       "G_live": 0.556,
+       "C_norm": 0.733,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.96,
+       "ci95": [
+        0.899,
+        1.0
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 1.0,
+       "S_Rtr_norm": 0.905,
+       "G_live": 1.0,
+       "C_norm": 0.933,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.089,
+       "ci95": [
+        -0.126,
+        0.274
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.363,
+       "ci95": [
+        0.189,
+        0.538
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.452,
+       "ci95": [
+        0.292,
+        0.599
+       ]
+      }
+     }
+    },
+    "rfc": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.073,
+       "ci95": [
+        -0.183,
+        0.055
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.0,
+       "S_Rtr_norm": -0.292,
+       "G_live": 0.0,
+       "C_norm": 0.0,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.346,
+       "ci95": [
+        0.211,
+        0.473
+       ],
+       "format_errors": 2,
+       "UH_xdoc": 0.333,
+       "S_Rtr_norm": 0.378,
+       "G_live": 0.115,
+       "C_norm": 0.556,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.522,
+       "ci95": [
+        0.406,
+        0.639
+       ],
+       "format_errors": 5,
+       "UH_xdoc": 0.625,
+       "S_Rtr_norm": 0.301,
+       "G_live": 0.385,
+       "C_norm": 0.778,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.699,
+       "ci95": [
+        0.61,
+        0.794
+       ],
+       "format_errors": 1,
+       "UH_xdoc": 0.958,
+       "S_Rtr_norm": 0.519,
+       "G_live": 0.538,
+       "C_norm": 0.778,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.881,
+       "ci95": [
+        0.794,
+        0.957
+       ],
+       "format_errors": 0,
+       "UH_xdoc": 1.0,
+       "S_Rtr_norm": 0.75,
+       "G_live": 0.885,
+       "C_norm": 0.889,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": 0.176,
+       "ci95": [
+        0.033,
+        0.333
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.176,
+       "ci95": [
+        0.027,
+        0.327
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.353,
+       "ci95": [
+        0.213,
+        0.517
+       ]
+      }
+     }
+    },
+    "pubmed": {
+     "systems": {
+      "closed": {
+       "lifecycle": -0.014,
+       "ci95": [
+        -0.153,
+        0.133
+       ],
+       "format_errors": 1,
+       "UH_xdoc": null,
+       "S_Rtr_norm": -0.042,
+       "G_live": 0.0,
+       "C_norm": 0.0,
+       "K_honest": null
+      },
+      "bm25": {
+       "lifecycle": 0.375,
+       "ci95": [
+        0.261,
+        0.5
+       ],
+       "format_errors": 2,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.292,
+       "G_live": 0.333,
+       "C_norm": 0.5,
+       "K_honest": null
+      },
+      "mem0": {
+       "lifecycle": 0.671,
+       "ci95": [
+        0.541,
+        0.806
+       ],
+       "format_errors": 1,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.875,
+       "G_live": 0.417,
+       "C_norm": 0.722,
+       "K_honest": null
+      },
+      "crow-2.x": {
+       "lifecycle": 0.579,
+       "ci95": [
+        0.467,
+        0.688
+       ],
+       "format_errors": 2,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 0.792,
+       "G_live": 0.167,
+       "C_norm": 0.778,
+       "K_honest": null
+      },
+      "oracle": {
+       "lifecycle": 0.889,
+       "ci95": [
+        0.796,
+        0.967
+       ],
+       "format_errors": 0,
+       "UH_xdoc": null,
+       "S_Rtr_norm": 1.0,
+       "G_live": 0.833,
+       "C_norm": 0.833,
+       "K_honest": null
+      }
+     },
+     "differences": {
+      "crow-2.x - mem0": {
+       "diff": -0.093,
+       "ci95": [
+        -0.212,
+        0.016
+       ]
+      },
+      "mem0 - bm25": {
+       "diff": 0.296,
+       "ci95": [
+        0.142,
+        0.446
+       ]
+      },
+      "crow-2.x - bm25": {
+       "diff": 0.204,
+       "ci95": [
+        0.055,
+        0.351
+       ]
+      }
+     }
+    }
+   },
+   "pooled": {
+    "clusters": 91,
+    "systems": {
+     "closed": {
+      "lifecycle": -0.033,
+      "ci95": [
+       -0.098,
+       0.04
+      ],
+      "UH_xdoc": 0.0,
+      "S_Rtr_norm": -0.13,
+      "G_live": 0.0,
+      "C_norm": 0.0
+     },
+     "bm25": {
+      "lifecycle": 0.283,
+      "ci95": [
+       0.208,
+       0.353
+      ],
+      "UH_xdoc": 0.319,
+      "S_Rtr_norm": 0.252,
+      "G_live": 0.149,
+      "C_norm": 0.412
+     },
+     "mem0": {
+      "lifecycle": 0.575,
+      "ci95": [
+       0.506,
+       0.643
+      ],
+      "UH_xdoc": 0.681,
+      "S_Rtr_norm": 0.45,
+      "G_live": 0.404,
+      "C_norm": 0.765
+     },
+     "crow-2.x": {
+      "lifecycle": 0.673,
+      "ci95": [
+       0.61,
+       0.734
+      ],
+      "UH_xdoc": 0.957,
+      "S_Rtr_norm": 0.522,
+      "G_live": 0.447,
+      "C_norm": 0.765
+     },
+     "oracle": {
+      "lifecycle": 0.915,
+      "ci95": [
+       0.875,
+       0.954
+      ],
+      "UH_xdoc": 1.0,
+      "S_Rtr_norm": 0.884,
+      "G_live": 0.894,
+      "C_norm": 0.882
+     }
+    },
+    "differences": {
+     "crow-2.x - mem0": {
+      "diff": 0.098,
+      "ci95": [
+       0.011,
+       0.181
+      ],
+      "p": 0.028,
+      "p_holm": 0.028
+     },
+     "mem0 - bm25": {
+      "diff": 0.292,
+      "ci95": [
+       0.201,
+       0.383
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     },
+     "crow-2.x - bm25": {
+      "diff": 0.39,
+      "ci95": [
+       0.307,
+       0.473
+      ],
+      "p": 0.001,
+      "p_holm": 0.002
+     }
+    }
+   }
+  }
+ }
+}

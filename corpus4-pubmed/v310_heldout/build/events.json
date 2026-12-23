@@ -1,0 +1,438 @@
+{
+ "R0": [
+  {
+   "date": "2022-07-22",
+   "doc": "PMC10204704",
+   "file": "corpus/R0/PMC10204704.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-07-06",
+   "doc": "PMC10434046",
+   "file": "corpus/R0/PMC10434046.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-10-19",
+   "doc": "PMC10586705",
+   "file": "corpus/R0/PMC10586705.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-12-22",
+   "doc": "PMC10786446",
+   "file": "corpus/R0/PMC10786446.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-12-05",
+   "doc": "PMC10790757",
+   "file": "corpus/R0/PMC10790757.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-10-10",
+   "doc": "PMC10795173",
+   "file": "corpus/R0/PMC10795173.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-03-16",
+   "doc": "PMC10797415",
+   "file": "corpus/R0/PMC10797415.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-02-06",
+   "doc": "PMC10877004",
+   "file": "corpus/R0/PMC10877004.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-11-12",
+   "doc": "PMC11410445",
+   "file": "corpus/R0/PMC11410445.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-12-24",
+   "doc": "PMC11703809",
+   "file": "corpus/R0/PMC11703809.md",
+   "op": "add"
+  },
+  {
+   "date": "2025-07-09",
+   "doc": "PMC12283317",
+   "file": "corpus/R0/PMC12283317.md",
+   "op": "add"
+  },
+  {
+   "date": "2025-07-14",
+   "doc": "PMC12301299",
+   "file": "corpus/R0/PMC12301299.md",
+   "op": "add"
+  },
+  {
+   "date": "2025-12-09",
+   "doc": "PMC12688111",
+   "file": "corpus/R0/PMC12688111.md",
+   "op": "add"
+  },
+  {
+   "date": "2025-12-29",
+   "doc": "PMC12793105",
+   "file": "corpus/R0/PMC12793105.md",
+   "op": "add"
+  },
+  {
+   "date": "2025-12-06",
+   "doc": "PMC12958000",
+   "file": "corpus/R0/PMC12958000.md",
+   "op": "add"
+  },
+  {
+   "date": "2025-12-28",
+   "doc": "PMC13086175",
+   "file": "corpus/R0/PMC13086175.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-05-28",
+   "doc": "PMC4447448",
+   "file": "corpus/R0/PMC4447448.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-09-24",
+   "doc": "PMC4585153",
+   "file": "corpus/R0/PMC4585153.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-10-01",
+   "doc": "PMC4591363",
+   "file": "corpus/R0/PMC4591363.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-06-11",
+   "doc": "PMC4601266",
+   "file": "corpus/R0/PMC4601266.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-04-02",
+   "doc": "PMC4601512",
+   "file": "corpus/R0/PMC4601512.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-06-25",
+   "doc": "PMC4613705",
+   "file": "corpus/R0/PMC4613705.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-11-29",
+   "doc": "PMC5293553",
+   "file": "corpus/R0/PMC5293553.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-06-02",
+   "doc": "PMC5456028",
+   "file": "corpus/R0/PMC5456028.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-03-27",
+   "doc": "PMC5469333",
+   "file": "corpus/R0/PMC5469333.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-09-23",
+   "doc": "PMC5675668",
+   "file": "corpus/R0/PMC5675668.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-12-24",
+   "doc": "PMC5757164",
+   "file": "corpus/R0/PMC5757164.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-12-25",
+   "doc": "PMC5757167",
+   "file": "corpus/R0/PMC5757167.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-02-11",
+   "doc": "PMC5827893",
+   "file": "corpus/R0/PMC5827893.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-11-21",
+   "doc": "PMC6246772",
+   "file": "corpus/R0/PMC6246772.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-10-19",
+   "doc": "PMC6273331",
+   "file": "corpus/R0/PMC6273331.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-12-20",
+   "doc": "PMC6317105",
+   "file": "corpus/R0/PMC6317105.md",
+   "op": "add"
+  },
+  {
+   "date": "2020-03-03",
+   "doc": "PMC7084861",
+   "file": "corpus/R0/PMC7084861.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-02-15",
+   "doc": "PMC7917213",
+   "file": "corpus/R0/PMC7917213.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-11-05",
+   "doc": "PMC7920890",
+   "file": "corpus/R0/PMC7920890.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-04-16",
+   "doc": "PMC8051777",
+   "file": "corpus/R0/PMC8051777.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-09-18",
+   "doc": "PMC8298369",
+   "file": "corpus/R0/PMC8298369.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-11-18",
+   "doc": "PMC8648688",
+   "file": "corpus/R0/PMC8648688.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-01-04",
+   "doc": "PMC8763682",
+   "file": "corpus/R0/PMC8763682.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-09-07",
+   "doc": "PMC8867082",
+   "file": "corpus/R0/PMC8867082.md",
+   "op": "add"
+  },
+  {
+   "date": "2022-02-19",
+   "doc": "PMC9232449",
+   "file": "corpus/R0/PMC9232449.md",
+   "op": "add"
+  },
+  {
+   "date": "2022-08-09",
+   "doc": "PMC9381244",
+   "file": "corpus/R0/PMC9381244.md",
+   "op": "add"
+  },
+  {
+   "date": "2022-08-22",
+   "doc": "PMC9443073",
+   "file": "corpus/R0/PMC9443073.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-12-03",
+   "doc": "PMC9549381",
+   "file": "corpus/R0/PMC9549381.md",
+   "op": "add"
+  },
+  {
+   "date": "2022-04-25",
+   "doc": "PMC9847572",
+   "file": "corpus/R0/PMC9847572.md",
+   "op": "add"
+  },
+  {
+   "date": "2022-12-20",
+   "doc": "PMC9881461",
+   "file": "corpus/R0/PMC9881461.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-02-02",
+   "doc": "PMC9894469",
+   "file": "corpus/R0/PMC9894469.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-01-24",
+   "doc": "PMC9995134",
+   "file": "corpus/R0/PMC9995134.md",
+   "op": "add"
+  }
+ ],
+ "R1": [
+  {
+   "date": "2026-01-29",
+   "doc": "PMC12955482",
+   "file": "corpus/R1/PMC12955482.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-03-23",
+   "doc": "PMC13008093",
+   "file": "corpus/R1/PMC13008093.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-01-29",
+   "doc": "PMC12896213",
+   "file": "corpus/R1/PMC12896213.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-01-29",
+   "doc": "PMC12894413",
+   "file": "corpus/R1/PMC12894413.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-05-07",
+   "doc": "PMC13191897",
+   "file": "corpus/R1/PMC13191897.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-03-25",
+   "doc": "PMC13016287",
+   "file": "corpus/R1/PMC13016287.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-01-28",
+   "doc": "PMC12851436",
+   "file": "corpus/R1/PMC12851436.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-05-05",
+   "doc": "PMC13186445",
+   "file": "corpus/R1/PMC13186445.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-05-05",
+   "doc": "PMC13143086",
+   "file": "corpus/R1/PMC13143086.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-04-16",
+   "doc": "PMC13086322",
+   "file": "corpus/R1/PMC13086322.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-05-13",
+   "doc": "PMC13189528",
+   "file": "corpus/R1/PMC13189528.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-04-24",
+   "doc": "PMC13112270",
+   "file": "corpus/R1/PMC13112270.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-02-10",
+   "doc": "PMC12893222",
+   "file": "corpus/R1/PMC12893222.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-03-26",
+   "doc": "PMC13089785",
+   "file": "corpus/R1/PMC13089785.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-04-21",
+   "doc": "PMC13101398",
+   "file": "corpus/R1/PMC13101398.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-03-27",
+   "doc": "PMC13027617",
+   "file": "corpus/R1/PMC13027617.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-02-10",
+   "doc": "PMC12930266",
+   "file": "corpus/R1/PMC12930266.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-04-16",
+   "doc": "PMC13086296",
+   "file": "corpus/R1/PMC13086296.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-10-30",
+   "doc": "PMC10698105",
+   "file": "corpus/R1/PMC10698105.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-04-21",
+   "doc": "PMC13124828",
+   "file": "corpus/R1/PMC13124828.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-02-11",
+   "doc": "PMC12904141",
+   "file": "corpus/R1/PMC12904141.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-05-14",
+   "doc": "PMC13218210",
+   "file": "corpus/R1/PMC13218210.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-05-05",
+   "doc": "PMC13143096",
+   "file": "corpus/R1/PMC13143096.md",
+   "op": "add"
+  },
+  {
+   "date": "2026-05-21",
+   "doc": "PMC13196623",
+   "file": "corpus/R1/PMC13196623.md",
+   "op": "add"
+  }
+ ]
+}

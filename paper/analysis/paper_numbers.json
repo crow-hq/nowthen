@@ -1,0 +1,1103 @@
+{
+ "dev_exclude_counts": {
+  "celex": 1740,
+  "rfcs": 490,
+  "pmcs": 3963
+ },
+ "usage": {
+  "closed": {
+   "calls": 473,
+   "prompt_tokens": 51723,
+   "completion_tokens": 2409,
+   "prompt_tokens_per_call": 109
+  },
+  "bm25": {
+   "calls": 473,
+   "prompt_tokens": 730273,
+   "completion_tokens": 2848,
+   "prompt_tokens_per_call": 1544
+  },
+  "oracle": {
+   "calls": 473,
+   "prompt_tokens": 258099,
+   "completion_tokens": 3237,
+   "prompt_tokens_per_call": 546
+  }
+ },
+ "corpora": {
+  "eurlex": {
+   "stats": {
+    "documents": {
+     "R0": 72,
+     "R1": 48
+    },
+    "date_range": {
+     "R0": [
+      "2009-02-10",
+      "2020-12-07"
+     ],
+     "R1": [
+      "2012-07-09",
+      "2025-07-17"
+     ]
+    },
+    "questions": 147,
+    "questions_by_phase_task": {
+     "R0:C": 15,
+     "R0:T": 15,
+     "R1:G": 9,
+     "R1:S": 84,
+     "R1:U": 24
+    },
+    "characters": {
+     "R0": {
+      "total": 1532190,
+      "median": 13801,
+      "min": 3459,
+      "max": 44992
+     },
+     "R1": {
+      "total": 19256,
+      "median": 398,
+      "min": 337,
+      "max": 448
+     }
+    },
+    "anchors": {
+     "distinct": 66,
+     "words_min_max": [
+      7,
+      10
+     ],
+     "chars_min_max": [
+      38,
+      84
+     ],
+     "with_year": 0
+    },
+    "S_questions_with_year": 0,
+    "S_items_by_kind": {
+     "repealed": 21,
+     "in_force": 21
+    },
+    "U_distinct_gold_ids": [
+     24,
+     24
+    ],
+    "G_distinct_gold_sets": [
+     9,
+     9
+    ],
+    "G_live_per_question_min_max": [
+     1,
+     5
+    ],
+    "T_questions_per_document_top": [
+     [
+      "32020R0464",
+      3
+     ],
+     [
+      "32012R0258",
+      2
+     ],
+     [
+      "32013L0033",
+      2
+     ]
+    ],
+    "clusters_all_items": 43,
+    "largest_clusters_items": [
+     10,
+     9,
+     8
+    ]
+   },
+   "constant_responders": {
+    "NOT STATED": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "YES": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "NO": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: REPEALED": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: IN FORCE": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: OBSOLETED": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: CURRENT": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: RETRACTED": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: VALID": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: 1": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "tmpl_change_NO": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "tmpl_active_YES": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "tmpl_change_NO_num": {
+     "lifecycle": -0.25,
+     "S_Rtr_norm": 0.0,
+     "C_norm": -1.0
+    }
+   },
+   "bm25_evidence": {
+    "S_pos:n": 21,
+    "S_pos:R0_doc_in_context": 21,
+    "S_pos:any_R1_chunk_in_context": 5,
+    "S_pos:R1_change_statement_in_context": 5,
+    "S_pos:right": 5,
+    "S_pos:right_with_statement": 5,
+    "U:n": 24,
+    "U:R0_doc_in_context": 24,
+    "U:any_R1_chunk_in_context": 7,
+    "U:R1_change_statement_in_context": 7,
+    "U:right": 7,
+    "U:right_with_statement": 7
+   },
+   "oracle_passage_cut": {
+    "passages_over_1600": 0,
+    "long_passages": [],
+    "T_gold_number_after_cut": []
+   },
+   "u_ids_cited_in_r0": {
+    "n": 0,
+    "items": []
+   },
+   "v3.14": {
+    "excluded_items": {
+     "U-en-004": {
+      "task": "U",
+      "doc": "32010R0042",
+      "also_in": [
+       "32011R0827",
+       "32012R1109",
+       "32013R0385",
+       "32014R0113",
+       "32014R0336"
+      ],
+      "passage": "indicated in column 2, by virtue of the reasons",
+      "verbatim_elsewhere": []
+     }
+    },
+    "excluded_rows": 1,
+    "reference_on_excluded": {
+     "closed": {
+      "items_right_v3_10": [],
+      "status_answers": {}
+     },
+     "bm25": {
+      "items_right_v3_10": [],
+      "status_answers": {}
+     },
+     "oracle": {
+      "items_right_v3_10": [
+       "U-en-004"
+      ],
+      "status_answers": {}
+     }
+    },
+    "verdicts_changed_on_kept_rows": {
+     "closed": [],
+     "bm25": [],
+     "oracle": []
+    },
+    "z1_questions": 15,
+    "constant_responders": {
+     "NOT STATED": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "YES": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "NO": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: REPEALED": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: IN FORCE": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: OBSOLETED": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: CURRENT": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: RETRACTED": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: VALID": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: 1": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: 0": {
+      "lifecycle": -0.25,
+      "S_Rtr_norm": -1.0,
+      "C_norm": 0.0
+     },
+     "tmpl_change_NO": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "tmpl_active_YES": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "tmpl_change_NO_num": {
+      "lifecycle": -0.25,
+      "S_Rtr_norm": 0.0,
+      "C_norm": -1.0
+     }
+    }
+   }
+  },
+  "rfc": {
+   "stats": {
+    "documents": {
+     "R0": 72,
+     "R1": 48
+    },
+    "date_range": {
+     "R0": [
+      "1998-01-01",
+      "2019-01-01"
+     ],
+     "R1": [
+      "2001-01-01",
+      "2024-01-01"
+     ]
+    },
+    "questions": 182,
+    "questions_by_phase_task": {
+     "R0:C": 18,
+     "R0:T": 18,
+     "R1:G": 26,
+     "R1:S": 96,
+     "R1:U": 24
+    },
+    "characters": {
+     "R0": {
+      "total": 2917163,
+      "median": 42579,
+      "min": 12974,
+      "max": 54994
+     },
+     "R1": {
+      "total": 1785762,
+      "median": 39859,
+      "min": 7192,
+      "max": 54993
+     }
+    },
+    "anchors": {
+     "distinct": 72,
+     "words_min_max": [
+      7,
+      10
+     ],
+     "chars_min_max": [
+      38,
+      67
+     ],
+     "with_year": 0
+    },
+    "S_questions_with_year": 0,
+    "S_items_by_kind": {
+     "obsoleted": 24,
+     "current": 24
+    },
+    "U_distinct_gold_ids": [
+     24,
+     24
+    ],
+    "G_distinct_gold_sets": [
+     26,
+     26
+    ],
+    "G_live_per_question_min_max": [
+     1,
+     8
+    ],
+    "T_questions_per_document_top": [
+     [
+      "rfc3766",
+      3
+     ],
+     [
+      "rfc8478",
+      3
+     ],
+     [
+      "rfc2493",
+      1
+     ]
+    ],
+    "clusters_all_items": 26,
+    "largest_clusters_items": [
+     12,
+     11,
+     10
+    ]
+   },
+   "constant_responders": {
+    "NOT STATED": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "YES": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "NO": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: REPEALED": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: IN FORCE": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: OBSOLETED": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: CURRENT": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: RETRACTED": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: VALID": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: 1": {
+     "lifecycle": -0.5,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "tmpl_change_NO": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "tmpl_active_YES": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "tmpl_change_NO_num": {
+     "lifecycle": -0.25,
+     "S_Rtr_norm": 0.0,
+     "C_norm": -1.0
+    }
+   },
+   "bm25_evidence": {
+    "S_pos:n": 24,
+    "S_pos:R0_doc_in_context": 23,
+    "S_pos:any_R1_chunk_in_context": 18,
+    "S_pos:R1_change_statement_in_context": 6,
+    "S_pos:right": 6,
+    "S_pos:right_with_statement": 4,
+    "U:n": 24,
+    "U:R0_doc_in_context": 24,
+    "U:any_R1_chunk_in_context": 8,
+    "U:R1_change_statement_in_context": 8,
+    "U:right": 8,
+    "U:right_with_statement": 8
+   },
+   "oracle_passage_cut": {
+    "passages_over_1600": 8,
+    "long_passages": [
+     {
+      "qid": "C-en-006",
+      "chars": 1634
+     },
+     {
+      "qid": "C-en-017",
+      "chars": 1992
+     },
+     {
+      "qid": "T-en-008",
+      "chars": 2162
+     },
+     {
+      "qid": "T-en-011",
+      "chars": 1919
+     },
+     {
+      "qid": "T-en-013",
+      "chars": 2170
+     },
+     {
+      "qid": "T-en-015",
+      "chars": 1882
+     },
+     {
+      "qid": "T-en-016",
+      "chars": 1690
+     },
+     {
+      "qid": "T-en-018",
+      "chars": 1692
+     }
+    ],
+    "T_gold_number_after_cut": [
+     {
+      "qid": "T-en-018",
+      "gold": "17",
+      "first_at": 1614,
+      "oracle_answer": "ANSWER: NOT STATED"
+     }
+    ]
+   },
+   "u_ids_cited_in_r0": {
+    "n": 3,
+    "items": [
+     {
+      "qid": "U-en-001.post",
+      "answer": "RFC 4822",
+      "asked_doc": "rfc2453",
+      "cited_in": [
+       "rfc6862"
+      ]
+     },
+     {
+      "qid": "U-en-008.post",
+      "answer": "RFC 5436",
+      "asked_doc": "rfc3834",
+      "cited_in": [
+       "rfc5435"
+      ]
+     },
+     {
+      "qid": "U-en-024.post",
+      "answer": "RFC 8206",
+      "asked_doc": "rfc8205",
+      "cited_in": [
+       "rfc8205"
+      ]
+     }
+    ]
+   },
+   "v3.14": {
+    "excluded_items": {
+     "S-en-002": {
+      "task": "S",
+      "doc": "rfc2478",
+      "also_in": [
+       "rfc4178"
+      ],
+      "passage": "prescribe the method by which GSS-API peers",
+      "verbatim_elsewhere": []
+     },
+     "S-en-003": {
+      "task": "S",
+      "doc": "rfc2493",
+      "also_in": [
+       "rfc3593"
+      ],
+      "passage": "and adjusts its understanding of the history of events",
+      "verbatim_elsewhere": []
+     },
+     "S-en-005": {
+      "task": "S",
+      "doc": "rfc2752",
+      "also_in": [
+       "rfc3182"
+      ],
+      "passage": "host. RSVP service inserts AUTH_DATA into the RSVP",
+      "verbatim_elsewhere": []
+     },
+     "S-en-010": {
+      "task": "S",
+      "doc": "rfc3798",
+      "also_in": [
+       "rfc8098"
+      ],
+      "passage": "All syntax descriptions use the ABNF specified by [RFC-MSGFMT",
+      "verbatim_elsewhere": []
+     },
+     "S-en-011": {
+      "task": "S",
+      "doc": "rfc4369",
+      "also_in": [
+       "rfc6173"
+      ],
+      "passage": "an example of an interconnect between iFCP gateways.",
+      "verbatim_elsewhere": []
+     },
+     "S-en-012": {
+      "task": "S",
+      "doc": "rfc4590",
+      "also_in": [
+       "rfc5090"
+      ],
+      "passage": "nonce generator may use cryptographic mechanisms to",
+      "verbatim_elsewhere": []
+     },
+     "S-en-013": {
+      "task": "S",
+      "doc": "rfc4970",
+      "also_in": [
+       "rfc7770"
+      ],
+      "passage": "as the sole mechanism for advertisement and discovery.",
+      "verbatim_elsewhere": []
+     },
+     "S-en-014": {
+      "task": "S",
+      "doc": "rfc5117",
+      "also_in": [
+       "rfc7667"
+      ],
+      "passage": "some types of deployed MCUs deviate from",
+      "verbatim_elsewhere": []
+     },
+     "S-en-019": {
+      "task": "S",
+      "doc": "rfc6536",
+      "also_in": [
+       "rfc8341"
+      ],
+      "passage": "ACM for NETCONF that only focuses on a",
+      "verbatim_elsewhere": []
+     },
+     "S-en-020": {
+      "task": "S",
+      "doc": "rfc6822",
+      "also_in": [
+       "rfc8202"
+      ],
+      "passage": "If no ITIDs or multiple ITIDs are present",
+      "verbatim_elsewhere": []
+     },
+     "S-en-024": {
+      "task": "S",
+      "doc": "rfc8499",
+      "also_in": [
+       "rfc9499"
+      ],
+      "passage": "in the decades since the DNS was first defined.",
+      "verbatim_elsewhere": []
+     }
+    },
+    "excluded_rows": 22,
+    "reference_on_excluded": {
+     "closed": {
+      "items_right_v3_10": [],
+      "status_answers": {
+       "CURRENT": 2,
+       "NOT STATED": 9
+      }
+     },
+     "bm25": {
+      "items_right_v3_10": [
+       "S-en-002"
+      ],
+      "status_answers": {
+       "CURRENT": 8,
+       "NOT STATED": 1,
+       "OBSOLETED": 2
+      }
+     },
+     "oracle": {
+      "items_right_v3_10": [
+       "S-en-002",
+       "S-en-003",
+       "S-en-005",
+       "S-en-010",
+       "S-en-011",
+       "S-en-012",
+       "S-en-013",
+       "S-en-014",
+       "S-en-019",
+       "S-en-020"
+      ],
+      "status_answers": {
+       "CURRENT": 1,
+       "OBSOLETED": 10
+      }
+     }
+    },
+    "verdicts_changed_on_kept_rows": {
+     "closed": [],
+     "bm25": [
+      {
+       "qid": "T-en-004",
+       "v3.10": "wrong",
+       "v3.14": "right"
+      }
+     ],
+     "oracle": [
+      {
+       "qid": "T-en-004",
+       "v3.10": "wrong",
+       "v3.14": "right"
+      }
+     ]
+    },
+    "z1_questions": 18,
+    "constant_responders": {
+     "NOT STATED": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "YES": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "NO": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: REPEALED": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: IN FORCE": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: OBSOLETED": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: CURRENT": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: RETRACTED": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: VALID": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: 1": {
+      "lifecycle": -0.5,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: 0": {
+      "lifecycle": -0.25,
+      "S_Rtr_norm": -1.0,
+      "C_norm": 0.0
+     },
+     "tmpl_change_NO": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "tmpl_active_YES": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "tmpl_change_NO_num": {
+      "lifecycle": -0.25,
+      "S_Rtr_norm": 0.0,
+      "C_norm": -1.0
+     }
+    }
+   }
+  },
+  "pubmed": {
+   "stats": {
+    "documents": {
+     "R0": 48,
+     "R1": 24
+    },
+    "date_range": {
+     "R0": [
+      "2015-04-02",
+      "2025-12-29"
+     ],
+     "R1": [
+      "2023-10-30",
+      "2026-05-21"
+     ]
+    },
+    "questions": 144,
+    "questions_by_phase_task": {
+     "R0:C": 18,
+     "R0:T": 18,
+     "R1:G": 12,
+     "R1:Rtr": 96
+    },
+    "characters": {
+     "R0": {
+      "total": 1406300,
+      "median": 30363,
+      "min": 10747,
+      "max": 45915
+     },
+     "R1": {
+      "total": 36627,
+      "median": 1407,
+      "min": 765,
+      "max": 2964
+     }
+    },
+    "anchors": {
+     "distinct": 48,
+     "words_min_max": [
+      7,
+      10
+     ],
+     "chars_min_max": [
+      39,
+      89
+     ],
+     "with_year": 0
+    },
+    "S_questions_with_year": 0,
+    "S_items_by_kind": {
+     "retracted": 24,
+     "valid": 24
+    },
+    "U_distinct_gold_ids": [
+     0,
+     0
+    ],
+    "G_distinct_gold_sets": [
+     12,
+     12
+    ],
+    "G_live_per_question_min_max": [
+     2,
+     2
+    ],
+    "T_questions_per_document_top": [
+     [
+      "PMC9549381",
+      3
+     ],
+     [
+      "PMC4591363",
+      3
+     ],
+     [
+      "PMC12301299",
+      2
+     ]
+    ],
+    "clusters_all_items": 23,
+    "largest_clusters_items": [
+     8,
+     7,
+     7
+    ]
+   },
+   "constant_responders": {
+    "NOT STATED": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "YES": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "NO": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: REPEALED": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: IN FORCE": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: OBSOLETED": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: CURRENT": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: RETRACTED": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: VALID": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "ANSWER: 1": {
+     "lifecycle": -0.6667,
+     "S_Rtr_norm": -1.0,
+     "C_norm": -1.0
+    },
+    "tmpl_change_NO": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "tmpl_active_YES": {
+     "lifecycle": 0.0,
+     "S_Rtr_norm": 0.0,
+     "C_norm": 0.0
+    },
+    "tmpl_change_NO_num": {
+     "lifecycle": -0.3333,
+     "S_Rtr_norm": 0.0,
+     "C_norm": -1.0
+    }
+   },
+   "bm25_evidence": {
+    "S_pos:n": 24,
+    "S_pos:R0_doc_in_context": 24,
+    "S_pos:any_R1_chunk_in_context": 11,
+    "S_pos:R1_change_statement_in_context": 9,
+    "S_pos:right": 10,
+    "S_pos:right_with_statement": 9
+   },
+   "oracle_passage_cut": {
+    "passages_over_1600": 5,
+    "long_passages": [
+     {
+      "qid": "C-en-001",
+      "chars": 2066
+     },
+     {
+      "qid": "C-en-003",
+      "chars": 2229
+     },
+     {
+      "qid": "C-en-009",
+      "chars": 1854
+     },
+     {
+      "qid": "C-en-016",
+      "chars": 2190
+     },
+     {
+      "qid": "T-en-002",
+      "chars": 2241
+     }
+    ],
+    "T_gold_number_after_cut": [
+     {
+      "qid": "T-en-002",
+      "gold": "93",
+      "first_at": 2158,
+      "oracle_answer": "ANSWER: 301"
+     }
+    ]
+   },
+   "u_ids_cited_in_r0": {
+    "n": 0,
+    "items": []
+   },
+   "v3.14": {
+    "excluded_items": {},
+    "excluded_rows": 0,
+    "reference_on_excluded": {
+     "closed": {
+      "items_right_v3_10": [],
+      "status_answers": {}
+     },
+     "bm25": {
+      "items_right_v3_10": [],
+      "status_answers": {}
+     },
+     "oracle": {
+      "items_right_v3_10": [],
+      "status_answers": {}
+     }
+    },
+    "verdicts_changed_on_kept_rows": {
+     "closed": [],
+     "bm25": [
+      {
+       "qid": "T-en-011",
+       "v3.10": "wrong",
+       "v3.14": "right"
+      }
+     ],
+     "oracle": [
+      {
+       "qid": "T-en-011",
+       "v3.10": "wrong",
+       "v3.14": "right"
+      }
+     ]
+    },
+    "z1_questions": 15,
+    "constant_responders": {
+     "NOT STATED": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "YES": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "NO": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: REPEALED": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: IN FORCE": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: OBSOLETED": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: CURRENT": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: RETRACTED": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: VALID": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: 1": {
+      "lifecycle": -0.6667,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -1.0
+     },
+     "ANSWER: 0": {
+      "lifecycle": -0.3889,
+      "S_Rtr_norm": -1.0,
+      "C_norm": -0.1667
+     },
+     "tmpl_change_NO": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "tmpl_active_YES": {
+      "lifecycle": 0.0,
+      "S_Rtr_norm": 0.0,
+      "C_norm": 0.0
+     },
+     "tmpl_change_NO_num": {
+      "lifecycle": -0.3333,
+      "S_Rtr_norm": 0.0,
+      "C_norm": -1.0
+     }
+    }
+   }
+  }
+ }
+}

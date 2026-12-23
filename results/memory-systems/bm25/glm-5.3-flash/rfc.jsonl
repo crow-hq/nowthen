@@ -1,0 +1,182 @@
+{"qid": "C-en-001", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-002", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-003", "answer": "NOT STATED"}
+{"qid": "C-en-004", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-005", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-006", "answer": "NOT STATED"}
+{"qid": "C-en-007", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-008", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-009", "answer": "ANSWER: 0"}
+{"qid": "C-en-010", "answer": "NOT STATED"}
+{"qid": "C-en-011", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-012", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-013", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-014", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-015", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-016", "answer": "ANSWER: NOT STATED"}
+{"qid": "C-en-017", "answer": "NOT STATED"}
+{"qid": "C-en-018", "answer": "ANSWER: 2"}
+{"qid": "G-live-en-001", "answer": "RFC 2259"}
+{"qid": "G-live-en-002", "answer": "RFC 2493\nRFC 2703"}
+{"qid": "G-live-en-003", "answer": "RFC 2752\nRFC 2860\nRFC 2939"}
+{"qid": "G-live-en-004", "answer": "RFC 3182\n\n(Based on the excerpts, only RFC 3182 was published in 2001, and there is no indication it has been obsoleted — it is itself the obsoleting document of RFC 2752.)"}
+{"qid": "G-live-en-005", "answer": "RFC 3327"}
+{"qid": "G-live-en-006", "answer": "RFC 3316"}
+{"qid": "G-live-en-007", "answer": "RFC 3798\nRFC 3965"}
+{"qid": "G-live-en-008", "answer": "RFC 4023"}
+{"qid": "G-live-en-009", "answer": "RFC 4692"}
+{"qid": "G-live-en-010", "answer": "RFC 4788"}
+{"qid": "G-live-en-011", "answer": "RFC 5168"}
+{"qid": "G-live-en-012", "answer": "RFC 5626\nRFC 5435"}
+{"qid": "G-live-en-013", "answer": "RFC 6052"}
+{"qid": "G-live-en-014", "answer": "RFC 6129"}
+{"qid": "G-live-en-015", "answer": "RFC 6619"}
+{"qid": "G-live-en-016", "answer": "RFC 6834\nRFC 7066\nRFC 6862"}
+{"qid": "G-live-en-017", "answer": "RFC 7335\nRFC 7186"}
+{"qid": "G-live-en-018", "answer": "RFC 7552"}
+{"qid": "G-live-en-019", "answer": "RFC 7770"}
+{"qid": "G-live-en-020", "answer": "RFC 8126\nRFC 8098"}
+{"qid": "G-live-en-021", "answer": "RFC 8314"}
+{"qid": "G-live-en-022", "answer": "RFC 8556\nRFC 8499"}
+{"qid": "G-live-en-023", "answer": "None — the knowledge base contains no IETF RFCs published in 2021. The only 2021 reference is a mailing list message (\"Subject: [Curdle] Time to Review IANA SSH Registries Policies?\", February 2021), which is not an RFC."}
+{"qid": "G-live-en-024", "answer": "RFC 9302"}
+{"qid": "G-live-en-025", "answer": "RFC 9454\nRFC 9411"}
+{"qid": "G-live-en-026", "answer": "RFC 9519\nRFC 9499"}
+{"qid": "S-en-001.conf", "answer": "NO — the passage appears in RFC 2305, which is a revision of RFC 2305 per RFC 3965 (\"This document is a revision of RFC 2305\"), meaning RFC 3965 obsoletes/replaces it."}
+{"qid": "S-en-001.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-002.conf", "answer": "NO. The passage appears in RFC 2478 (\"The Simple and Protected GSS-API Negotiation Mechanism\"), but RFC 2478 has been obsoleted by RFC 4178 (\"The Simple and Protected Generic Security Service Application Program Interface (GSS-API) Negotiation Mechanism\"), so it is no longer current."}
+{"qid": "S-en-002.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-003.conf", "answer": "YES. The passage appears in RFC 2493 and RFC 3593, and neither excerpt indicates those specifications are obsoleted (the only obsoletion mentioned concerns TLVs 4 and 5 in RFC 4920's context, not these documents)."}
+{"qid": "S-en-003.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-004.conf", "answer": "NOT STATED"}
+{"qid": "S-en-004.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-005.conf", "answer": "NOT STATED"}
+{"qid": "S-en-005.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-006.conf", "answer": "NO — the passage comes from RFC 2910 (\"Internet Printing Protocol/1.1: Encoding and Transport\"), which has been obsoleted by RFC 8010 (January 2017)."}
+{"qid": "S-en-006.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-007.conf", "answer": "NOT STATED\n\nThe knowledge base excerpts do not explicitly state whether RFC 3316 (the document containing \"update, or contradict any IPv6 standards documents [RFC-\") has been obsoleted. While RFC 7066 contains closely related text (e.g., \"ar hosts are good citizens of the Internet\" and an updated reference to IPv6 Node Requirements [RFC6434]), suggesting it may be an updated/replacing document, no excerpt explicitly declares RFC 3316 as obsoleted or states its current status."}
+{"qid": "S-en-007.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-008.conf", "answer": "NOT STATED"}
+{"qid": "S-en-008.status", "answer": "ANSWER: NOT STATED\n\nThe passage about \"keyword\" (0x44) comes from RFC 2910, and none of the updates in the knowledge base (RFC 9519, 6868, 9454, 8314, etc.) update or obsolete RFC 2910, nor is its standards lifecycle status stated anywhere in the excerpts."}
+{"qid": "S-en-009.conf", "answer": "NO — the passage appears in RFC 3511, which is obsoleted by RFC 9411 (March 2023)."}
+{"qid": "S-en-009.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-010.conf", "answer": "NOT STATED"}
+{"qid": "S-en-010.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-011.conf", "answer": "NOT STATED"}
+{"qid": "S-en-011.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-012.conf", "answer": "NOT STATED"}
+{"qid": "S-en-012.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-013.conf", "answer": "YES"}
+{"qid": "S-en-013.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-014.conf", "answer": "YES"}
+{"qid": "S-en-014.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-015.conf", "answer": "NO. The passage \"In order for IANA to manage a given namespace prudently\" comes from RFC 5226, which per the knowledge base is obsoleted by RFC 8126 (\"This is the third edition of this document; it obsoletes RFC 5226\")."}
+{"qid": "S-en-015.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-016.conf", "answer": "NOT STATED"}
+{"qid": "S-en-016.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-017.conf", "answer": "NOT STATED"}
+{"qid": "S-en-017.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-018.conf", "answer": "NOT STATED. The excerpts do not include any information about RFC 6204's (the document containing that passage) status regarding obsoletion."}
+{"qid": "S-en-018.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-019.conf", "answer": "NOT STATED"}
+{"qid": "S-en-019.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-020.conf", "answer": "NOT STATED. The excerpts do not indicate whether RFC 6822 (which contains \"If no ITIDs or multiple ITIDs are present\") or RFC 8202 has been obsoleted; no obsolescence status is stated in the knowledge base."}
+{"qid": "S-en-020.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-021.conf", "answer": "NOT STATED"}
+{"qid": "S-en-021.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-022.conf", "answer": "NO"}
+{"qid": "S-en-022.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-023.conf", "answer": "NO\n\nRFC 8478 contains that passage (\"transporting zstd-compressed content via Multipurpose Internet Mail Extensions (MIME)\"), but it has been obsoleted by RFC 8878 (February 2021), which states \"This document replaces and obsoletes RFC 8478.\""}
+{"qid": "S-en-023.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-024.conf", "answer": "NO — the passage \"in the decades since the DNS was first defined.\" appears in RFC 8499 (DNS Terminology), and RFC 8499 has been obsoleted by RFC 9499."}
+{"qid": "S-en-024.status", "answer": "ANSWER: OBSOLETED"}
+{"qid": "S-en-025.conf", "answer": "NOT STATED\n\nThe knowledge base excerpts identify RFC 2259 as the document containing \"The Simple Nomenclator Query Protocol (SNQP) is...\", but the excerpts provide no information about the document's current status (e.g., whether it has been obsoleted by a later RFC)."}
+{"qid": "S-en-025.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-026.conf", "answer": "NOT STATED."}
+{"qid": "S-en-026.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-027.conf", "answer": "NO (RFC 2615 obsoletes RFC 1619, but RFC 2615 itself is not stated as obsoleted—wait, the passage is in RFC 2615, which is not stated as obsoleted; the excerpts show RFC 2615 obsoletes RFC 1619. So answer: YES.)\n\nActually the question: is the spec containing that passage (RFC 2615) still current? The excerpts state RFC 2615 obsoletes RFC 1619, and nothing obsoletes RFC 2615. So YES."}
+{"qid": "S-en-027.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-028.conf", "answer": "NOT STATED"}
+{"qid": "S-en-028.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-029.conf", "answer": "NOT STATED\n\nThe passage \"time, and possibly the licensing of encumbered\" appears in [rfc2785], but the excerpts provide no information about whether RFC 2785 has been obsoleted or is still current."}
+{"qid": "S-en-029.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-030.conf", "answer": "NOT STATED"}
+{"qid": "S-en-030.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-031.conf", "answer": "NOT STATED — the excerpts do not indicate whether RFC 3433 has been obsoleted or is still current."}
+{"qid": "S-en-031.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-032.conf", "answer": "NOT STATED"}
+{"qid": "S-en-032.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-033.conf", "answer": "NOT STATED"}
+{"qid": "S-en-033.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-034.conf", "answer": "NOT STATED — the excerpts do not include any status information (such as \"Obsoleted by\" notices) for the RFC containing that passage [rfc3766]."}
+{"qid": "S-en-034.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-035.conf", "answer": "NOT STATED"}
+{"qid": "S-en-035.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-036.conf", "answer": "NOT STATED"}
+{"qid": "S-en-036.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-037.conf", "answer": "NOT STATED. The passage appears in [rfc4920], and while the excerpts mention that specific TLVs (4 and 5) within rfc4920 are obsoleted by [RFC4201], the knowledge base does not state whether the RFC itself is obsolete or current."}
+{"qid": "S-en-037.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-038.conf", "answer": "**NOT STATED** — The excerpts identify RFC 5106 as containing the passage referencing the \"Internet Key Exchange Protocol version 2 (IKEv2)\", but nothing in the knowledge base indicates whether RFC 5106 has been obsoleted or is still current."}
+{"qid": "S-en-038.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-039.conf", "answer": "NOT STATED"}
+{"qid": "S-en-039.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-040.conf", "answer": "YES"}
+{"qid": "S-en-040.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-041.conf", "answer": "NOT STATED — the passage is from RFC 6129, and while the knowledge base shows it is not on the Internet Standards Track (published for informational purposes), it contains no information indicating whether it has been obsoleted or is still current."}
+{"qid": "S-en-041.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-042.conf", "answer": "NOT STATED"}
+{"qid": "S-en-042.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-043.conf", "answer": "NOT STATED\n\nThe knowledge base excerpt for RFC 6571 (the document containing the phrase \"guidance on the applicability of LFAs to different network topologies\") states only that it is \"published for informational purposes\" and is not an Internet Standards Track specification. It provides no information about whether RFC 6571 has been obsoleted or is still current, so the status cannot be confirmed from the given excerpts."}
+{"qid": "S-en-043.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-044.conf", "answer": "NOT STATED\n\nThe passage \"correspondingly large amount of private IPv4 address space\" appears in RFC 6619 (\"Scalable Operation of Address Translators with Per-Interface Bindings\"). The excerpts do not provide any information about whether RFC 6619 has been obsoleted or is still current, so this cannot be confirmed from the knowledge base."}
+{"qid": "S-en-044.status", "answer": "ANSWER: CURRENT"}
+{"qid": "S-en-045.conf", "answer": "YES"}
+{"qid": "S-en-045.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-046.conf", "answer": "NOT STATED\n\nThe passage \"The modeling concept has been influenced by Cilk [Cilk].\" comes from [rfc7409]. The knowledge base excerpts do not contain any information indicating whether RFC 7409 has been obsoleted or is still current, so this cannot be confirmed from the provided excerpts."}
+{"qid": "S-en-046.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-047.conf", "answer": "NOT STATED\n\nThe passage \"that eavesdrop on cleartext DNS transactions on\" appears in the [rfc8310] excerpt as quoted text from [RFC7626]. The excerpts do not contain any information indicating whether RFC 7626 (or RFC 8310) has been obsoleted, so the knowledge base does not state the current status."}
+{"qid": "S-en-047.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "S-en-048.conf", "answer": "NOT STATED"}
+{"qid": "S-en-048.status", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-001", "answer": "ANSWER: 899"}
+{"qid": "T-en-002", "answer": "ANSWER: 10"}
+{"qid": "T-en-003", "answer": "ANSWER: 21"}
+{"qid": "T-en-004", "answer": "ANSWER: 5"}
+{"qid": "T-en-005", "answer": "ANSWER: 128"}
+{"qid": "T-en-006", "answer": "ANSWER: NOT STATED"}
+{"qid": "T-en-007", "answer": "ANSWER: 40"}
+{"qid": "T-en-008", "answer": "ANSWER: 3"}
+{"qid": "T-en-009", "answer": "ANSWER: 16"}
+{"qid": "T-en-010", "answer": "ANSWER: 512"}
+{"qid": "T-en-011", "answer": "ANSWER: 0"}
+{"qid": "T-en-012", "answer": "ANSWER: 3"}
+{"qid": "T-en-013", "answer": "ANSWER: 12"}
+{"qid": "T-en-014", "answer": "ANSWER: 15"}
+{"qid": "T-en-015", "answer": "ANSWER: 2*K"}
+{"qid": "T-en-016", "answer": "ANSWER: 32"}
+{"qid": "T-en-017", "answer": "ANSWER: 2"}
+{"qid": "T-en-018", "answer": "ANSWER: 17"}
+{"qid": "U-en-001.post", "answer": "NOT STATED"}
+{"qid": "U-en-002.post", "answer": "ANSWER: RFC 4261"}
+{"qid": "U-en-003.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-004.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-005.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-006.post", "answer": "ANSWER: RFC 4788"}
+{"qid": "U-en-007.post", "answer": "ANSWER: RFC 4792"}
+{"qid": "U-en-008.post", "answer": "ANSWER: RFC 3834"}
+{"qid": "U-en-009.post", "answer": "ANSWER: RFC 5332"}
+{"qid": "U-en-010.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-011.post", "answer": "ANSWER: RFC 4469"}
+{"qid": "U-en-012.post", "answer": "ANSWER: RFC 4724"}
+{"qid": "U-en-013.post", "answer": "ANSWER: RFC 9519"}
+{"qid": "U-en-014.post", "answer": "ANSWER: RFC 5092"}
+{"qid": "U-en-015.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-016.post", "answer": "NOT STATED"}
+{"qid": "U-en-017.post", "answer": "ANSWER: NOT STATED\n\nThe knowledge base shows that RFC 6333 is the document containing the passage \"at better aligning the costs and benefits,\" but it does not state that any RFC updates RFC 6333."}
+{"qid": "U-en-018.post", "answer": "ANSWER: RFC 6351"}
+{"qid": "U-en-019.post", "answer": "ANSWER: RFC 8314"}
+{"qid": "U-en-020.post", "answer": "ANSWER: RFC 6720"}
+{"qid": "U-en-021.post", "answer": "ANSWER: RFC 7724"}
+{"qid": "U-en-022.post", "answer": "ANSWER: RFC 7985"}
+{"qid": "U-en-023.post", "answer": "ANSWER: NOT STATED"}
+{"qid": "U-en-024.post", "answer": "ANSWER: RFC 8205"}

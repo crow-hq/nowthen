@@ -1,0 +1,726 @@
+{
+ "R0": [
+  {
+   "date": "1998-01-01",
+   "doc": "rfc2259",
+   "file": "corpus/R0/rfc2259.md",
+   "op": "add"
+  },
+  {
+   "date": "1998-01-01",
+   "doc": "rfc2305",
+   "file": "corpus/R0/rfc2305.md",
+   "op": "add"
+  },
+  {
+   "date": "1998-01-01",
+   "doc": "rfc2382",
+   "file": "corpus/R0/rfc2382.md",
+   "op": "add"
+  },
+  {
+   "date": "1998-01-01",
+   "doc": "rfc2453",
+   "file": "corpus/R0/rfc2453.md",
+   "op": "add"
+  },
+  {
+   "date": "1998-01-01",
+   "doc": "rfc2478",
+   "file": "corpus/R0/rfc2478.md",
+   "op": "add"
+  },
+  {
+   "date": "1999-01-01",
+   "doc": "rfc2493",
+   "file": "corpus/R0/rfc2493.md",
+   "op": "add"
+  },
+  {
+   "date": "1999-01-01",
+   "doc": "rfc2615",
+   "file": "corpus/R0/rfc2615.md",
+   "op": "add"
+  },
+  {
+   "date": "1999-01-01",
+   "doc": "rfc2618",
+   "file": "corpus/R0/rfc2618.md",
+   "op": "add"
+  },
+  {
+   "date": "1999-01-01",
+   "doc": "rfc2703",
+   "file": "corpus/R0/rfc2703.md",
+   "op": "add"
+  },
+  {
+   "date": "2000-01-01",
+   "doc": "rfc2748",
+   "file": "corpus/R0/rfc2748.md",
+   "op": "add"
+  },
+  {
+   "date": "2000-01-01",
+   "doc": "rfc2752",
+   "file": "corpus/R0/rfc2752.md",
+   "op": "add"
+  },
+  {
+   "date": "2000-01-01",
+   "doc": "rfc2785",
+   "file": "corpus/R0/rfc2785.md",
+   "op": "add"
+  },
+  {
+   "date": "2000-01-01",
+   "doc": "rfc2834",
+   "file": "corpus/R0/rfc2834.md",
+   "op": "add"
+  },
+  {
+   "date": "2000-01-01",
+   "doc": "rfc2910",
+   "file": "corpus/R0/rfc2910.md",
+   "op": "add"
+  },
+  {
+   "date": "2000-01-01",
+   "doc": "rfc2982",
+   "file": "corpus/R0/rfc2982.md",
+   "op": "add"
+  },
+  {
+   "date": "2003-01-01",
+   "doc": "rfc3316",
+   "file": "corpus/R0/rfc3316.md",
+   "op": "add"
+  },
+  {
+   "date": "2002-01-01",
+   "doc": "rfc3327",
+   "file": "corpus/R0/rfc3327.md",
+   "op": "add"
+  },
+  {
+   "date": "2002-01-01",
+   "doc": "rfc3383",
+   "file": "corpus/R0/rfc3383.md",
+   "op": "add"
+  },
+  {
+   "date": "2002-01-01",
+   "doc": "rfc3433",
+   "file": "corpus/R0/rfc3433.md",
+   "op": "add"
+  },
+  {
+   "date": "2003-01-01",
+   "doc": "rfc3459",
+   "file": "corpus/R0/rfc3459.md",
+   "op": "add"
+  },
+  {
+   "date": "2003-01-01",
+   "doc": "rfc3511",
+   "file": "corpus/R0/rfc3511.md",
+   "op": "add"
+  },
+  {
+   "date": "2003-01-01",
+   "doc": "rfc3543",
+   "file": "corpus/R0/rfc3543.md",
+   "op": "add"
+  },
+  {
+   "date": "2003-01-01",
+   "doc": "rfc3557",
+   "file": "corpus/R0/rfc3557.md",
+   "op": "add"
+  },
+  {
+   "date": "2003-01-01",
+   "doc": "rfc3558",
+   "file": "corpus/R0/rfc3558.md",
+   "op": "add"
+  },
+  {
+   "date": "2003-01-01",
+   "doc": "rfc3641",
+   "file": "corpus/R0/rfc3641.md",
+   "op": "add"
+  },
+  {
+   "date": "2004-01-01",
+   "doc": "rfc3766",
+   "file": "corpus/R0/rfc3766.md",
+   "op": "add"
+  },
+  {
+   "date": "2004-01-01",
+   "doc": "rfc3798",
+   "file": "corpus/R0/rfc3798.md",
+   "op": "add"
+  },
+  {
+   "date": "2004-01-01",
+   "doc": "rfc3834",
+   "file": "corpus/R0/rfc3834.md",
+   "op": "add"
+  },
+  {
+   "date": "2005-01-01",
+   "doc": "rfc4023",
+   "file": "corpus/R0/rfc4023.md",
+   "op": "add"
+  },
+  {
+   "date": "2005-01-01",
+   "doc": "rfc4222",
+   "file": "corpus/R0/rfc4222.md",
+   "op": "add"
+  },
+  {
+   "date": "2006-01-01",
+   "doc": "rfc4369",
+   "file": "corpus/R0/rfc4369.md",
+   "op": "add"
+  },
+  {
+   "date": "2006-01-01",
+   "doc": "rfc4469",
+   "file": "corpus/R0/rfc4469.md",
+   "op": "add"
+  },
+  {
+   "date": "2006-01-01",
+   "doc": "rfc4590",
+   "file": "corpus/R0/rfc4590.md",
+   "op": "add"
+  },
+  {
+   "date": "2006-01-01",
+   "doc": "rfc4605",
+   "file": "corpus/R0/rfc4605.md",
+   "op": "add"
+  },
+  {
+   "date": "2006-01-01",
+   "doc": "rfc4692",
+   "file": "corpus/R0/rfc4692.md",
+   "op": "add"
+  },
+  {
+   "date": "2007-01-01",
+   "doc": "rfc4724",
+   "file": "corpus/R0/rfc4724.md",
+   "op": "add"
+  },
+  {
+   "date": "2007-01-01",
+   "doc": "rfc4819",
+   "file": "corpus/R0/rfc4819.md",
+   "op": "add"
+  },
+  {
+   "date": "2007-01-01",
+   "doc": "rfc4920",
+   "file": "corpus/R0/rfc4920.md",
+   "op": "add"
+  },
+  {
+   "date": "2007-01-01",
+   "doc": "rfc4970",
+   "file": "corpus/R0/rfc4970.md",
+   "op": "add"
+  },
+  {
+   "date": "2007-01-01",
+   "doc": "rfc5092",
+   "file": "corpus/R0/rfc5092.md",
+   "op": "add"
+  },
+  {
+   "date": "2008-01-01",
+   "doc": "rfc5106",
+   "file": "corpus/R0/rfc5106.md",
+   "op": "add"
+  },
+  {
+   "date": "2008-01-01",
+   "doc": "rfc5117",
+   "file": "corpus/R0/rfc5117.md",
+   "op": "add"
+  },
+  {
+   "date": "2008-01-01",
+   "doc": "rfc5168",
+   "file": "corpus/R0/rfc5168.md",
+   "op": "add"
+  },
+  {
+   "date": "2008-01-01",
+   "doc": "rfc5226",
+   "file": "corpus/R0/rfc5226.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-01-01",
+   "doc": "rfc5435",
+   "file": "corpus/R0/rfc5435.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-01-01",
+   "doc": "rfc5580",
+   "file": "corpus/R0/rfc5580.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-01-01",
+   "doc": "rfc6036",
+   "file": "corpus/R0/rfc6036.md",
+   "op": "add"
+  },
+  {
+   "date": "2010-01-01",
+   "doc": "rfc6052",
+   "file": "corpus/R0/rfc6052.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-01-01",
+   "doc": "rfc6129",
+   "file": "corpus/R0/rfc6129.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-01-01",
+   "doc": "rfc6145",
+   "file": "corpus/R0/rfc6145.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-01-01",
+   "doc": "rfc6204",
+   "file": "corpus/R0/rfc6204.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-01-01",
+   "doc": "rfc6226",
+   "file": "corpus/R0/rfc6226.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-01-01",
+   "doc": "rfc6333",
+   "file": "corpus/R0/rfc6333.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-01-01",
+   "doc": "rfc6351",
+   "file": "corpus/R0/rfc6351.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-01-01",
+   "doc": "rfc6409",
+   "file": "corpus/R0/rfc6409.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-01-01",
+   "doc": "rfc6536",
+   "file": "corpus/R0/rfc6536.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-01-01",
+   "doc": "rfc6571",
+   "file": "corpus/R0/rfc6571.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-01-01",
+   "doc": "rfc6619",
+   "file": "corpus/R0/rfc6619.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-01-01",
+   "doc": "rfc6720",
+   "file": "corpus/R0/rfc6720.md",
+   "op": "add"
+  },
+  {
+   "date": "2012-01-01",
+   "doc": "rfc6822",
+   "file": "corpus/R0/rfc6822.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-01-01",
+   "doc": "rfc6834",
+   "file": "corpus/R0/rfc6834.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-01-01",
+   "doc": "rfc6862",
+   "file": "corpus/R0/rfc6862.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-01-01",
+   "doc": "rfc6926",
+   "file": "corpus/R0/rfc6926.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-01-01",
+   "doc": "rfc7150",
+   "file": "corpus/R0/rfc7150.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-01-01",
+   "doc": "rfc7186",
+   "file": "corpus/R0/rfc7186.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-01-01",
+   "doc": "rfc7409",
+   "file": "corpus/R0/rfc7409.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-01-01",
+   "doc": "rfc7983",
+   "file": "corpus/R0/rfc7983.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-01-01",
+   "doc": "rfc8205",
+   "file": "corpus/R0/rfc8205.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-01-01",
+   "doc": "rfc8310",
+   "file": "corpus/R0/rfc8310.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-01-01",
+   "doc": "rfc8478",
+   "file": "corpus/R0/rfc8478.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-01-01",
+   "doc": "rfc8499",
+   "file": "corpus/R0/rfc8499.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-01-01",
+   "doc": "rfc8556",
+   "file": "corpus/R0/rfc8556.md",
+   "op": "add"
+  }
+ ],
+ "R1": [
+  {
+   "date": "2004-01-01",
+   "doc": "rfc3965",
+   "file": "corpus/R1/rfc3965.md",
+   "op": "add"
+  },
+  {
+   "date": "2005-01-01",
+   "doc": "rfc4178",
+   "file": "corpus/R1/rfc4178.md",
+   "op": "add"
+  },
+  {
+   "date": "2003-01-01",
+   "doc": "rfc3593",
+   "file": "corpus/R1/rfc3593.md",
+   "op": "add"
+  },
+  {
+   "date": "2006-01-01",
+   "doc": "rfc4668",
+   "file": "corpus/R1/rfc4668.md",
+   "op": "add"
+  },
+  {
+   "date": "2001-01-01",
+   "doc": "rfc3182",
+   "file": "corpus/R1/rfc3182.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-01-01",
+   "doc": "rfc8010",
+   "file": "corpus/R1/rfc8010.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-01-01",
+   "doc": "rfc7066",
+   "file": "corpus/R1/rfc7066.md",
+   "op": "add"
+  },
+  {
+   "date": "2006-01-01",
+   "doc": "rfc4520",
+   "file": "corpus/R1/rfc4520.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-01-01",
+   "doc": "rfc9411",
+   "file": "corpus/R1/rfc9411.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-01-01",
+   "doc": "rfc8098",
+   "file": "corpus/R1/rfc8098.md",
+   "op": "add"
+  },
+  {
+   "date": "2011-01-01",
+   "doc": "rfc6173",
+   "file": "corpus/R1/rfc6173.md",
+   "op": "add"
+  },
+  {
+   "date": "2008-01-01",
+   "doc": "rfc5090",
+   "file": "corpus/R1/rfc5090.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-01-01",
+   "doc": "rfc7770",
+   "file": "corpus/R1/rfc7770.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-01-01",
+   "doc": "rfc7667",
+   "file": "corpus/R1/rfc7667.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-01-01",
+   "doc": "rfc8126",
+   "file": "corpus/R1/rfc8126.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-01-01",
+   "doc": "rfc9386",
+   "file": "corpus/R1/rfc9386.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-01-01",
+   "doc": "rfc7915",
+   "file": "corpus/R1/rfc7915.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-01-01",
+   "doc": "rfc7084",
+   "file": "corpus/R1/rfc7084.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-01-01",
+   "doc": "rfc8341",
+   "file": "corpus/R1/rfc8341.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-01-01",
+   "doc": "rfc8202",
+   "file": "corpus/R1/rfc8202.md",
+   "op": "add"
+  },
+  {
+   "date": "2022-01-01",
+   "doc": "rfc9302",
+   "file": "corpus/R1/rfc9302.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-01-01",
+   "doc": "rfc7470",
+   "file": "corpus/R1/rfc7470.md",
+   "op": "add"
+  },
+  {
+   "date": "2021-01-01",
+   "doc": "rfc8878",
+   "file": "corpus/R1/rfc8878.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-01-01",
+   "doc": "rfc9499",
+   "file": "corpus/R1/rfc9499.md",
+   "op": "add"
+  },
+  {
+   "date": "2007-01-01",
+   "doc": "rfc4822",
+   "file": "corpus/R1/rfc4822.md",
+   "op": "add"
+  },
+  {
+   "date": "2005-01-01",
+   "doc": "rfc4261",
+   "file": "corpus/R1/rfc4261.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-01-01",
+   "doc": "rfc5494",
+   "file": "corpus/R1/rfc5494.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-01-01",
+   "doc": "rfc5626",
+   "file": "corpus/R1/rfc5626.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-01-01",
+   "doc": "rfc5621",
+   "file": "corpus/R1/rfc5621.md",
+   "op": "add"
+  },
+  {
+   "date": "2007-01-01",
+   "doc": "rfc4788",
+   "file": "corpus/R1/rfc4788.md",
+   "op": "add"
+  },
+  {
+   "date": "2007-01-01",
+   "doc": "rfc4792",
+   "file": "corpus/R1/rfc4792.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-01-01",
+   "doc": "rfc5436",
+   "file": "corpus/R1/rfc5436.md",
+   "op": "add"
+  },
+  {
+   "date": "2008-01-01",
+   "doc": "rfc5332",
+   "file": "corpus/R1/rfc5332.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-01-01",
+   "doc": "rfc9454",
+   "file": "corpus/R1/rfc9454.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-01-01",
+   "doc": "rfc5550",
+   "file": "corpus/R1/rfc5550.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-01-01",
+   "doc": "rfc8538",
+   "file": "corpus/R1/rfc8538.md",
+   "op": "add"
+  },
+  {
+   "date": "2024-01-01",
+   "doc": "rfc9519",
+   "file": "corpus/R1/rfc9519.md",
+   "op": "add"
+  },
+  {
+   "date": "2009-01-01",
+   "doc": "rfc5593",
+   "file": "corpus/R1/rfc5593.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-01-01",
+   "doc": "rfc8580",
+   "file": "corpus/R1/rfc8580.md",
+   "op": "add"
+  },
+  {
+   "date": "2019-01-01",
+   "doc": "rfc8559",
+   "file": "corpus/R1/rfc8559.md",
+   "op": "add"
+  },
+  {
+   "date": "2014-01-01",
+   "doc": "rfc7335",
+   "file": "corpus/R1/rfc7335.md",
+   "op": "add"
+  },
+  {
+   "date": "2013-01-01",
+   "doc": "rfc6868",
+   "file": "corpus/R1/rfc6868.md",
+   "op": "add"
+  },
+  {
+   "date": "2018-01-01",
+   "doc": "rfc8314",
+   "file": "corpus/R1/rfc8314.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-01-01",
+   "doc": "rfc7552",
+   "file": "corpus/R1/rfc7552.md",
+   "op": "add"
+  },
+  {
+   "date": "2015-01-01",
+   "doc": "rfc7724",
+   "file": "corpus/R1/rfc7724.md",
+   "op": "add"
+  },
+  {
+   "date": "2016-01-01",
+   "doc": "rfc7985",
+   "file": "corpus/R1/rfc7985.md",
+   "op": "add"
+  },
+  {
+   "date": "2023-01-01",
+   "doc": "rfc9443",
+   "file": "corpus/R1/rfc9443.md",
+   "op": "add"
+  },
+  {
+   "date": "2017-01-01",
+   "doc": "rfc8206",
+   "file": "corpus/R1/rfc8206.md",
+   "op": "add"
+  }
+ ]
+}
